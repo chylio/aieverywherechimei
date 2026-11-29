@@ -1,0 +1,103 @@
+{
+  "date": "2026年11月29日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 8.5,
+      "title": "AI臨界值設定如何影響乳房斷層攝影篩檢的精準度與效益",
+      "summary": "一項針對乳房斷層攝影（Breast Tomosynthesis）結合AI輔助篩檢的研究指出，AI判讀臨界值（threshold）的設定對篩檢結果具有關鍵影響。當臨界值過高，可能導致假陰性增加、漏診率上升；臨界值過低則可能衍生大量假陽性，造成不必要的後續檢查與醫療資源耗費。研究強調，各醫療機構在部署乳房AI篩檢工具時，應根據在地族群特性、設備規格及臨床目標，審慎調整AI的決策閾值，而非沿用廠商預設參數。此外，AI臨界值的調整應納入放射科醫師與臨床決策委員會的共同評估機制，以確保篩檢效益與安全性兼顧。此研究對於已導入或計畫導入乳房AI判讀工具的醫院，在品質管理與臨床驗證流程設計上具有重要的參考價值。",
+      "tags": [
+        "乳房攝影",
+        "AI篩檢",
+        "放射科",
+        "臨床決策"
+      ],
+      "author": "未標示（OC Academy｜2026-11-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREJUaTBFUklpc1ZGS2xOT1FDeTN3UXM0NmxpbV9ualNHQ3dpaXJxd19ZVVliQ19FbUNGVHZSZE9heXE0bnp1c3pSZExOUm1nUjZmYVUtSkhScl9GYjlWNTVfLTNfMFl6c2Y3UlJRVkRVeFNzMFExdmQwU3VJckVxa0JqalJuTk82Zjdz"
+    },
+    {
+      "rank": 2,
+      "score": 8.0,
+      "title": "Philips推出雲端AI影像工作流程新方案，加速放射科數位轉型",
+      "summary": "飛利浦（Philips）宣布推出全新雲端型AI影像工作流程解決方案，旨在整合醫學影像擷取、AI輔助判讀及報告生成等多個環節，協助放射科縮短影像處理時間並提升診斷效率。該方案支援跨院所、跨設備的影像資料共享，並可與現有PACS及電子病歷系統整合，降低IT基礎建設門檻。飛利浦表示，雲端架構可讓醫院依需求彈性擴充AI應用功能，並透過持續更新確保模型準確性。此舉被視為大型醫療設備商加速「AI即服務」（AI-as-a-Service）商業模式布局的具體行動，對正在評估影像AI採購策略的醫院資訊與放射科部門而言，具有重要的市場參考意義。",
+      "tags": [
+        "醫學影像",
+        "雲端AI",
+        "放射科",
+        "數位轉型"
+      ],
+      "author": "未標示（The Globe and Mail｜2026-11-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRFhBWW9kSzJiY3dldFBlQXRhT29DVTY0dHA1N04zTHNEZGJJWkxrQzZ2YnMyRzlucWh0Y2JLV0ZWRU9fVFVwd3A2dDJ2NUI5RDJHVkx5UXdsUHZHOUZKRENObVRuWWJqZmE5TERDRk84MXliUVF4RDhvQ0VuV2NkRm43UTZPblNVcjdCZzhla0hiblpINU56UHVwWFBwOEh3UEMyQ3NLUy1IMW9NemhsYzZ0Uml2YWxFNVZqUlcyZ0pnemFaUldZYnlERTg4bWoyWVhmRkxMcGlXenA1ZmFpSmVkRDFtRlhqZHc"
+    },
+    {
+      "rank": 3,
+      "score": 7.5,
+      "title": "醫療AI可信度的數據基礎：受治理的數據工程如何強化醫療分析品質",
+      "summary": "一篇分析文章指出，醫療AI系統的可信度高度依賴底層數據的治理品質，單靠演算法優化無法解決數據不一致、偏誤及缺漏等根本問題。文章強調，建立有效的數據工程框架——包括數據清洗、標準化、血統追蹤（data lineage）與存取控制——是提升AI輔助醫療分析可靠性的關鍵前提。此外，數據治理機制若能與臨床工作流程緊密整合，可顯著改善AI預測模型的穩定性與可解釋性，進而提高臨床端的信任度。文章呼籲醫療機構在導入AI前，應優先投資數據基礎建設與跨部門治理協作，而非急於部署尚未具備高品質數據支撐的AI工具。此論點對醫院資訊部門及數位轉型團隊在規劃AI落地路徑時具有重要參考價值。",
+      "tags": [
+        "數據治理",
+        "醫療AI",
+        "數位轉型",
+        "資訊品質"
+      ],
+      "author": "未標示（StreetInsider｜2026-11-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOF9HcV9hYkJBOXlDSzdWTjJnbWF1QkltLW83dkxLSUtOTFRpV1c2MGlvS0NJeFRKWHhlcExodE1RNVd1Tm5ER0EzTF93NmRuN2Z1alpQRVRHaHlPejZwTlQtN0poUGM4VFhITVROazNpald6TkxmWDk0TnpfSGRmSDBRdUM0YUhqUGctSDhoT1lyTDNNd3hSVmMzSTMxWHlBX0NnMFlLTGR0cHA4WFl4Y09iQnUxTDRMRUtMUUU1YmswamtxVFUwMWRmRUxQOHM3ZHY2WE5Ic1FnMXJ4bnZfbWZtMDVnQldlSTE0NHoteTNUT3ZyR0JwZDJaWGhRMHo4U3I1X2NB"
+    },
+    {
+      "rank": 4,
+      "score": 7.0,
+      "title": "高雄FedStore醫療AI商城正式啟用，病患關注判讀、病歷與費用透明化",
+      "summary": "高雄四大醫學中心聯合Taiwan AI Labs建置的FedStore醫療AI應用商城正式上線，為台灣聯邦學習醫療AI平台的重要里程碑。商城彙整多項AI臨床工具，涵蓋醫學影像自動判讀、病歷摘要生成及費用試算等功能，並以保護各院病患隱私的聯邦學習架構為核心技術基礎，使各院得以在不共享原始數據的前提下共同訓練模型。報導指出，病患端最關注的三大應用需求依序為影像判讀結果透明化、病歷查閱便利性及醫療費用預估，顯示民眾對AI醫療服務的期待已超出純臨床範疇，延伸至醫病溝通與行政服務層面。FedStore的啟用為台灣區域醫療AI生態系整合提供可複製的合作模式。",
+      "tags": [
+        "聯邦學習",
+        "台灣醫療AI",
+        "醫療AI商城",
+        "高雄"
+      ],
+      "author": "未標示（maygoddejia.com.tw｜2026-11-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80N3JYTnVPVjc2NDZfd0puRF9DdGxBdi1iNDcyTk1COFR0dzhBc012M1ZxUUkwU1JaeGdIT0NnQ1pyZ3FUT0txdTNwRDVWVnRONC1lZy1xbE1TS2IxbGNKSEY3TXBIOGh4SFE"
+    },
+    {
+      "rank": 5,
+      "score": 6.5,
+      "title": "美國俄亥俄州醫院導入AI自動化心律監測，數十名心律技術員面臨裁員危機",
+      "summary": "美國俄亥俄州一家醫院宣布導入AI自動化心律監測系統，以取代原本由人工心律技術員（cardiac monitor technicians）執行的即時心電圖判讀工作，導致數十名員工面臨裁員。此案例再度引發社會對醫療機構以AI替代專業技術人員的倫理與勞動爭議。反對聲浪主要來自工會及社區團體，認為AI系統在判讀複雜或罕見心律異常時仍存在安全疑慮，且此舉犧牲在地就業機會。支持者則強調自動化可提升24小時不間斷監測的覆蓋率與一致性。此事件凸顯醫療AI落地過程中，技術效益與人力衝擊之間的現實張力，也提醒醫院領導層在推動AI自動化決策前，須審慎評估溝通策略與人員轉型配套措施。",
+      "tags": [
+        "醫療AI",
+        "自動化",
+        "心律監測",
+        "勞動倫理"
+      ],
+      "author": "未標示（商傳媒｜2026-11-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNYlNSZW45MzA5ZU1DbXFuRWF3Sk1oMzg4Q2NyRlVCaUl6WjU1NmdseHBTR3ppaXEyLTJBNHVxRGx6V0ZGd0VPQXNmZzZiemEwV2U0TzZNY1V6dFppR3o0Ym5yZEcxVGtsb3hrcVRGbDdtZS0tU2VYUkJ4SWN3OWExR0pwRUhtM2JXbVlsWWZJLWJpdmJzRXBFRHJqUUxCN1JJNGVfcDJlTDNFWmVtaDBubU5YbGZjRVZ6R0V5R1pIbjB1VUg2SlUybHV5TUYySnVveXNHNVRrNm40YlFfYzBCQmVuZDhncUtLN29jaVZvaGJEcE5WaDI2MUoxcVBTaTRpdzljd043ZXlUbFJVT1J4dzdWSEhBVEVLcjUxdzhYUVduYVlxWkJzLVBnd1l3d2JkRjVsM3N2RnNtOXh1ZjY5cklzZnMwMmZHX0ZjS0lNSjdNc0NaM2VzMENCVHJRNF9pelFoXzRkZFBaU0pFOTBvclVRcXUzcThmcFk5VEQ2T09VZ2xPVlpqazFvYTNDb2hlWm9GLWoxZVczWVRoejhjbXNWOHo2dw"
+    },
+    {
+      "rank": 6,
+      "score": 6.0,
+      "title": "醫療AI創意宣稱缺乏實證依據，系統性回顧揭示研究方法論漏洞",
+      "summary": "一項發表於Bioengineer.org的系統性範疇回顧（scoping review）指出，目前大量宣稱具備「創意」或「創新性」的醫療AI工具，實際上普遍缺乏嚴謹的實證測試支撐。研究檢視多篇相關文獻後發現，許多研究在聲稱AI可產生創新診斷思路或治療建議時，未經過對照實驗或臨床驗證即逕行發表，導致宣稱效果與實際臨床表現存在顯著落差。研究團隊呼籲學界與產業界建立更嚴格的評估標準，要求AI工具在進入臨床前完成可重複驗證的實證測試。此回顧結果對醫院在評估採購或試行醫療AI產品時，強調獨立第三方驗證與嚴謹試驗設計的必要性，對法規遵循與採購決策團隊具有重要警示意義。",
+      "tags": [
+        "醫療AI",
+        "實證研究",
+        "方法論",
+        "臨床驗證"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-11-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFItLWo1R21LT0JURzZzbEZXN1dncVpPQUtLMWN2TEZDUzdUZ1dOUDVCXzhZQzJ0YVVfeHBhN19qS1NiVXV4Y2hCZGdDZFNiWmFvdFZxODE0MVk4TERQNkhYM3BfOUs4ZjItT0lHdHBhdUp4bkpDNWVCUkZKNFE4NHp2Z294eHFhWXRwVDVva0ZueVhId25XLWVBckpJeEM4cFYycXEtWXBPQQ"
+    },
+    {
+      "rank": 7,
+      "score": 5.5,
+      "title": "台灣AI智慧醫療下沉基層：三家業者攜手推動可視化物理治療新應用",
+      "summary": "台灣駿品、沐森與菲萌三家業者宣布攜手合作，共同開拓AI結合可視化技術於基層物理治療場域的應用。此合作模式以AI動作捕捉與姿態分析技術為核心，透過即時視覺化回饋協助物理治療師評估病患復健進度，並提升治療動作的標準化程度。報導指出，此方案針對診所、復健中心等基層醫療機構設計，強調低建置成本與操作易用性，有別於大型醫院的高規格AI系統。此案例代表台灣醫療AI商業化正逐步從醫學中心向基層擴散的趨勢，對有意布局社區醫療或復健科AI應用的機構具有參考意義，也反映智慧醫療生態系多層次發展的現實方向。",
+      "tags": [
+        "台灣醫療AI",
+        "物理治療",
+        "基層醫療",
+        "智慧醫療"
+      ],
+      "author": "未標示（工商時報｜2026-11-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NM0dyejQwU0g0aHl5LXpNQkQwdXFVV3JELUtlSkhQVWhiT05GamVWTVpQRGxIQ3g2STYxVTA5Z01rM0FFa0JoaU45bXdUMTY5Sk52ckFQTXFMdlg5bkNN"
+    }
+  ]
+}
