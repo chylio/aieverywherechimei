@@ -1,0 +1,103 @@
+{
+  "date": "2026年11月30日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 8.5,
+      "title": "AI輔助提升放射科住院醫師頭頸部血管攝影診斷靈敏度",
+      "summary": "一項最新研究顯示，AI輔助工具能顯著提升放射科住院醫師在頭頸部血管攝影（angiography）判讀上的診斷靈敏度。研究結果發表於Bioengineer.org，指出在缺乏豐富臨床經驗的初階放射科醫師群體中，AI決策支援工具的導入可有效縮短與資深醫師之間的診斷能力差距。頭頸部血管病變（如頸動脈狹窄、顱內動脈瘤等）屬於高風險臨床情境，誤判可能導致嚴重後果，因此AI在此類場景的輔助效益格外受到重視。此研究對於正在思考如何將AI整合至放射科訓練體系的醫院領導層及臨床科主任具有直接參考價值，同時也為AI輔助診斷在提升醫療品質、降低人力依賴方面提供了新的實證基礎。",
+      "tags": [
+        "放射科AI",
+        "診斷輔助",
+        "血管攝影",
+        "住院醫師訓練"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-11-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVZNd2JhTm41TW9mY3ZhbXl4YWpyZERIT2JPUmRRZWNOWmRxakFTSGtxY25KMjBWaUhJeWNDWHJ6bV9sTDdWQ2VrZUpoazRNbXh0OFlySDUyLTYwaWFoZkhRQWRkZVBIU2FlcXFrSkpxb3hQT2lBS0tTeEhORUVUcEc3UVd4OF8wTjZVWkpCdWVFTE9WN2RZNGwwX0VHUi1jVUVuTlAxMGdySlUxUW5mTWhFZ1g?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.0,
+      "title": "螞蟻集團發布開放權重醫療AI模型，業界關注其臨床應用潛力",
+      "summary": "螞蟻集團（Ant Group）於近日發布新一批開放權重（open-weight）醫療AI模型，相關資訊由MobiHealthNews報導。開放權重模型意指研究機構與醫療院所可在自有基礎設施上部署及微調，無需依賴雲端廠商授權，對於重視資料主權與隱私保護的醫療機構而言具有重要意義。此舉延續了近期InclusionAI等業者發布開放醫療AI模型的趨勢，顯示中國科技巨頭正積極搶進全球醫療AI基礎模型市場。對台灣醫療機構而言，開放模型生態的擴展意味著未來在本地化部署、模型客製化及成本控制上將有更多選擇，同時也帶來模型品質驗證與監管合規的新挑戰，值得資訊部及數位轉型團隊持續追蹤評估。",
+      "tags": [
+        "開放權重模型",
+        "醫療AI基礎模型",
+        "螞蟻集團",
+        "本地部署"
+      ],
+      "author": "未標示（MobiHealthNews｜2026-11-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjIzaWlxUy1FUmQtUHZkQlRLbzlqaXliUHJMLTBsOUlva3I0dFphQVFNcmI1WnpJRjdxQVZ4b0dKWU0zMkJJNDNIS2JxTThZaTU2ZTZ0eFpmbU5NblBDbnBkY055NWJmNldVck5YQ04ySU8wVDZFWXcwM2NlM0VjNGxDZC1fN1R1am1yV1I3QTJ5YmFwSFFGMFZuZlJsdnRiVW1vQ3J3UQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 7.5,
+      "title": "FDA放射科AI動態週報：11月22日至28日核准與監管最新進展",
+      "summary": "Diagnostic Imaging彙整了2026年11月22日至28日間FDA在放射科AI領域的監管動態，涵蓋新獲批准之AI影像分析工具及相關監管政策更新。FDA持續擴大對醫療AI產品的審查與核准範疇，本週期的放射科相關批准案件反映出監管機構在AI輔助影像判讀領域的審查節奏持續加速。對於正在規劃引進AI影像工具的醫院採購決策者與臨床科主任而言，掌握FDA最新核准清單有助於評估市場上合規產品的選擇範圍。此週報亦可作為醫院法遵團隊監控監管趨勢的參考依據，尤其在台灣TFDA亦逐步參考FDA框架制定本地AI醫材審查規範的背景下，具有跨境政策借鑑價值。",
+      "tags": [
+        "FDA核准",
+        "放射科AI",
+        "監管動態",
+        "AI醫材"
+      ],
+      "author": "未標示（Diagnostic Imaging｜2026-11-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWnRRaDhucFVZX0lZWURPZlFoY0lud1ktX1Y2SFY4dlAtdEx2VTd0cUpyU2F4VE00SDNkYWZnS2NzZDl5ZDlJcjlUX2czVDRWYmE0cldSajluMmFBUXBTRzBHTWJFMjU3dk4zZk45OUFoME9ZNjBRd0ZsUWx4Y2ZzRDFxZ0xkWGVaU01ueXctZDExenc?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "首爾國立大學醫院AI心輸出量軟體「NiCONet」獲韓國監管機構核准",
+      "summary": "首爾國立大學醫院（Seoul National University Hospital）自主研發的AI心輸出量監測軟體「NiCONet」正式獲得韓國食品藥品安全部（MFDS）核准上市，成為韓國首個通過監管認證的非侵入性AI心輸出量計算工具。NiCONet透過分析動脈壓力波形數據，以AI演算法即時估算心輸出量，可減少傳統侵入性心導管監測的使用需求，降低重症患者的處置風險與醫療成本。此案例代表亞洲學術醫療中心將自研AI工具推進至正式監管核准的典型路徑，對台灣醫院評估自研或合作開發AI醫材的可行性具有參考意義，同時也展示了AI在重症監護與心臟科臨床應用的具體落地模式。",
+      "tags": [
+        "AI重症監護",
+        "心輸出量監測",
+        "韓國醫療AI",
+        "監管核准"
+      ],
+      "author": "未標示（MEDI:GATE NEWS｜2026-11-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nRG5Od0ZYSFR1ZExkS215a2JyU1RPTDJ5emNyV0VBZjZhUzVGLUNzWnAtRkVqVXA3czFvX2VGNGFWRnh2S0Q2YXhtTFZJa0FqV2lFd0Z0MA?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "英國NHS將醫院排班交由AI演算法管理，能否解決醫護人力短缺危機？",
+      "summary": "英國NHS正積極導入AI排班演算法，試圖解決長期困擾醫護人員的「排班地獄」問題。相關AI工具由英國健康科技業者開發，可自動化處理醫院人員調度、值班安排與缺額填補，據報可大幅減少人工排班所耗費的行政時間，並改善排班公平性與人力效率。在全球醫護人力短缺的背景下，AI排班工具被視為降低行政負擔、提升醫護留任意願的潛在解方。然而，此類工具的導入也引發了對演算法透明度、醫護自主權及勞動條件的討論。對於正面臨人力調度壓力的台灣醫院而言，此案例提供了AI應用於非臨床行政流程的具體參考，亦值得人資及醫務管理部門評估本土適用性。",
+      "tags": [
+        "AI排班",
+        "NHS",
+        "醫護人力",
+        "醫院行政自動化"
+      ],
+      "author": "未標示（CMoney投資網誌｜2026-11-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTB6QkNISlhSTTJ0YUczdzZ2YTJlNTdUMzNOTlUwQUp1OVgwYVpWQ0kyd3hYMEMyb0d2YmhIS3h0ZjFjcnFOSGVYckF1amhSNnVnSGdHLWFQLUlmSXJ0b0pxUmFCeXp3U093UFlqWDZkamtMYXFtbGpMT3ViNDZHUEtuS3hWTnBsaTByeXhR?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 6.5,
+      "title": "EMS電子製造服務業者搶進智慧醫療，四家廠商展現布局實力",
+      "summary": "根據工商時報報導，台灣電子製造服務（EMS）產業中有四家業者正積極切入智慧醫療市場，展現出將製造優勢與醫療AI整合的具體策略。EMS廠商憑藉量產能力與硬體整合經驗，被視為推動醫療AI設備產品化、降低成本並擴大普及率的關鍵力量。此一趨勢呼應了台灣近期「電子五哥」等製造業者跨入智慧醫療的整體產業動向，顯示台灣醫療AI生態系正從軟體演算法延伸至硬體製造端的完整整合。對醫院資訊部與採購決策者而言，本土EMS業者的加入有望帶來更具競爭力的醫療AI硬體產品選項，值得持續關注各家業者的具體產品規劃與合作模式。",
+      "tags": [
+        "EMS製造業",
+        "智慧醫療",
+        "台灣醫療AI",
+        "產業布局"
+      ],
+      "author": "未標示（工商時報｜2026-11-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91SVFfMGtRWGg3NUJEZW1YWkFLd0h4ZS1vcW8wSE13R3VOSnRiT1VxQ3dPSDcwNlRXcl9yMWdiMXBzd1VtQmRxZ0Rfbi1LM21QV2VLTGVSSlN0SzB2VFkw?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 6.0,
+      "title": "拉斯克獎得主：AI在眼科治療潛力巨大，中國醫療AI位居全球前列",
+      "summary": "諾貝爾獎前身之稱的拉斯克獎（Lasker Award）得主近日接受訪問時表示，AI在眼科疾病診斷與治療領域具有極大潛力，並特別肯定中國在醫療AI研發與臨床應用上的領先地位。該學者指出，AI在糖尿病視網膜病變、青光眼等眼底疾病的篩查與早期診斷上已展現出媲美甚至超越人類專科醫師的能力，而中國憑藉龐大的醫療數據量與政策支持，在此領域形成了顯著的競爭優勢。此觀點來自國際頂尖醫學科學家，對於評估亞太地區醫療AI發展格局、以及思考台灣眼科AI應用策略的臨床領導層具有一定的參考價值。",
+      "tags": [
+        "眼科AI",
+        "拉斯克獎",
+        "中國醫療AI",
+        "AI診斷"
+      ],
+      "author": "未標示（巴士的報｜2026-11-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd2EzTlBoeEJsSDNrb1UtTE9iNG8wSmM5SkI5QUFHZjNxWmk5LTdxLWIzQmNqdkowOVhvWV9iaWlwZGN4SXlNcktPQXJRZU9pTHdHd0hkdXhDREFmNWtPZnh3bmJLR1pZb3dEN0J1cm8wZTUyLWdTeU9sZ2lBRC1iT09KVWMxR0lfSXVGcldPY2dHcGVhMWZpMUcwRlp3dVU5TjVVZDd0MHFkbWZzd29oQ21Gd09kMVF3SFE2eDNZcmplSkhHbVJyRDFCVHhaT2NlZHVYOW0xaTBTRQ?oc=5"
+    }
+  ]
+}
