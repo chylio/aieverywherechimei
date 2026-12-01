@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月01日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "美國放射學院正式啟動全球首個放射科AI認證計畫",
+      "summary": "美國放射學院（ACR）宣布推出首個專為使用AI技術之放射科設施設計的認證計畫，標誌著放射科AI應用邁入標準化治理新階段。此計畫旨在建立評估框架，確保醫療機構在導入AI影像判讀工具時符合品質與安全標準，並提供可供外部稽核的認證依據。此舉回應了近年FDA已核准逾1,200項醫療AI裝置卻缺乏系統性品質驗證機制的批評聲浪。對醫院領導層而言，ACR認證框架未來可能成為醫療AI採購、保險給付與法規遵循的重要參考基準。放射科主任及資訊部門應持續追蹤此認證框架的正式版本與申請資格要求，以利提前規劃院內AI影像工具的合規策略。",
+      "tags": [
+        "放射科AI",
+        "監管認證",
+        "醫療品質",
+        "ACR"
+      ],
+      "author": "未標示（Applied Radiology｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHExaWI2bWNqMFlmVFE3SzlvcHR3bVFzWVdtRjBoVVotOXpScUxGa1l5N3Q3UWt1LU02eWVJUzc0UXBBNWRlS0pNVnBwY2NuVGJqQ3AwaWVwQXp1My10VXIzYWxiMEtqcmxjWTVzQVNTX0dqeWRUbTBkUmR3Y3JqNEJqWUR2b1o3UzJtVGFNYWV5Zldhd0prNmt4QkhxX3F2YkpReW5TTmR6WENn?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "英國大奧蒙德街兒童醫院啟動「Agentic Hospital」計畫，將自主AI代理人整合進醫院工作流程",
+      "summary": "英國知名兒童醫院Great Ormond Street Hospital宣布與Hyland及Amazon Web Services合作，正式啟動「Agentic Hospital」計畫，被定位為全球首個系統性將自主AI代理人（Agentic AI）導入醫院運營流程的試驗計畫。有別於過去的被動式AI輔助工具，Agentic AI能夠自主完成多步驟任務、跨系統協作並觸發後續行動，涵蓋病患資料整合、臨床決策支援及行政流程自動化等應用場景。此計畫的落地經驗預計將為美國及亞洲醫療機構提供重要參考路徑。醫院資訊部門與數位轉型團隊應關注此類「代理人式AI」與既有電子病歷、工作流程平台的整合模式，以及隨之而來的資料治理與責任歸屬議題。",
+      "tags": [
+        "Agentic AI",
+        "醫院數位轉型",
+        "NHS",
+        "工作流程自動化"
+      ],
+      "author": "未標示（MedCity News｜2026-12-01）",
+      "source_url": "https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "FDA核准逾1,200項醫療AI裝置，安全監管缺口問題引發學界警示",
+      "summary": "根據Bioengineer.org報導，FDA迄今已授權超過1,200項醫療AI裝置上市，然而研究人員指出，現行審查機制在上市後安全追蹤、演算法漂移偵測及族群代表性驗證等面向存在顯著缺口。報告顯示，部分已核准AI工具在特定族群（如少數族裔、特殊疾病亞型患者）中的效能表現明顯遜於整體測試數據，卻未被要求進行強制性上市後臨床監測。此議題對醫院採購委員會及臨床科主任具有直接影響，因為院內導入具FDA授權的AI工具並不等同於臨床安全性的完整保障，仍需配合內部驗證流程與持續監測機制，以確保AI工具在本院病患群體中的實際效能。",
+      "tags": [
+        "FDA監管",
+        "醫療AI安全",
+        "上市後監測",
+        "演算法偏誤"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-11-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5EY3ljWXJ4RXduekh5VE04eVFSNVRrSS1pSXdZMXdLSzNGMmNQeVRraDQ3T2FPLXIwcUxZdGU2TlFHV09vOGxxdHNyN3pSZENRVHFSTUlSaUJkUEZJaTNjeFJvX0lIUHRpc01EMHlualk0MFIyWUpaRVhVM1pLRVZQV3doWUV1S3JqNnhoLWdNOEp5U2k0eDFuQktwRkVS?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "哥本哈根研究：臉部AI辨識系統預測住院風險優於傳統醫院評分工具",
+      "summary": "丹麥哥本哈根研究團隊發表研究指出，以臉部影像為基礎的AI辨識系統在預測住院病患短期死亡風險與臨床惡化指標方面，表現優於目前醫院廣泛使用的傳統風險評分工具。研究採用非侵入性攝影方式擷取病患臉部特徵，透過深度學習模型分析與生命跡象惡化相關的視覺訊號。此研究的臨床意義在於，臉部AI或可作為急診分診與住院病患監測的輔助工具，降低對侵入性監測設備的依賴。然而，研究者亦強調需審慎評估隱私保護、族群偏誤及臨床整合可行性等倫理與技術挑戰，現階段仍屬概念驗證階段，尚未建議大規模臨床部署。",
+      "tags": [
+        "臉部辨識AI",
+        "臨床風險預測",
+        "急診醫學",
+        "生物特徵"
+      ],
+      "author": "未標示（Superpower Daily｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalcxUU1qbkRKVHpobWZqZVdVTXNTT3pvckYyTmhjUkNncWFzakZPTzZTWVFQbFBrcE9pWnpzNE1BamZEN1h6NGR2TEl4emYxX3pORWwzZ1BkOW5aY3ZxeUJNZXBLVXd5S2I3RDBSbDV6bElyQXVORzhCdFV2ampBZGh6NkJ1Ul9YaHZHLUZmcXYtcnRUbjduQ2dHVG9WSkdKVUZJbEY2SGhsWXZWckU2bXdNdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "AI病理切片分析預測卵巢癌患者對標靶藥物的療效反應",
+      "summary": "Medical Xpress報導，研究人員開發出一套AI系統，能夠分析常規腫瘤病理切片（H&E染色切片），預測卵巢癌患者對特定標靶治療藥物的反應性。此方法不需額外的基因定序或特殊分子檢測，僅利用臨床已廣泛使用的組織切片即可產出預測結果，大幅降低精準腫瘤醫學的門檻。研究結果顯示，AI模型在辨識潛在治療受益族群方面具有統計學上的顯著準確性。此技術若通過前瞻性臨床驗證，將有望協助婦科腫瘤科醫師更早期、更精準地制定個人化治療策略，同時減少無效治療帶來的副作用與醫療資源耗損，對提升卵巢癌整體治療品質具有潛在影響力。",
+      "tags": [
+        "AI病理",
+        "卵巢癌",
+        "精準腫瘤醫學",
+        "治療反應預測"
+      ],
+      "author": "未標示（Medical Xpress｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjEwM2FYYjlCTXQwWnZMc1Z4SlFXaWNsbnFSb2w1ajk4X1h5d3FvVlQ3TDBhZnlpREFZejlQWUhXM1JhRVVwT3JxdERGSzZSeUZqZkptSXdzc2xNdXI1Y2FmRlRVUUh5QXZKR3E1Zk1jS3RMb0xKbTZ0OXBwYVZsejlR?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "醫療AI目前推升成本而非降低：HLTH大會專家示警「通貨膨脹效應」",
+      "summary": "在HLTH健康科技大會上，業界專家指出醫療AI雖然在長遠上具有降低成本的潛力，但現階段實際上正在推升醫療支出，形成所謂的「通貨膨脹效應」。核心問題在於，現行AI應用多以提升醫院營收與提高服務量為導向，例如加速帳單處理、擴大診療容量，而非聚焦於減少不必要治療或提升病患健康結果。專家強調，唯有當AI的商業模式與病患健康改善目標一致時，才能真正發揮降本效益。此觀察對正在評估AI投資回報的醫院領導層具有重要參考價值，提示在選擇AI解方時應優先考量其是否有助於優化照護品質而非單純擴大服務量。",
+      "tags": [
+        "醫療AI成本",
+        "醫療經濟學",
+        "AI投資效益",
+        "醫療改革"
+      ],
+      "author": "未標示（MedCity News｜2026-12-01）",
+      "source_url": "https://medcitynews.com/2026/11/ai-has-potential-to-be-deflationary-but-is-currently-inflationary-expert-says/"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "美國政府擬將AI主導的照護模式納入醫療給付制度，台灣醫界同步關注",
+      "summary": "iThome報導，美國政府正研議將由AI主導或輔助的照護模式（AI-led care）正式納入醫療給付框架，包括允許AI進行初步病患評估、慢性病追蹤管理及遠距照護等應用場景的費用申報。此舉若落地，將是全球主要醫療體系中首次將AI服務列為可獨立計費的醫療項目，預計對AI臨床工具的商業化模式產生深遠影響。台灣醫界人士亦密切關注此政策走向，認為美國的給付框架設計可為台灣健保AI給付機制的未來發展提供重要參考。對奇美醫療體系而言，此政策信號有助於評估AI臨床工具的長期投資價值與可持續性。",
+      "tags": [
+        "AI給付制度",
+        "醫療政策",
+        "美國健保",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（iThome｜2026-11-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01RmVYU3BVbHZMR19meW8tclFKX3BEWThaVTgwdnNpVE5lM1hWbkJNU01ZSDYwdXRXbGpVNno5b09nSFN6bUhaRHlLRUZYUQ?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "醫療機構訓練AI模型面臨法律挑戰：病患同意權與隱私保護成核心爭議",
+      "summary": "MedCity News報導，美國多家醫療體系因使用病患對話錄音或病歷資料訓練AI模型，而遭遇訴訟挑戰。訴訟焦點集中在兩大議題：一是病患是否充分知情並同意其個人資料被用於AI訓練；二是當資料共享給外部AI開發廠商時，是否違反HIPAA等隱私法規。案例涉及醫院將院內對話紀錄提供給第三方AI公司，卻未明確告知病患，引發強烈反彈。此趨勢對正在規劃或已導入AI模型訓練計畫的醫院資訊部門具有高度警示作用，提示必須在資料使用協議、病患知情同意書及內部稽核流程上進行系統性檢視與強化。",
+      "tags": [
+        "醫療AI法律風險",
+        "病患隱私",
+        "資料治理",
+        "HIPAA"
+      ],
+      "author": "未標示（MedCity News｜2026-11-30）",
+      "source_url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "宏碁智醫攜手新加坡醫療機構，推動AI骨質疏鬆篩檢跨國研究",
+      "summary": "台灣宏碁智醫宣布與新加坡醫療機構合作，共同展開以AI技術為核心的骨質疏鬆症篩檢研究計畫。此合作將運用宏碁智醫的AI影像分析技術，針對骨密度相關影像進行自動化評估，目標是提升骨質疏鬆的早期偵測率，並驗證AI篩檢工具在東南亞族群中的臨床表現。此案例是台灣醫療AI廠商積極拓展東南亞市場的典型路徑，以臨床研究合作作為切入點，同步完成技術驗證與市場布局。對台灣醫療體系而言，此類跨國研究合作模式亦提供了將院內AI工具推向國際的可行參考，有助於提升台灣醫療AI在國際學術與臨床社群的能見度。",
+      "tags": [
+        "骨質疏鬆AI篩檢",
+        "台灣醫療AI",
+        "跨國研究",
+        "影像AI"
+      ],
+      "author": "未標示（台視全球資訊網｜2026-11-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUU1IR0hRN01TNVJXUTlDX08wUUdSNldLcG43X1k4NERFSkNIX1ZzUTJqNE1qMXBvUmktc1NUX1FEMXN1Z2g2LTQ5SjhhQ0IybEJCWG8yY0hWVkZOZFJhLXpiZEJFVW1hRlkybjlDc3YwWnFIY3QzYXNGcTl3UjRRTEVUb1NYOVp3NmRGajUzLXNZZw?oc=5"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "RSNA 2026年會焦點：AI草稿報告、乳癌風險預測與PowerScribe生態系統重整",
+      "summary": "北美放射學會（RSNA）2026年會於芝加哥登場，STAT News彙整本屆大會三大醫療AI焦點議題。其一為「AI草稿報告」（AI draft reporting）技術的進展，多家廠商展示可自動生成影像判讀初稿、由放射科醫師複核的工作流程，預計大幅縮短報告等待時間。其二為乳癌風險預測AI的最新研究成果，多個模型顯示在預測個人長期乳癌風險方面優於傳統Tyrer-Cuzick模型。其三則是PowerScribe語音辨識系統生態系的重要調整，涉及多家AI夥伴合作關係的整合與重組。上述趨勢對放射科導入AI工具的採購決策具有直接參考價值。",
+      "tags": [
+        "RSNA",
+        "放射科AI",
+        "乳癌篩檢",
+        "AI報告草稿"
+      ],
+      "author": "未標示（STAT News｜2026-12-01）",
+      "source_url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss"
+    }
+  ]
+}
