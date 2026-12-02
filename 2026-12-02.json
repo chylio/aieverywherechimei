@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月02日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "AI輔助放射科判讀準確率顯著提升：Aidoc大規模盲測研究發現臨床差異縮減逾三成",
+      "summary": "Aidoc針對旗下First Read AI報告草稿輔助系統進行同儕審查式盲測研究，分析超過20,000張CT及胸部X光影像。結果顯示，放射科醫師在AI輔助下產出報告時，CT掃描的臨床顯著差異比例較無AI使用組降低45%，胸部X光則降低31%。此研究採雙盲設計，排除主觀偏誤，為AI報告草稿輔助工具提供迄今規模最大的臨床實證數據之一。研究結果強調，AI的角色並非取代放射科醫師，而是作為輔助工具有效降低漏診與誤判風險。此發現對醫院影像科數位化策略具重要參考價值，尤其在RSNA 2026年會召開期間發布，更引發業界高度關注，後續有望加速各醫院評估導入AI報告草稿工具的決策進程。",
+      "tags": [
+        "放射科AI",
+        "臨床實證",
+        "影像判讀",
+        "AI輔助診斷"
+      ],
+      "author": "未標示（MedCity News｜2026-12-02）",
+      "source_url": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "FDA對放射科生成式AI的監管方向仍是「未解問題」：RSNA 2026年會現場直擊",
+      "summary": "在芝加哥舉行的RSNA 2026年會上，FDA代表公開面對業界對生成式AI監管框架的質疑，坦承目前對於放射科報告自動生成等生成式AI應用的監管路徑仍屬「開放性問題」，尚未形成明確政策。此表態引發放射科AI廠商及臨床使用單位的高度關注，因為當前市面上已有多家業者推出AI報告草稿及自動化工作流程產品，監管空白恐影響醫院採購決策及法律責任歸屬。FDA近年雖已核准逾千項醫療AI裝置，但生成式AI因其輸出內容的動態性與不可預測性，使得傳統醫療器材審查框架難以直接套用。此議題對醫院資訊長及法遵團隊極具參考意義，預計將持續主導未來數月的監管政策討論走向。",
+      "tags": [
+        "FDA監管",
+        "生成式AI",
+        "放射科",
+        "法規政策"
+      ],
+      "author": "未標示（STAT News｜2026-12-02）",
+      "source_url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "Harrison.ai放射科報告生成基礎模型獲FDA授予「突破性醫療器材」資格",
+      "summary": "澳洲AI醫療新創Harrison.ai開發的放射科報告草稿生成基礎模型，已獲FDA授予「突破性醫療器材（Breakthrough Device）」認定資格。此認定意味著該模型將享有更快速的審查通道及與FDA的密集溝通機會，有助於加速其在美國市場的正式上市。Harrison.ai的模型能夠根據影像自動生成初步放射科報告草稿，旨在減輕放射科醫師工作負擔並縮短報告時效。此次「突破性醫療器材」資格的取得，不僅是對該技術臨床潛力的正式認可，也是生成式AI在放射科監管路徑上的重要里程碑。在FDA對放射科生成式AI監管方向仍不明確的背景下，此案例提供了其他類似產品爭取加速審查的潛在參考路徑，值得醫院採購及法規部門持續追蹤。",
+      "tags": [
+        "FDA突破性器材",
+        "Harrison.ai",
+        "放射科AI",
+        "監管核准"
+      ],
+      "author": "未標示（Radiology Business｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUHhrcENFQy1Pd1pkV08wMDIyaERCMGc0VzVIbjFoUkh6SHppNmpUaC11bGFvSnFUaWFKNUx6blE0R1RDOERRNWVxck5GR0xULVdELUFLTEo2SVktNXJNRDlYbkE1QS1zbFc0cDJjOUJQOUw5VFhmdGRYalRHT01XVlJxOGJVbDBURDVMeHRyWEFhU01qbWJqR3Q2c3MyVENYSk02aGhxMDYxSWstZXpQdUxSaENvSWx1UXZDMk5yT2UzRGp3cmtrZGNnS2lxWnBuOXM3eDFPTmxTbHNqcUFNdWxtUzJwVVNY?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "AI上線後持續演變誰來負責？醫療AI部署後監控與治理成核心挑戰",
+      "summary": "隨著醫療AI系統在臨床環境中廣泛部署，一個關鍵問題逐漸浮現：當AI模型在上線後因數據漂移或廠商更新而改變行為時，醫院、廠商與監管機構之間的責任歸屬應如何釐清。本文探討醫療AI的部署後監控（post-deployment monitoring）議題，指出現行監管框架多聚焦於初始核准，對於AI上線後的動態變化缺乏足夠的持續性治理機制。此問題與Nature同日發表的社論「監管機構必須在初次上市後持續測試AI系統」相互呼應，顯示學界與業界對此議題的共同關切。對醫院數位轉型團隊而言，建立AI系統生命週期管理機制、設計上線後的效能監控流程，已成為AI治理不可迴避的核心任務。",
+      "tags": [
+        "AI治理",
+        "部署後監控",
+        "醫療器材監管",
+        "數位轉型"
+      ],
+      "author": "未標示（Health Tech World｜2026-12-02）",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnkwNkNxdU9ZWEloa1d3aFNUYy1JVjFwSTNUakdOTUkzdExFZ1NTbTdqRkd0MkpnVGRRejRlLXk4MWlyS2ttZ000NGRDVHN1QnZoby1MRVVSWkh0RnVOVjh5d0dUYkVIb010YTkxUHJ3TjExdEFzUDdfbnJyVEpsNldXb1lSWmZqb1liTVhGYjhGSmxBRU1kRFln?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "醫療AI治理的真正挑戰是人與制度，而非技術本身：175位醫療領導者調查揭示",
+      "summary": "一項針對175位醫療機構領導者的調查顯示，醫療AI導入的最大障礙並非技術能力不足，而是人員培訓、組織文化調適及治理架構建立等非技術性挑戰。受訪者普遍反映，AI系統的採購決策往往超前於機構內部的準備程度，導致落地成效不彰。同一時期，另一項由Healthcare IT Today發布的報告亦指出，AI治理必須同時理解技術風險與業務依賴性，兩者缺一不可。此類調查結果對醫院領導層具有直接參考價值，意味著成功的AI策略需優先投資於人才培育、流程再造及跨部門治理委員會的建立，而非單純依賴技術採購。上述發現在台灣醫療機構推動AI數位轉型的背景下，同樣具有高度適用性。",
+      "tags": [
+        "AI治理",
+        "組織管理",
+        "醫療領導",
+        "數位轉型"
+      ],
+      "author": "未標示（EIN Presswire｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQk40NjhEcGJJdGdXMU5ieUd5MjNjbkhudU52NlNmRnowbm8zRFFrMG5DRUFXWHhIZk1LWWJ4cUFlRnppNkU1b2Z1R3ZNcnNMN2Y5alBVcENVWjNYMHp2Wlp1TzJSODIxS1BTZGsxRUlDdjFqbno1RVpDaW5YdUs3TThuTVVwSVVKUjQtb1Q5YU54eWVlMXhhTUc4MkJvRjZQVkpPMzBvY0NPN00xVW5idTU1SjFfcXJLbDBENHQ2ZUM0QWVQejJ0VVhNWHRfT2E2RHJ6MUlwNA?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "醫療AI導入的投資回報率平均達3.2倍：Vizient針對醫療系統領導者的調查結果",
+      "summary": "醫療採購與績效管理機構Vizient發布最新調查報告，針對多家醫療系統領導者進行訪問，結果顯示醫療機構部署AI後的平均投資回報率（ROI）達3.2倍。報告指出，回報主要來自行政流程自動化、臨床決策支援效率提升及人力資源優化等面向。然而，業界亦同步注意到，在同一時期Modern Healthcare的報告中，部分機構反映AI的實際效益仍難以量化，且初期導入成本高昂，使ROI的計算存在相當差異。兩份報告形成對照，顯示醫療AI的財務效益高度取決於使用場景選擇、導入策略及機構規模。對醫院財務長及數位轉型主管而言，如何設計可衡量的效益評估框架，將是AI投資決策的關鍵前置作業。",
+      "tags": [
+        "AI投資回報",
+        "醫療AI效益",
+        "財務評估",
+        "醫療管理"
+      ],
+      "author": "未標示（Business Wire｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGtBRkx5SGdEVy03RzNrYnV0VHRVdm40dFIwY0NheFNyZnZOQ05ORU1CWUZPY0ppcjJqdkNNMl8tM01yc3dodmVva0E0dDBZMFlwVGtMOW5Iak1Qd1lYZWpFZWZNdFJhT3VLWEZzTTBrUnpMUWJ0SWRzejBsbnE4QVFjYkNOZUFvR0I4NkFvVWZlQ3Q3TDZwMFVXcF93U29tb25md1hYbjd5VEh4NGNfWGNjRU1ESGZFaEY4cmdOYVg0MkRDeEZlcnFOS2VJc09SNWN0Y1ZfVXlGUm1KS29NOVN1bzZhRWtlYXZuMldMV0Y?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "北榮發表AI醫療研發成果：可辨識肺黴菌症與耳疾，偏頭痛用藥療效望提前預測",
+      "summary": "台北榮總總醫院近期公開發表多項AI醫療研發成果，涵蓋三大臨床應用方向。其一為AI影像辨識系統，能有效識別肺黴菌症及耳部疾病的影像特徵，有助於提升早期診斷率；其二為偏頭痛治療預測模型，能在用藥前預測患者對特定藥物的療效反應，為個人化醫療提供依據。此次成果發表展現台灣醫學中心在AI醫療自主研發上的能量，不僅涵蓋影像辨識，更延伸至藥物療效預測等精準醫療領域。北榮同時攜手偉康科技推動智慧醫療新世代，顯示公私協作模式正成為台灣醫療AI發展的主要推進力量。上述成果對具備類似研發需求的醫療機構，在AI應用場景選擇與研發合作模式規劃上具有參考價值。",
+      "tags": [
+        "台灣醫療AI",
+        "北榮",
+        "影像辨識",
+        "精準醫療"
+      ],
+      "author": "未標示（自由健康網｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rbWJBSmc1UlFmOFA1eXdhblJ5R1R3X1pORUM3NVNlbTQzWGpFbzZGWjM0T3FWb3h1eVNQTUgyNUp6SWtrSUVmZDZHTFRaNEVZWWpJUFZKN1ZNWVRlTDg2U2VVdEw?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "實測史丹佛放射科AI判讀腹部CT：重大錯誤逾六成，人類醫師零失誤",
+      "summary": "一項針對史丹佛大學放射科AI系統的實測研究，評估其判讀腹部CT影像的臨床表現，結果引發高度關注。研究發現，該AI系統在腹部CT判讀上出現超過六成的重大臨床錯誤，而執行相同任務的人類放射科醫師則達到零失誤的表現。此研究結果與同期Aidoc發布的AI輔助準確率提升研究形成鮮明對比，凸顯不同AI系統、不同影像類型之間的效能差異可能極為懸殊。研究者強調，AI放射科工具的臨床部署前應針對特定應用場景進行嚴格的獨立驗證，不應因廠商宣稱的整體準確率而忽略特定解剖部位或疾病類型的潛在風險。此發現對醫院在引進放射科AI系統時的驗證流程設計，具有重要的警示意義。",
+      "tags": [
+        "放射科AI",
+        "AI安全性",
+        "臨床驗證",
+        "影像判讀"
+      ],
+      "author": "未標示（TechNews 科技新報｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW9wc2pwQ01DTmJXbk5kM2oydW8tZFlBRVV6dDFFd0lUYlRlOVBzbEVoRmNPZGVaYWU3cGdTVnRaTllrTXNlalZJNXBjOFI2Smxjak1DZ3p4NTREY0NIZXNQV3F4TlJhU0M5ZFVYOUJmbWlPLXJEZ1g3V1UtSXFibkFR?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "OpenEvidence與Anthropic攜手推動醫療AI全球化布局",
+      "summary": "醫療AI平台OpenEvidence宣布與生成式AI領導廠商Anthropic展開深度合作，計畫將其臨床決策支援工具推向全球市場。OpenEvidence由Daniel Nadler創辦，致力於為臨床醫師提供基於實證醫學的AI問答與決策輔助功能，其平台已廣泛應用於美國醫療機構。此次與Anthropic的合作將整合後者的Claude大型語言模型，以提升系統的醫學推理能力與多語言支援。隨著醫療AI進入全球化競爭階段，此類大型語言模型廠商與垂直醫療AI平台的策略聯盟模式，正逐漸成為產業主流。對醫院資訊科技團隊而言，了解底層模型供應商與應用層平台之間的合作架構，有助於評估採購工具的技術可靠性、資安合規及長期維護支援能力。",
+      "tags": [
+        "醫療AI全球化",
+        "Anthropic",
+        "臨床決策支援",
+        "大型語言模型"
+      ],
+      "author": "未標示（Detroit Free Press｜2026-12-02）",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNmtkZFFHcG1zS05NaUxFNVBrdlh0UzNDaFhOZUUtSTJGRUhVanFIT2tzT2dsTUdXaFBnRFdLLWlRNFhjaGR4RHN4eExmMXEyd2loNW9KMFV5dlJVTTUxZ0hobWhPUDMwWDdlVzNoa2ZrdGVBVkpsYUhGVkVLaFBQMnJsNXFRZ0Y2cUdBeU8wSVZFTjRIVHZGdzBXdXVSa0lSYmNPTE5saHRhbVZuR1VnSWp6bVRic250a0ZYLWE3eWo1V0c3UzBKWmNaaFE2enViS2tkZVE0WXI5alVU?oc=5"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "亞洲大學醫院AI模型連結腦部老化指標與阿茲海默症及失智症風險",
+      "summary": "韓國亞洲大學醫院（Ajou University Hospital）研究團隊開發出一套AI模型，能夠分析腦部影像中的老化指標，並與阿茲海默症及其他類型失智症的發病風險進行關聯預測。該模型透過深度學習技術識別腦部結構性變化的細微模式，有望在臨床症狀出現之前提供早期預警，為失智症的預防性介入提供新工具。失智症的早期診斷一直是全球高齡化社會面臨的重大醫療挑戰，AI影像分析技術在此領域的應用日益受到重視。此研究成果對台灣高齡化醫療需求同樣具有高度相關性，尤其在神經科、老年醫學科及影像科的臨床AI應用評估上，可作為重要的國際參考案例。",
+      "tags": [
+        "失智症AI",
+        "腦部影像",
+        "高齡醫療",
+        "早期診斷"
+      ],
+      "author": "未標示（Healthcare Asia Magazine｜2026-12-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZURiWUFTOU1fNDhURGFsLVk2c1FfTWRRWkhlUFR3eTVUeDdsalJxM0ZNd1B5MjNCTkNNbmxKYjB5cDVLdDl6NjRmeFhJZkVXZmRqVjdkN1Jxc3BZaC0xZnFkSENBUFFTYlk3YTZtNWdRNV9QNWpEMDR1Q3h6eTNrQTM2eG5RcnlVU2NtMHVDTkgyZVZzUGZzcHJmdGpWbG5rZWcwTFJXY01ZWkFfdlVucDEwOFlRUk1FUXFObWZveGY4dw?oc=5"
+    }
+  ]
+}
