@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月04日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.2,
+      "title": "Google發布MedGemma 2：可離線運行於手機與本地端的開放醫療AI模型",
+      "summary": "Google正式發布MedGemma 2，這是一款開放式醫療AI模型，突破性地支援在智慧型手機及本地電腦上離線運行，無需連接雲端即可提供醫療AI推論能力。此舉對資源受限的醫療機構、偏鄉診所及開發中國家的醫療場域具有重要意義，降低了對穩定網路與高成本雲端基礎設施的依賴。MedGemma 2以開放模式釋出，允許開發者與醫療機構在本地部署並針對特定臨床情境進行微調，同時強化資料隱私保護，避免患者資料上傳至外部伺服器。此模型延續Google在醫療AI領域的佈局，預期將加速醫療AI工具的全球普及化，並為醫院資訊部門提供更彈性的本地化部署選項，對推動智慧醫療在基層及偏遠地區的落地具有潛在深遠影響。",
+      "tags": [
+        "Google MedGemma",
+        "開放醫療AI",
+        "離線部署",
+        "本地端AI"
+      ],
+      "author": "未標示（The Decoder｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2ZlSjhxbnUxYWJwOHpXUmY1cGs5ZzRZME9ybHVGdGFpRkU0R0k4b0dzSUhDUFRnUDBiQU5oNDZWNVZ4RjVCMTQ5WmI5dS1MSnREX0ZreVR2THBHbEZNT3RuekJVUFJEb3JGT1lhdTFmRWRVT3otc3JYalZCN2xMV0JLUTZPNUNGZUFtNTlzZ2ZZZmJCWk9TTWlack9Ud1pzdkxTOElsY2RGZkRQclZEdVltSUxPci00VTNTNUE0OGk0Zw?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 9.0,
+      "title": "醫院生成式AI使用量爆炸性成長：STAT最新數據揭示快速擴張趨勢",
+      "summary": "STAT News最新報導指出，美國醫院對生成式AI的使用量正呈現爆炸性成長，數據顯示導入速度遠超過先前預期。報導同時涵蓋FDA對放射科生成式AI的監管方向，以及ChatGPT健康資料隱私最新動態。生成式AI在醫院的應用已從行政文書擴展至臨床輔助決策、病歷摘要、放射報告生成等核心場域。這波快速擴張帶來效率提升的同時，也引發關於法律責任歸屬、資料安全及監管空白等問題的高度關注。報導特別點出FDA在放射科生成式AI監管上仍存在灰色地帶，業界正密切關注後續規範走向。對於正在評估或推進AI導入的醫院領導層而言，這份數據呈現了同業競爭態勢及時間窗口的緊迫性，同時也警示治理配套措施需同步跟上擴張速度。",
+      "tags": [
+        "生成式AI",
+        "醫院AI導入",
+        "FDA監管",
+        "臨床AI"
+      ],
+      "author": "未標示（STAT News｜2026-12-04）",
+      "source_url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss"
+    },
+    {
+      "rank": 3,
+      "score": 8.8,
+      "title": "鴻海揭「五層蛋糕」智慧醫療架構：從算力基礎到臨床AI，三年內完成系列取證",
+      "summary": "鴻海集團於2026台灣醫療科技展上公開其智慧醫療「五層蛋糕」整合架構，涵蓋算力基礎設施、AI平台、醫療模型、臨床應用至生態系整合五個層次，並攜手逾40個合作單位共同展出。集團執行長姜志雄看好多模態醫學模型的發展潛力，表示鴻海目標在三年內完成旗下醫療AI系列產品的法規取證。此次展出的應用包含AI代理（AI Agent）、手術機器人及人機協作等臨床場域。鴻海此舉代表台灣科技大廠正大規模切入醫療AI垂直整合，從硬體算力到臨床軟體一條龍佈局，將對台灣醫療供應鏈與採購生態產生深遠影響，也為醫院在選擇AI合作夥伴時提供了新的本土選項。",
+      "tags": [
+        "鴻海智慧醫療",
+        "台灣醫療科技展",
+        "多模態醫學模型",
+        "AI代理"
+      ],
+      "author": "未標示（Yahoo新聞｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPeWtiX1NZTEFoaG1PeXhKTEZKbjVrYXdDRmJ0NEIzS3pOY19yaGJ1UmFmMWNNLWVrdUpKZWd2Q0d0OEM1RGJpOEdXX2hRdHdwN2Z5NzNEWFBSSEgyZ3JHN1o4WEhvU1VNNzNDN3pYalNPUlREOHNEX01KVGpUS1RXdG52UDd0bW1rZU40dGRuVW4zeEl4Nms3NGNvcThteUIwNUZjNE9paF9TN2xGYVZONG5pVkZaeDNELXE0NjRsc1RTaDJ1eHJSM3NVMzR0WWQxcUlIRnNhYmtWWEI1ZHhQdHpoQmF4cFVVcDJIN0hVWC0xa05nbmlFR3YzWFhJbk5JeUo2c2pIVlFvbV9lcDFiSUxRTnBfcjdLdkhjTXBkV3ZsNVlDcXhpYkowV29IbDRGd0pzVmUtVnRPTm8wa2tuelhYM0NUWm5MLXJjZi1oQmFvZlc0V2YxV1NTaFNmTko5TVZNcTNHWGg1MEFXQUZSNHJGR0dWanUtM3lvcFZ1dUp2M2Q0Vm9idXJoVlg2emxfem1RbXIyUmJ1UThjZTdfQ0lFOVh3Wm1iRmd0WHl4aFJ2Y2llYk80Y0FKSU5JS0lTcEJBbGhhVHFjdkxjckRHdXNTYWNaelF2emFpcjhXR2FQQzI3Q0RxeUZ2Q0lKZjczbEYxVWdraDg?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 8.5,
+      "title": "醫院AI訴訟案例登場：AI書記工具引發醫療糾紛，法律責任歸屬成焦點",
+      "summary": "MedPage Today報導一起重要的醫療法律案例：一家醫院因使用AI書記工具（AI Scribe）而遭到訴訟，成為美國首批涉及臨床AI法律責任的指標性案件之一。訴訟內容指控AI書記工具在記錄醫療資訊過程中出現錯誤，導致患者受到傷害。此案引發業界對於AI輔助臨床文件工具的法律責任歸屬問題的高度重視——當AI工具產生錯誤，責任究竟應由醫師、醫院還是軟體供應商承擔，目前法規尚無明確界定。隨著AI書記、環境式聆聽（ambient scribing）工具在醫院快速普及，此案可能成為推動醫療AI法律框架建立的關鍵催化劑，對正在導入或規劃導入AI臨床文件工具的醫療機構具有重要的風險管理參考價值。",
+      "tags": [
+        "AI書記",
+        "醫療法律責任",
+        "臨床AI風險",
+        "AI治理"
+      ],
+      "author": "未標示（MedPage Today｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96MG1jblBmTTktWTMxQUsxd1FmcGRqUDUxZlZkdEFod2RrU0V3RjM1bTlmeHM3R05GX3Z0a0V4UE5yVDBDT2EwYkQtWERLU24yLVVhU3c1cWhoZV9mY0RMWDZYcVFNUG8zWS1xeA?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 8.3,
+      "title": "柏瑞醫AI精準癌症基因檢測導入三總與高醫：一次分析數百項基因變異",
+      "summary": "台灣本土醫療AI新創柏瑞醫（PrecisionBio）於2026台灣醫療科技展宣布，其AI驅動的癌症精準基因檢測平台已正式導入三軍總醫院與高雄醫學大學附設醫院。該平台能一次性同步分析數百項癌症相關基因變異，大幅縮短傳統基因定序的分析與報告周期，有助於腫瘤科醫師更快速地進行精準用藥決策。此項應用結合次世代定序（NGS）技術與AI演算法，實現對複雜基因體資料的高效解讀，對癌症治療的個人化醫療路徑具有重要意義。柏瑞醫此次與指標性醫學中心的合作，標誌著台灣精準醫療AI從研究階段進入臨床規模化部署的重要里程碑，也展現台灣本土AI醫療解決方案在腫瘤學領域的競爭實力。",
+      "tags": [
+        "精準醫療",
+        "癌症基因檢測",
+        "台灣醫療AI",
+        "次世代定序"
+      ],
+      "author": "未標示（LINE TODAY｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1MWNDVWF1Tlc1aVdfLWZ4TjJwWkNsZC1WZ2M1RzM3QzNiUjRMSDV6ZlBaQ2VodUIzMTBZemdRVkNFVHFoSE85RlRFbjNfT0pCWVFfRVBn?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 8.1,
+      "title": "聯新國際醫療AI突破：腦中風篩檢時間縮短70%，機場急救從45分鐘降至17分鐘",
+      "summary": "台灣聯新國際醫療集團發表旗下AI智慧醫療的重大臨床成果：透過AI輔助腦中風篩檢系統，將整體篩檢時間縮短約70%，大幅提升時間敏感性極強的腦中風早期診斷效率。此外，針對機場急救場域的AI整合應用，成功將急救反應時間從45分鐘縮短至17分鐘，接近縮短六成。這兩項實際落地數據代表AI在急重症醫療流程中帶來的具體效益，尤其在腦中風「黃金救治時間」的把握上，時間縮短效果直接對應患者預後改善。聯新的案例也展示了AI從院內延伸至院外急救場域的整合應用模式，為其他醫療機構評估AI導入投資回報率提供了具說服力的本土參考數據。",
+      "tags": [
+        "腦中風AI篩檢",
+        "急救AI應用",
+        "台灣醫療AI",
+        "臨床效益"
+      ],
+      "author": "未標示（台灣新聞雲報｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNWDVhM1hQSlBOdTFvcW11bGU4Rm11dWlmTlRWS3FtbU9Cdzl0dFo5MkNjUm9hSWJtbkhxY3NidnlCUDJIX2c?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.8,
+      "title": "智德萬生醫與宏碁智醫攜手推出台灣首創醫療影像AI雲端訂閱服務",
+      "summary": "智德萬生醫與宏碁智醫宣布合作，共同推出台灣首創以訂閱制模式提供的醫療影像AI雲端服務，整合Microsoft Azure雲端平台，涵蓋多項AI輔助篩檢應用。訂閱制模式打破傳統醫療AI的高門檻一次性採購模式，讓中小型醫療機構也能以較低的初始成本導入影像AI輔助診斷工具，並隨需升級功能或調整使用規模。服務串聯多元AI輔助篩檢應用，預計涵蓋肺部、乳房等常見影像篩檢情境。此商業模式創新對台灣醫療AI市場具有指標意義，可望加速AI影像判讀工具在地區醫院、基層診所的普及，同時也反映出台灣醫療AI產業鏈在商業化路徑上的成熟度提升。",
+      "tags": [
+        "醫療影像AI",
+        "雲端訂閱服務",
+        "宏碁智醫",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（工商時報｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ILURHb2xOelVMakN2clNGWEdLN3pOODduNGtjMVUxWHZIXzg2UXVtbmlHZVhwVmp2a2E4RDVwamxhaTYwR1g3aHcxUW8zT0VOeFkxcGEtc0YtUWRYUFVN?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 7.6,
+      "title": "RSNA 2026放射科AI報告生成三強競逐：AI自動生成放射報告進入商業化關鍵期",
+      "summary": "MedTech Dive於RSNA 2026年會報導指出，三家公司在本屆年會重點展示其AI生成放射報告（AI-generated radiology reports）技術，標誌著這項技術正式進入商業競爭的關鍵階段。各家廠商競相展示在速度、準確性及與現有放射科工作流程整合的能力，同時強調符合FDA監管要求的合規策略。AI生成放射報告技術能大幅縮減放射科醫師撰寫報告所需時間，有助於緩解放射科人力短缺問題。然而，此類工具的法律責任歸屬、幻覺（hallucination）風險控管，以及與臨床醫師之間的信任建立，仍是業界持續關注的核心課題。對於正在評估放射科AI採購決策的醫院資訊與採購團隊，本次競逐格局提供了重要的市場參考。",
+      "tags": [
+        "放射科AI報告",
+        "RSNA 2026",
+        "AI報告生成",
+        "醫療影像AI"
+      ],
+      "author": "未標示（MedTech Dive｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzRSajdENW9FNGNDQTVVamxKclJiWEZsMFl2VVQzSFNHRk1GMk5lQ2RQbGRtR3NPSHNyYTdJLXpmaThYWDg3bnh5SXJTR1d4UmtyeDhKR2hpaHZpOEtCQVRxUWRaNEdqNG9WV19tcmc5S2tRcGpmcm1oa2NaajQzQ0ZyeVRCUzhob09jY0FreEduYlViZ3VTVFJjTHNaajZIR2FR?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 7.4,
+      "title": "Mediwhale視網膜AI獲FDA 510(k)核准：透過眼底影像評估心血管風險",
+      "summary": "醫療AI新創Mediwhale宣布其視網膜AI心血管風險評估軟體獲得FDA 510(k)核准，可透過分析視網膜眼底影像，非侵入性地評估患者的心血管疾病風險。此技術的核心概念在於視網膜血管結構與全身性血管健康狀態高度相關，AI模型可從常規眼科攝影中提取傳統人工難以辨識的微細特徵，轉化為心血管風險預測指標。獲得FDA核准代表此工具已達到美國市場的監管門檻，具備廣泛臨床部署的合規基礎。此案例也展示了AI從單一器官影像跨域預測系統性疾病風險的潛力，對眼科、心臟科及預防醫學的跨科整合應用具有示範意義，同時為醫院評估多模態AI診斷工具提供新的參考方向。",
+      "tags": [
+        "視網膜AI",
+        "FDA核准",
+        "心血管風險評估",
+        "AI診斷"
+      ],
+      "author": "未標示（Eyewire+｜2026-12-03）",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1Jrc3JoM1lfdnhTRnFGMDFxR0xGU1ZzV3FCOWE3VldtZDk4dFdqWDQySzltT011UGtRX1paZDVDYUdaWTBvdE9yaG9BR3dEZ2Y1RXFQTkxRaWVTeHhNNFhiS0x5OVFWOWI3NlN2YXBWZ0F4ZDI2bGhlV1pNY0gxQThjMjV0OEpDNlQwTENOeUppTGxYZ01QMzROOW53ZTVBdUFLUjhJeWhTZXBMM1Yxak5nMkhWTzY0T0E?oc=5"
+    },
+    {
+      "rank": 10,
+      "score": 7.2,
+      "title": "Trump政府醫療AI給付路線圖曝光：聯邦支付政策將如何影響醫療AI商業化",
+      "summary": "RamaOnHealthcare發布深度分析，解析Trump政府對醫療AI給付機制的政策路線圖。文章指出，聯邦政府的醫療AI給付策略將成為影響醫療AI商業化速度的核心槓桿，包括Medicare和Medicaid如何定義AI輔助診斷工具的可報銷範疇，以及相應的計費代碼（CPT codes）建立進程。在缺乏明確給付框架的情況下，許多醫院即便認可AI工具的臨床價值，仍因財務模型不清晰而遲疑導入。報導分析了政府可能採取的幾種支付模式，包括基於品質的給付、捆綁付款及成效導向模式，這些政策走向將深刻影響醫療AI供應商的商業策略以及醫院的採購決策時程。",
+      "tags": [
+        "醫療AI給付政策",
+        "美國聯邦政策",
+        "AI商業化",
+        "醫療保險"
+      ],
+      "author": "未標示（RamaOnHealthcare｜2026-12-03）",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQYXpPYUYzdFhnblE0OW01dGJCVzV1Q3dNblFybUJvT1lZRGpkMVMzYW55M0lnMmhnMk5iVkxfdEdIS25PaThvTnNqOTQ0ZjQzX3NuS3pkalU4T0hWVHk5b09TVDVkM2Y5ODlOb2ZsYUM5VjQyR21qVQ?oc=5"
+    }
+  ]
+}
