@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月05日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "AI助放射科甲狀腺報告完整度提升50%：RadNet大規模臨床數據揭示AI輔助草稿的實質效益",
+      "summary": "放射科AI公司RadNet發布最新臨床數據，指出透過AI輔助報告草稿功能，放射科醫師在甲狀腺超音波報告的完整度提升高達50%。此一結果來自RadNet旗下數位健康部門的實際部署案例，顯示AI生成初稿不僅減少遺漏項目，也加速報告產出流程。甲狀腺超音波報告向來需要遵循TI-RADS等結構化標準，格式要求繁複，AI輔助填寫正好切中痛點。這項數據在RSNA 2026年會後持續受到業界關注，說明AI放射科報告生成已不只是概念展示，而是進入可量化臨床成效的落地應用階段。對於醫院影像科管理層而言，AI輔助草稿可作為提升報告品質一致性的系統性工具，同時也為AI放射科工具的採購評估提供了具體的績效指標參考。",
+      "tags": [
+        "放射科AI",
+        "報告生成",
+        "臨床成效",
+        "影像醫學"
+      ],
+      "author": "未標示（Radiology Business｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa3hkZnJyRDljem5OSHJwdnJ5U0pob2NScmctc3kxdGUxRFMxLXQ4UXB0eElOVXhvWXY3RlUycTlwZzdXWXFmTWUtOTlTREtzcWVuT1dqN3ZEWWppTHFmZ3lzZmh5dG56TVFZOU8yUlZiaV95U3VNUjRNS1g1WjBaU3NCSm1vVjQ0UzBUUmRKNWM5eGtOOVZHOTd2c2lLeU94VVhrUE93QmJkNXEteVpGNTRfTFRiajdjMmpneHdsZG90VkZoMk5Ua1VhWnBid0lpcUZVd2hJMzZpTnluNXZV"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "ACR正式啟動醫療AI認證計畫：放射科AI進入品質管制新里程",
+      "summary": "美國放射學院（ACR）宣布正式推出針對放射科AI工具的認證計畫（AI Accreditation Program），標誌著放射科AI從「自由市場」走向系統性品質管制的關鍵轉折。該計畫旨在為醫院採購與部署AI工具提供第三方認證依據，評估項目涵蓋演算法性能、資料品質、臨床整合流程及後市場監控機制。此舉呼應近年來學界對醫療AI基準測試混亂的批評，也為醫院採購委員會提供更明確的選型框架。對於已部署或正在評估放射科AI的醫療機構而言，ACR認證未來可能成為供應商遴選的重要門檻，並影響院內AI治理政策的制定方向。此一發展與RSNA 2026年會的討論脈絡高度呼應，顯示放射科AI的監管與認證生態正快速成形。",
+      "tags": [
+        "放射科AI",
+        "AI認證",
+        "醫療品質",
+        "ACR"
+      ],
+      "author": "未標示（AuntMinnie｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQendLalAyM3doYkd4Zzd5RmZnU05kOThZOEFGNS11TGJ0SFZlYWxvS1VBUFY3OXBQemxpQzRZT3BTaVNHaUJrR3MxOVo5R1NXcEU1QWxmUVlYWnExZUV5bXBlMEJDY1g1TVJUZi1iTEc5UXZwWUYySktsd1ZiYzNGUi1RMXllcXNwLWI1U0RHODZ2YzZhcGNjblFCQkxJcFE3YXlsUjVNN0FDeXFoN3FDb3FraXlMdUU0NHc2T09tQQ"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "AI病理檢測可預測乳癌復發風險：1,700名病患大型研究結果公布",
+      "summary": "一項涵蓋1,700名乳癌病患的大型研究顯示，AI病理影像分析工具可有效預測乳癌術後復發風險，為臨床分層治療決策提供新工具。該研究透過深度學習模型分析組織切片影像，識別與復發相關的細胞形態特徵，並建立風險評分系統。研究結果顯示AI評分與實際復發率具有顯著相關性，且表現優於或不遜於部分傳統基因檢測方法。乳癌術後輔助化療決策長期依賴Oncotype DX等基因檢測，AI病理分析若能提供同等甚至更高的預測準確度，將有望大幅降低檢測成本並縮短等待時間。對於腫瘤科及病理科而言，此研究指出AI病理輔助工具在乳癌精準醫療中的潛在臨床應用價值值得持續關注。",
+      "tags": [
+        "AI病理",
+        "乳癌",
+        "復發預測",
+        "精準醫療"
+      ],
+      "author": "未標示（Clinical Lab Products｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMW5nSnRmTGRCdjlpVHRuVFpkYzd4cHZDU2RmYkU0OUgyNElicUE2RWpXQ3c1aGNSWnNzbFhDeGFMTVVRQVdQTDhCdFA2cTZTSFpzaXFBcXByWDNnMUs1emZDODdpOTlucGJrSnc1RDI5NG0xR0FlLU01LUxUZ0kzTURwa25OVVl4cjAwZ3dtR2ZDcksxazhLMGEzZ0c"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "AI放射科平台New Lantern獲5,500萬美元B輪融資：瞄準取代放射科傳統遺留軟體",
+      "summary": "AI放射科平台新創公司New Lantern宣布完成5,500萬美元B輪融資，由Bessemer Venture Partners領投。該公司主打以AI原生架構全面取代放射科現行的傳統資訊系統（如RIS/PACS），整合影像判讀輔助、報告生成、工作流程管理等功能於單一平台。此輪資金將用於擴大臨床部署規模及強化AI模型開發能力。在RSNA 2026年會後，放射科AI商業化競爭持續加溫，New Lantern的大額融資顯示投資市場對於「AI原生放射科作業系統」概念的高度信心。對於醫院資訊及影像科管理層而言，此一趨勢意味著未來放射科資訊系統的採購選項將從傳統軟體廠商擴展至新世代AI整合平台，採購策略需及早因應此一典範轉移。",
+      "tags": [
+        "放射科AI",
+        "醫療新創",
+        "融資",
+        "工作流程"
+      ],
+      "author": "未標示（citybiz｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzFER3J1UjdYUHFkTm1TNDZMX2t1UlhrcGg0Uzk5dmdSLXB6dTVvMFNPODF6RmM3Rk02M2VDNE90MzhWYXplaU5kRTlYTnpMQXM0NThJczJNdDdWOXV6c2NsYUFZR2Fmc1FIR1dqbFFCU1gzQUZYRGh0YmV0YU9vS3VnMEk0UkMyZW9BZ3pfbVZtMWFnXzZfWEhUcWttZnNUNnBGdkxfVHE5RGVRUVFuQ1hUc2VEay0xUUlTNXN4enFId19QMjJFUjVMQVJRX2lEUUhiMGlVRVdYajA"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "Leica Biosystems整合Ibex AI工具至數位病理平台：臨床AI病理判讀生態系加速整合",
+      "summary": "國際知名數位病理硬體大廠Leica Biosystems宣布將以色列AI病理公司Ibex Medical Analytics的AI分析工具整合至其數位病理平台。Ibex的AI工具可針對多種癌症組織切片進行自動化初步分析，包括前列腺癌、乳癌及胃癌等，並可標記異常區域供病理科醫師複核。此次整合意味著醫院無需更換硬體設備，即可在現有Leica數位病理工作站上直接使用AI輔助判讀功能，大幅降低導入門檻。對於已投資Leica數位病理系統的醫療機構而言，此整合提供一條低摩擦的AI病理升級路徑。隨著數位病理平台與AI工具的深度融合加速，病理科的AI採購決策將愈來愈向整合生態系靠攏，而非單一AI軟體的點狀導入。",
+      "tags": [
+        "數位病理",
+        "AI病理",
+        "平台整合",
+        "臨床AI"
+      ],
+      "author": "未標示（Clinical Lab Products｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa1ZDYkFNV3ZRN1RkZlZYM1J2Tl84TlQzZ200LWlyaG81c1BabWNWUFJMNDlscTR4Ym1uZFBkNHpzVzVyeXg1M3NJSXlsMEpnX0hUQnplT0Qta00zeVRxRFRkUlhXWDZmR0N2R3FhUFk2TVphRk4yMG9Md2N0S2ZyMV9oYm4wQmNqNk5CRXQ2b0RiU2RsLWlLZ1JLbjFDSWlRNDVrRHR1WVlsaDFtbG9uakNEcmphejFaSG4yTzg5c24zWjg"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "AI正在「內部接管」製藥產業：Anthropic等大型AI公司深度滲透藥物研發流程",
+      "summary": "MIT科技評論深度報導指出，以Anthropic為代表的前沿AI公司正以前所未有的速度滲透製藥產業核心流程，從藥物靶點發現、化合物設計、臨床試驗設計到監管文件撰寫，AI代理人（AI agents）正逐步取代傳統的人工作業環節。報導以「從內部接管」（hijacking from the inside）比喻此一趨勢，顯示AI在製藥領域的角色已不再是輔助工具，而是主動參與決策的核心角色。Anthropic執行長Dario Amodei曾公開表示，AI將在數年內壓縮數十年的生物醫學進展。對於醫院藥事委員會及研發部門而言，AI驅動的藥物研發加速將帶來新藥上市時程縮短、適應症擴展加快等連鎖效應，醫院藥物政策的更新頻率也將隨之提高，值得提早布局因應。",
+      "tags": [
+        "AI製藥",
+        "藥物研發",
+        "Anthropic",
+        "生成式AI"
+      ],
+      "author": "未標示（MIT Technology Review｜2026-12-04）",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "Tampa General醫院攜手K Health推出AI虛擬基層醫療服務：覆蓋佛羅里達全州",
+      "summary": "美國Tampa General醫院宣布與AI醫療公司K Health合作，在佛羅里達州全境推出AI賦能的虛擬基層醫療服務。K Health的AI系統可透過症狀分析、病歷回顧及臨床決策支援，協助病患在線上完成初步評估並媒合適當醫師進行後續診療。此合作模式將醫院品牌與AI虛擬診療平台結合，旨在解決區域基層醫療可近性不足的問題，同時舒緩急診壅塞現象。對於醫院領導層而言，此案例展示了大型醫療系統透過AI虛擬照護延伸服務觸角的可行路徑，也凸顯AI基層醫療在擴大醫療可近性方面的戰略價值。隨著AI虛擬照護市場快速成長，醫療機構如何在品質管制與規模擴展之間取得平衡，將是關鍵的治理挑戰。",
+      "tags": [
+        "AI虛擬照護",
+        "基層醫療",
+        "醫院數位轉型",
+        "遠距醫療"
+      ],
+      "author": "未標示（HIT Consultant｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE9yb05UUU1raElGTURrTVJEWTF6Ujg5cDc3SE1LX0phNkxpS1dmNjBlc25EVzZJMjhGWjA4eGhwenkxVWh6MHU3cnJYZ1hzdkRWdzZ2R1ZQUWtRUWJuZlZ4Q0xzbXdLZEN4TFowMnJCV21RVFM0UERGdEcwMVh3Y0RDSHpBTjZicUdsZ0ZMNTlPWmlFQXYzYUwxQzFocC12OHQzRElwREJrQ3JaeHc"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "成大醫院展示AI輔助中風取栓縮短29分鐘：2026台灣醫療科技展四大智慧醫療亮點",
+      "summary": "成功大學醫學院附設醫院在2026台灣醫療科技展中展示多項AI臨床應用成果，其中最受矚目的是AI輔助急性缺血性腦中風取栓術工作流程，透過AI影像判讀與流程自動化，將病患從入院到取栓手術開始的時間縮短約29分鐘，對腦中風黃金救治窗口具有重要意義。此外，成大醫院亦展示AI輔助早期癌症偵測、智慧護理決策支援及遠距照護等應用。腦中風時間縮短的量化成果尤具說服力，顯示AI在急重症照護流程優化上已超越概念展示，進入可驗證臨床效益的落地階段。此案例對台灣各大醫學中心的神經科及急診科主任具有直接參考價值，也為醫院推動AI急重症照護整合提供具體的臨床實績依據。",
+      "tags": [
+        "腦中風AI",
+        "急重症照護",
+        "台灣醫療AI",
+        "臨床成效"
+      ],
+      "author": "未標示（Yahoo新聞｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQMTVULTFYNDJ4VkpYa3A4cGFaM3I1eGphZ2p1OGdFOU4yX2Vna0lPb2pQLVRzdm9fS0J4OU51NHA3czkwWDRnRjhFMU44T1VXTFdVelNmd2pTWWlObElhM2puMkxXY1Vuem96YjF2WWVqdDBtc3dCMXlJWnpmUENZdE9yb0VVaGk0aEdRREhFRGZaXzkwMGV2RWJYenJ3bEJHN3dkaHk0eTY3c2J5cVlQVjBXMEV3Tlctb19FVlItVGVuaHRreUNuRldkYy1YNzNtZVpVbnNEY2RGemg1bElOZFA2bzVtRE1WX3RZbm5rX0NoVnFBZGFIWDRab2VFQzJ1Y05VNGc0RGZiMHh3UDZFSGYyenZrLUVFSlp0Vkt5OTlaSzljem40T3phZmFwM3p2TWxLR1ZrV3ZDek5zRjItb2VwanVJWjNDVnF1MEJyeU4wYkpqb3BkQ0lJTzlqWFhZNnB3enNnNGFDdWxoajhpMG4tQm9nR3V0RFo5bVVFSUVkVDh4UGhkYjFTN0pmZVFybTFsWmJTY1N6bXBJWnJDVXVjNjdIN0g3MVNnTA"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "Lancet通訊：AI將重塑醫學研究全流程——從假說生成到試驗設計與發表",
+      "summary": "《刺胳針》（The Lancet）刊出讀者通訊文章，呼籲醫學界正視AI對研究全流程的結構性衝擊。作者指出，AI在臨床應用的討論已相對成熟，但AI對研究方法論本身的顛覆尚未獲得足夠重視。最新證據顯示，AI不僅可輔助假說生成，更可參與試驗設計、數據分析乃至論文撰寫等環節，預示「以人類啟發、AI執行」的研究模式將成為新常態。文章同時強調，此一轉變帶來科研倫理、偏誤控制及研究真實性等新挑戰，呼籲學術界與期刊制定相應的AI使用規範。對於醫院研究部門及臨床科主任而言，此一趨勢意味著未來研究型醫師的核心競爭力將轉向AI協作能力，而研究倫理委員會的審查範疇也需與時俱進納入AI研究流程的監管。",
+      "tags": [
+        "AI研究方法",
+        "醫學研究",
+        "研究倫理",
+        "生成式AI"
+      ],
+      "author": "未標示（The Lancet｜2026-12-05）",
+      "source_url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02144-6/fulltext?rss=yes"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "醫療AI評分排名因評估方法不同而大幅波動：研究揭示基準測試體系的根本缺陷",
+      "summary": "Telehealth.org援引最新研究指出，相同的醫療AI模型在不同評估方法下，其性能排名可能出現顯著差異，凸顯目前醫療AI基準測試體系缺乏標準化的根本問題。研究發現，資料集選取、評估指標定義及測試情境設計的差異，均可導致同一AI工具的臨床表現評分大幅波動，使醫療機構難以依據現有評測結果做出可靠的採購決策。這一問題與ACR推動AI認證計畫的背景高度相關，也呼應學界近年呼籲建立統一醫療AI評估框架的訴求。對於醫院資訊委員會及臨床科主任而言，此研究提示在評估AI工具時，應要求廠商提供多元情境下的驗證數據，而非僅憑單一基準測試結果作為選型依據。",
+      "tags": [
+        "AI評估",
+        "基準測試",
+        "醫療AI採購",
+        "AI治理"
+      ],
+      "author": "未標示（Telehealth.org｜2026-12-04）",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUdKell6Vi1EeDhJT3lmdUhaNE8xbTVDOW5Yemxva1lPYXNmZS1BMXF0TzYtVF9XQW9lQTMxWnlPZURURkdGYzh0dmZMV2hzVkZmbUhmc090Vl9PNVlFelk1dEp6Xy1oU2cwSTB0WUtpTk03RnlsV1lRVEI2QllLX3p4YXVQbUw0ZlYyRjlhSy10YUhwakw0VS1Ib0FDQTNCX2liQXJB"
+    }
+  ]
+}
