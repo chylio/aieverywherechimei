@@ -1,0 +1,117 @@
+{
+  "date": "2026年12月06日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 8.5,
+      "title": "醫療院所導入生成式AI：專家示警工作流程與數據偏誤風險",
+      "summary": "隨著生成式AI在醫療機構的應用日益普及，專家發出警示，指出在導入過程中存在兩大核心風險：一是工作流程整合不當，可能導致臨床決策鏈斷裂或資訊傳遞失誤；二是訓練數據中的偏誤問題，可能使AI系統對特定族群產生不準確或不公平的預測結果，進而影響診療品質。專家強調，醫療機構在引進生成式AI前，需嚴格評估數據來源的代表性與多樣性，並建立明確的人機協作規範，確保AI輸出結果有人工審核機制。此外，工作流程的重新設計與員工教育訓練同樣不可忽視。這些提醒對於正積極推動數位轉型的醫院領導層與資訊團隊而言，具有重要的風險管理參考價值，尤其在規模化部署前應有完整的試驗評估機制。",
+      "tags": [
+        "生成式AI",
+        "數據偏誤",
+        "工作流程風險",
+        "醫院數位轉型"
+      ],
+      "author": "未標示（商傳媒｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPbXlQcXRFT0EtX0Zlbmt5dWYybzlBelRDWnlVdm1aY1dtN3FUQXp1cEJtWDdpeVE3Wmg5QS1WUDJMRjJZWnNxazR0VFhWZTRRVkFxdmUtNjRmdkhhZ1BzS3V0VVBLOFJoYU0tUEVqS1g1ZXV2c1RXcTJ0U3VMQjRwYmYwdzR4dHRoX1lvc1NZakVfbmpPV1U4b1ZsQWZqZUVKWGdPOWs3Rk40Rk5GYmpERmZVdEtSNktBT1Q3UmRBLTJ3Wk9iYkNCcUtXa2tSUVRXTnlHYWUzbGgzOHZJalRpczJfTmwyTXlRR3BpZFMya0xpOWNKUEtPYXNCNm1mRC1ZVllsVmQ5NHdYNm1MSktaOWl6NU9HRjUyazhBTjhTTXRqMW1obEtCTW9IRjY5TjU4eTdZOUdtTVRUeXNnb0ZCcHBwNVdPWjlGNUVlWEIyUW91dGd2Tml1aWJvekNfcHBrWXpYWlZxOHl3VVBpc0ZmR0t0eU9IR21pZG5QWW1QRkVaX081dHVmXw"
+    },
+    {
+      "rank": 2,
+      "score": 8.0,
+      "title": "英國擴大AI乳癌篩檢應用：檢出率提升近14%",
+      "summary": "英國國家醫療服務體系（NHS）持續擴大AI技術在乳癌篩檢中的應用，最新數據顯示，AI輔助篩檢系統使乳癌檢出率提升近14%，成效顯著。此一突破性結果來自大規模臨床導入，AI系統協助放射科醫師分析乳房X光影像，能有效辨識人眼易於忽略的早期微小病灶，降低漏診率。英國衛生當局表示，計畫進一步將此系統推廣至全國更多篩檢中心，以應對放射科醫師人力短缺的挑戰。這項結果不僅為AI影像判讀的臨床效益提供強而有力的實證支持，也為正在評估乳癌篩檢AI導入方案的醫院提供重要參考依據，顯示AI在提升篩檢敏感度、改善早期癌症偵測率方面具備相當潛力。",
+      "tags": [
+        "AI乳癌篩檢",
+        "影像AI",
+        "英國NHS",
+        "癌症早期偵測"
+      ],
+      "author": "未標示（商傳媒｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOaG1adXF4ODJZSVB4Q0lETWxrVXE1aUVzcHVjX3VGa2FzOEVEVUgxZHNkMXRKamdqRWpHSWFWYTNNTW9IaTZIQ1pSY1pHMl9RWHZFNGRfaDRzVTM2ZDdhUVV5WF9pUlhJX1RFVHlrTkNieEtURl9XWF9TMm0xcXBJOVhEd2psNmdQcXc4TXplSTlXbWRhYmF4eDVGWE1oS1h4Uk1BV215a3QyM0RQZjBwMlVSQ25tQUdwcHVJaUN0d0FDT18wTmEybnYzYkpfdnJrRTZVdm5KVnNJTU01OVFnUE5YSUNBNlJHZ0lOTS1DNGNQUExVQ1p4SEpSbjZRNm13a2Z0ZWlVRElXNTgwTC1CY2dFU19sejcwdHQzakN2MEJlaVJNZGVBTjN6SlpwN2NHcHFnOGRLYU1MNTBEUDVGNkdITkxtMEhOcVhXbXFHeTNUbHpoenZMMWtNalF2ZGVDS29mQnMxaF9jRzkz"
+    },
+    {
+      "rank": 3,
+      "score": 7.5,
+      "title": "RSNA 2026膝關節異常偵測AI挑戰賽揭曉得獎團隊：肌肉骨骼影像AI進入新里程",
+      "summary": "美國放射學會（RSNA）在2026年會上公布年度AI挑戰賽結果，本屆主題聚焦於膝關節異常自動偵測，吸引全球多支研究與產業團隊參賽。優勝團隊開發的AI模型在半月板撕裂、韌帶損傷及軟骨病變等多項膝關節異常判讀中，表現出色，準確率達到臨床應用標準。此挑戰賽結果不僅展現肌肉骨骼影像AI的技術成熟度，也為臨床導入提供了基準參考。RSNA主辦此類競賽的目的在於加速放射科AI工具的標準化評估與商業轉化，協助醫療機構選擇可信賴的AI解決方案。對於放射科及骨科主任而言，此賽事結果可作為評估相關AI採購方案的重要參考指標，亦顯示肌肉骨骼AI判讀正朝向可量化、可驗證的方向發展。",
+      "tags": [
+        "RSNA",
+        "肌肉骨骼AI",
+        "放射科AI",
+        "AI挑戰賽"
+      ],
+      "author": "未標示（Applied Radiology｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbExqOW9EQkFQMzQ5NTFhQlZIQ3VPckFBb3Y5bjFVX3FDS3BiMXIxejNQcHE5YllZQjU4SDBxd2VoLU5YY1hvRDUxajFNZ0hOYmhnSmw4U0h1ZXFKeVBiOWJhMWs0emtJX0ZxZENfUlZoc0hsZm9fY3ZSdDA4MFQ3T0hkVHFabzh1S2xSUmF1YzJ2MWFhaUg5aE16WXF1NUxuWi1WOEwzN21BY0I4"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "醫療AI的「人機迴圈」該如何取捨？REDMOD後的倫理反思",
+      "summary": "美國黑斯廷斯生命倫理研究中心（The Hastings Center）針對醫療AI中「人機迴圈（human-in-the-loop）」設計原則發表深度評析，探討在REDMOD（放射科AI決策自動化規範框架）實施後，哪些臨床決策環節仍必須保留人類判斷、哪些可適度授權AI自動執行。文章指出，並非所有醫療決策都需要同等程度的人工介入，關鍵在於依據風險層級、決策不可逆程度及患者影響大小，建立差異化的監督機制。過度強調人機迴圈可能導致AI效益無法充分發揮，而過度自動化則帶來責任歸屬模糊與倫理風險。此研究對正在制定AI治理政策、設計臨床AI部署框架的醫院領導層與資訊長具有重要的政策參考意義，尤其在責任分工與倫理規範層面提供了系統性思考框架。",
+      "tags": [
+        "醫療AI倫理",
+        "人機迴圈",
+        "AI治理",
+        "臨床決策自動化"
+      ],
+      "author": "未標示（The Hastings Center for Bioethics｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3k4dDVkd3RMaGN4TnRoVVNaSzJnUXYyV3AzaThGTncyb1JYNzZmQkk2dklPRm5WMHlFQUFMZDlJdExqS3Itd2N5Qks4TjVpcm1BZUNIcW5VV1FyN1Y3akExMG1GeG5vaGM1d3pyd18wcEJocllNMzd6SzA1Sy01eEJlSnFsN0ZHY01kbTVOMFdNT3VGYzM3bE9PTEkwRDRNSTJ5dFE5ODBRX2l0bHFoTHFn"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "國軍醫療體系亮相台灣醫療科技展：AI戰傷救護系統與微型心室輔助器成最大亮點",
+      "summary": "國軍醫療體系在2026台灣醫療科技展中展出48項創新成果，其中以AI輔助戰傷救護系統及微型心室輔助器最受矚目。AI戰傷救護系統整合傷情辨識、傷亡分類（triage）與救治決策支援功能，能在資源有限的戰場環境或大量傷患情境下，協助醫療人員快速做出處置判斷，提升救治效率。微型心室輔助器則代表台灣在高端醫療器材自主研發上的突破。此次展出不僅彰顯台灣軍民兩用醫療科技的整合能力，也凸顯AI在緊急醫療與災難救護場景中的應用潛力。對於急診醫學、重症醫學及醫院緊急應變規劃等領域，此類AI輔助分診與救護系統的發展趨勢值得持續關注，未來亦可能應用於大規模傷亡事件（MCI）的院內應變場景。",
+      "tags": [
+        "AI戰傷救護",
+        "智慧醫療",
+        "台灣醫療科技展",
+        "緊急醫療"
+      ],
+      "author": "未標示（蕃新聞｜2026-12-06）",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaEctUDFpb3JQQ21JUzlDaXM0R2JhZTh5azZtRlJ6UURabGw1dUNIc2tLdVl2UFJUWTdKR2hXRl8zdVpRYzNscDMxQUhSd3J0N0E"
+    },
+    {
+      "rank": 6,
+      "score": 6.5,
+      "title": "長庚醫療50週年舉辦AI領航醫療國際論壇：多國攜手共推智慧病房與照護革新",
+      "summary": "長庚醫療財團法人慶祝創立50週年，同步於2026台灣醫療科技展舉辦「AI領航醫療新未來」國際論壇，邀集多國醫療AI領域專家共同探討智慧病房、AI輔助臨床決策及跨國醫療合作的最新進展。論壇聚焦於AI在住院照護、慢性病管理及遠距醫療的實際應用案例，並展示長庚體系內部導入AI工具的成果與挑戰。此活動不僅標誌著台灣大型醫療體系正積極從單點AI試驗邁向系統性整合部署，也顯示國際醫療AI合作網絡的持續擴展。對於台灣醫療機構的領導層而言，長庚在大規模體系中推動AI的策略與執行經驗，提供了可參照的本土模型，有助於評估自身數位轉型路徑與進程。",
+      "tags": [
+        "長庚醫療",
+        "智慧病房",
+        "醫療AI國際合作",
+        "台灣醫療科技展"
+      ],
+      "author": "未標示（工商時報｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqRkI1eF9KZXNING5qSHZILWdxbFQwQUxZYlFjWjV1YzZYcHVjRVY5b3BaVERiUHp4cTBKOVlWdlRpMzVDZ3hLQ0oxRkU0eDZFR1piOEVQRk01eDhiTzJj"
+    },
+    {
+      "rank": 7,
+      "score": 6.5,
+      "title": "彰基邀國際專家共議：AI翻轉醫療與偏鄉智慧照護的台灣實踐",
+      "summary": "彰化基督教醫院於2026台灣醫療科技展期間舉辦國際論壇，邀集國內外專家共同探討AI如何翻轉傳統醫療模式，特別聚焦於偏鄉醫療資源不足的挑戰與解方。論壇中展示多項AI應用成果，包括遠距診療輔助、AI影像判讀在偏遠地區的部署，以及利用AI縮短偏鄉患者就醫等待時間的具體案例。彰基長期深耕中部偏鄉醫療服務，此次結合AI科技的策略升級，凸顯台灣地區醫療院所正嘗試透過技術創新解決醫療不平等問題。對於正在規劃偏鄉或離島AI醫療服務布局的醫療機構而言，彰基的經驗提供了兼顧技術可行性與在地需求的實務參考，也呼應國際間利用AI縮短城鄉醫療差距的趨勢。",
+      "tags": [
+        "偏鄉醫療AI",
+        "彰基",
+        "智慧醫療",
+        "醫療不平等"
+      ],
+      "author": "未標示（udn｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1dDF2Wmh1NGctOWYxeHN3SWxiblRDYnBDaEN6QnY5MGZud29oUGQ5QjlzaFhRQjlhaTJ2RmlMWUJWSGRSai1zemkyTjhpaE1o0gFWQVVfeXFMT2hqWndIck10eGQ3SEUzZ3VoQ2RsNjEtYy1OcFJ0WWcwQUV3bzlGYXJKc3BNSVppek1EVVRzVUlqckFmcElQZngyN0p1eWJ3emNjSHhVS2c"
+    },
+    {
+      "rank": 8,
+      "score": 6.0,
+      "title": "醫療AI導入失智預防：AI智慧工具助早期識別高風險族群",
+      "summary": "台灣醫療機構正積極導入AI技術於失智症預防領域，透過整合認知功能評估、生活型態監測與生醫數據分析，建立早期預警模型，協助臨床團隊識別高風險族群並提早介入。相關AI工具可分析語音、步態、睡眠品質及認知測驗結果等多維度數據，提供失智風險評分，使醫師在疾病進展前採取預防性措施。隨著台灣高齡化社會加速，失智症患者人數持續攀升，AI輔助早期篩檢與預防策略的重要性日益凸顯。此應用方向對神經科、老年醫學科及社區醫療團隊均具有直接的臨床參考價值，同時也呼應健保署推動預防醫學與主動健康管理的政策方向，有助於減輕長期照護體系的負擔。",
+      "tags": [
+        "失智預防",
+        "AI早期篩檢",
+        "高齡醫療",
+        "認知功能"
+      ],
+      "author": "未標示（Yahoo新聞｜2026-12-05）",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeXpIMVltOGRBQ0xZMGVSNjRUaGZsdFhBM1FTODdhYWVNdlE0bkZJamRYM3ZEMm80NGxJUFlTdXZCLUp4WndIR3ktS2wzdnBGYVR2MUxhSEdtd1ZoMDBIdVd4QlBabG1QOVF2amZTX3N4cDJVcTdkdldjYUxCWjN6Q0Z6U2EyZTVRdDJabkRHSzlUd05sM3lWY2p1YnFXVzQ2NTVLMThBMUs5T0tJM2l4Y1BSbmFORERfWWhMTlpvZVhRMkxtd1pJbkg0ZC1qSERWUHJtRXJJLTJTM0x5bVpzQjJVX05oRHVJMjdFbkhVU1dmbkU"
+    }
+  ]
+}
