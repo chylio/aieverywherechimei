@@ -1,0 +1,89 @@
+{
+  "date": "2026年12月07日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 8.5,
+      "title": "鴻海醫療AI模型SaMD完整取證目標：2至3年內完成系列認證",
+      "summary": "根據Digitimes報導，鴻海（Foxconn）正積極推進其醫療AI模型取得完整軟體醫療器材（SaMD）監管認證，預計在2至3年內完成系列產品的法規審核。鴻海此前已揭示以「五層蛋糕」架構為核心的智慧醫療策略，涵蓋從算力基礎設施到臨床AI應用的完整生態。此次明確提出SaMD認證時程，顯示其已從概念規劃進入實質法規佈局階段。SaMD認證是醫療AI產品進入臨床採購市場的關鍵門檻，鴻海若能如期完成，將在台灣及國際市場形成重要競爭優勢，同時也對現有醫療器材商形成壓力。對醫院採購端而言，了解主要供應商的取證進度，有助於評估未來導入時程與風險。",
+      "tags": [
+        "SaMD認證",
+        "鴻海醫療AI",
+        "法規監管",
+        "智慧醫療"
+      ],
+      "author": "未標示（GNews-Medical AI｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHlsaWI0bndHTU8tSXhzWENtNklUazI5OE16clJ6UkNaMG9ZSGQ3VGJTZTQ4Nlo1bmhKakk3NzZ4YURQNWdlWkZheTZPWGNrb1EwNmt5NGFka1RsOGp3eVhQRE5SNVY0cWRObnA1TktkRW1wcHZNNWQyc1hSX1VaSUtfYmg0SHZnQ3NlcE1PMEpLOF9O?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 7.5,
+      "title": "2026 AI創新獎頒獎：國科會攜手企業共同驗證台灣醫療AI成果",
+      "summary": "國科會於2026年AI創新獎頒獎典禮中，宣示將持續與企業合作，共同推進醫療AI的臨床驗證工作。此一政策方向意味著台灣政府正式將醫療AI的落地驗證納入國家創新體系，透過產學研協作機制，加速醫療AI從研發階段進入具備實證依據的臨床應用。對醫療機構而言，此類由主管機關背書的驗證協作計畫，有助於降低導入AI工具時的法規不確定性，並提供更具公信力的臨床證據基礎。此外，獲獎的醫療AI案例也反映出台灣本土醫療AI生態系的技術成熟度正在提升，對評估本土vs.國際AI解決方案的採購決策具有參考價值。",
+      "tags": [
+        "台灣醫療AI",
+        "國科會",
+        "AI驗證",
+        "產學研合作"
+      ],
+      "author": "未標示（GNews-台灣醫療AI｜2026-12-06）",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXAtTUgxUm9JOVhSZWFhSkhkMVFRQ1BuUHkwcVBMV096bjF6cXNkcVdoWjZGbUJ4NzduQmNFUEgwcnR1STVIZW4tZ1ZEX2EtSlZobG5jdVppMUZURTl4MFk3bUlTMkd5OHJ4d2o5MU9vUEVUR1FIMTdES2pqZlpFbXVzZjFKQXRXQjNLUnpyT1RRMmY3TmRna1V0VU1nN29nQkxz?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 7.0,
+      "title": "MedGemma 2深度解析：Google 270億參數開放醫療AI具備工具呼叫能力",
+      "summary": "技術媒體shattered.io對Google最新發布的MedGemma 2進行深度技術解析，重點聚焦於其270億（27B）參數規模及工具呼叫（Tool Calling）功能。工具呼叫能力使醫療AI模型得以與外部資料庫、API及臨床資訊系統進行動態交互，大幅擴展其在臨床工作流程中的應用潛力，例如即時查詢藥物交互作用資料庫或調取電子病歷欄位。MedGemma 2作為開放權重模型，可部署於本地伺服器或端側設備，對重視資料隱私與主權的醫療機構尤具吸引力。此技術進展延續了Google將大型語言模型能力下放至醫療場景的戰略佈局，對評估本地部署醫療AI方案的資訊團隊具有重要參考價值。",
+      "tags": [
+        "MedGemma 2",
+        "Google醫療AI",
+        "開放模型",
+        "工具呼叫"
+      ],
+      "author": "未標示（GNews-Medical AI｜2026-12-06）",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzczX1dVTE9YeFlqT0h3YjhXWFRHbUFnNkl4bEQzX0hzRHJZanJBWm5DRUZJY2hpTFFnWldsYTdVbk1TQzFhVVd6M2NlYkJBeUFJTTN0T3A0UjJIWG5GejF6ZzltdFpNWldiX0FDbXJ1N25aWnpENXZSZU1BOEpsN1lDbGNsLWhXdnYwZC13?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 6.5,
+      "title": "香港醫院與金融機構遭AI網路攻擊浪潮波及：香港浸信會醫院資安事件引關注",
+      "summary": "據南華早報報導，香港浸信會醫院與宏利保險同遭一波利用AI技術強化的網路攻擊衝擊，成為香港近期醫療及金融機構資安事件的代表案例。攻擊者藉助AI工具提升攻擊的精準度與規避偵測能力，對醫療機構的病患資料與關鍵系統構成威脅。此事件凸顯出醫療機構在加速導入AI應用的同時，也面臨對手同步運用AI發動更複雜攻擊的雙重挑戰。對醫院資訊安全團隊而言，此案例提示需重新評估現有資安防禦架構是否能應對AI驅動的新型威脅，並考慮強化異常行為偵測、端點保護及員工社交工程防範等面向的投資。",
+      "tags": [
+        "醫療資安",
+        "AI網路攻擊",
+        "醫院資訊安全",
+        "香港"
+      ],
+      "author": "未標示（GNews-AI clinical｜2026-12-06）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVFtZDdncWo3ZFVmSWtJN0loZGprcWI5d09vZ0ZyV3BmRG4wMjdNVmpwTFVhYjJrNV9mQTNGX1FhZy1nV1JEM2hZMXViRW9BQmlOV3ZwSjFIdmFTdzh1OU5XS3p3cS1fa1NKLWRhUDM2Vks3NTMzM3FXbXpjZUgwb0RjeUg3d3lDRnpaMEJmRkdSZHQzNGc3RFR1b2h3Q0NId05CZFFRbHlyX0xKTGt2OWlfQXNnODc1VmdwMk9UZF9EVDjSAcMBQVVfeXFMTk01VEc4eFA1MC1pT0Z5VHhGVk5zZ0tpdERFeXpfTmM2cnNGVEpkOTJqRXVXc3lJMksxTmxqOWZ5bjFFdTFXdll2SHc3TkR5dF9fNUpJM2NpS2pvX0ZwRVBrbXZrVDV5M3JORmtqYWJfSmluaWFzV0tZZHVtX0ZyVG9EMHo1WW1iOVdjb3REVk9xck5scm4yeVFGRkZLcHpwc1JDbzhoYWFvX0wwLXYyTjJKX1RFZmIwem90b1l6SERwOF9R?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 6.0,
+      "title": "仁寶醫療多角化佈局：再生醫學、AI製藥與醫療機器人三箭齊發",
+      "summary": "據Digitimes報導，台灣仁寶電腦旗下醫療事業正同步推進再生醫學、AI輔助新藥研發（AI製藥）及醫療機器人三大業務線，顯示台灣消費電子代工大廠正積極轉型為多元化醫療科技集團。其中AI製藥布局尤為值得關注，AI在藥物分子設計、臨床試驗最佳化等環節的應用，已成為全球製藥產業的重要趨勢，仁寶的加入代表台灣本土資本對此賽道的信心增強。對醫院採購及策略規劃部門而言，本土科技企業在醫療AI與機器人領域的集體佈局，預示未來幾年台灣醫療科技供應市場將出現更多本地選項，競爭格局與採購生態將有所轉變。",
+      "tags": [
+        "AI製藥",
+        "仁寶醫療",
+        "醫療機器人",
+        "台灣醫療科技"
+      ],
+      "author": "未標示（GNews-台灣醫療AI｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeEZVY2JRTG4xT0x1VWhyVEpnNFBlTS1rUXJCYlByOWIzQzc1ZUoyaE83Tm1LVWtMZUdDTnBlZDMxY0xTUmYwMEQyXzVocHc2bHFQa0paN3Q0VFptSGV6NDZDRmd1aldaWEpTX3NheFFIeEdyNXBtRXg2WlJMaldTWVY3eHJfVWs3NkxJLWlIMUx1XzltdkJpMUVWUnVCeFlrcGFNbTRzR29jR2FVXzJZOUEyOGs3WU1fbnQ5NUpVNWJUdw?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 5.5,
+      "title": "AI商機從半導體延伸至機器人與醫療：台灣產業鏈接棒效應成形",
+      "summary": "工商時報報導指出，AI商機正從核心算力晶片與伺服器硬體，逐步向機器人及醫療領域擴散，台灣供應鏈廠商紛紛卡位此一下一波成長機會。AI在醫療場景的落地，包括手術機器人、智慧診斷輔助、藥物研發加速等應用，已吸引多家台灣科技大廠積極佈局，形成從上游AI基礎設施到下游醫療應用的完整產業鏈條。此趨勢對醫院資訊化與智慧醫療採購策略具有參考意義：台灣本土供應商的技術能量正在快速積累，未來在地化服務與客製化支援的可及性將顯著提升，有助於降低醫院對單一跨國供應商的依賴風險。",
+      "tags": [
+        "台灣AI產業",
+        "醫療機器人",
+        "智慧醫療",
+        "產業鏈"
+      ],
+      "author": "未標示（GNews-台灣醫療AI｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZXUyaVBQWHF4RFlWVGhGSzA1VEp6di1rdzZnci1ucmw0MG1Ray14WkJqeERHa25ERTNPMUt2Q01iSG1fWFF3MHhoc19lS3h2MDZ2VFV2M1VBdWRpYlRiXzhUVnh1bUdNdl9z?oc=5"
+    }
+  ]
+}
