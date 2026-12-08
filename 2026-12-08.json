@@ -1,0 +1,131 @@
+{
+  "date": "2026年12月08日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "新加坡NUHS宣布啟動全球首個6G醫療AI中心",
+      "summary": "新加坡國立大學醫療系統（NUHS）宣布將啟動全球首個結合6G技術的醫療AI中心，此舉標誌著下一代無線通訊與臨床AI應用的深度整合正式進入實踐階段。6G網路具備超低延遲、超高頻寬與大規模裝置連接能力，將為遠端手術輔助、即時影像AI判讀、病房感測器網路與行動醫療機器人等場景提供更穩定的基礎設施支撐。此一中心的成立不僅代表新加坡在智慧醫院基礎建設的前瞻投入，也為全球醫療機構提供6G與AI融合應用的早期參考範本。對於正推動數位轉型的醫院領導層而言，此案例揭示了通訊基礎設施升級對於醫療AI落地的關鍵角色，值得持續追蹤其臨床場景部署成效與法規認證進展。",
+      "tags": [
+        "6G醫療",
+        "智慧醫院",
+        "新加坡",
+        "醫療AI基礎設施"
+      ],
+      "author": "未標示（Healthcare IT News｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbm0zeU1GYXU0TU5HeWVoZkx0d0xpM0RGZHlqWG12T2FTd3Q3TTlaNkdWTjRHQ2M3THhZMTRERTVJRDFhdjFIWmdaTm53RkpSRmRwMlc4clo0bmhQUDN0NzdSczhxUHJSaHZLeEZaNnNiVEJiaWM2U0UxNTdkTk1uSlJRQmZYWmVDd2djdVd3T09XSkZkLWc?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "自然語言引導AI基礎模型大幅提升病理影像分割效率",
+      "summary": "醫學影像AI研究領域出現新突破：一項發表於Medical Xpress的研究顯示，以自然語言為引導介面的AI基礎模型（foundation model）能顯著簡化病理影像的分割流程。傳統病理影像分割需耗費大量人工標注時間，新模型允許病理科醫師或研究人員直接以文字描述目標區域，系統即自動完成精準分割，大幅降低專業技術門檻與作業時間。此類「語言引導分割」技術預計可應用於腫瘤邊界辨識、細胞型態分類及多靶點分析等場景，對數位病理工作流程具有直接的改造潛力。對於醫院病理科與資訊部門而言，此一技術方向意味著未來病理AI工具的操作介面將更加直觀，有助於加速臨床採用與人才培訓。",
+      "tags": [
+        "病理AI",
+        "影像分割",
+        "基礎模型",
+        "自然語言處理"
+      ],
+      "author": "未標示（Medical Xpress｜2026-12-08）",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldGWmp3MndhbUJnNy14aDhMUVI4X1FqbFNWRVhrY1hkTnRDY2xZSi1FZEFQbm9uWnNnSWRUX1U4SFhxUUVwaFpqc2VSYVZBM2U2cGNlSDU3SDNyTFdYREZkVnFQaGpWQWxnVnRjOWl5dVI5Rm5pb0lrS1J0YWxuZWlXOXQzYUl0cUluaA?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "南韓醫療AI新創突破：單靠心電圖即可評估冠狀動脈狹窄程度",
+      "summary": "南韓一家醫療AI新創公司發表新技術，宣稱僅憑藉標準12導程心電圖數據，即可透過AI模型評估患者冠狀動脈狹窄的程度，無需進行侵入性心導管檢查或昂貴的冠狀動脈CT血管攝影。此技術若獲臨床驗證，將對心臟科門診流程產生深遠影響，特別是在基層醫療或資源有限地區，可大幅提升早期偵測冠狀動脈疾病的可及性。心電圖為醫院最普遍的非侵入性檢查之一，與AI結合後可望成為低成本高效益的心血管篩檢工具。目前此技術仍處於新創推廣階段，臨床大規模驗證與法規核准進展將是後續關鍵觀察指標，對心臟科主任及採購評估團隊具有前瞻參考價值。",
+      "tags": [
+        "心電圖AI",
+        "冠狀動脈疾病",
+        "心臟科",
+        "南韓醫療AI"
+      ],
+      "author": "未標示（商傳媒｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPZUMxSjhJQk1JSlJhbGxBZk96MDN3R1p3Uzc1aTBoX1dfTTlOWFRzUThvY2hqWGZSd3pTM3VTeG1WRzRCUGg1bFhxeUNzNW9xNEU1eDFkVjdzUlZrVlR5dmJDREtaeDBWbGtpQlVkcXY4TElyWVJjRGpzVVVnNEg0UlBVYnpmeTg3cGZjOXNqMGgzVzFwX0hHZlNZX3FwdE9DQ0s1QmlOUHpKQkh2OFBlUEhQNGJYc3JER2dkNjA4c2VhdWlQdnh0aGt2SlROd09lYlNQWGp5WEl4Wmg0QTVoMUUwVnRDYkU1SzNtZVJDaUJhRWo0SkhsQ1pzX1loSTE0NWU3U0F2UDFnakdUOUMzaERjNDFCcEFxQlNKa3g1dDNzam93aEloSmFpakZYNzJfbld2NDAyU0lidEFHRHBFd2h1NjVwa1FXZF9tNWM0cTRlbWpYZWdhOXNST2REamZmYUFaYllZWEprblZqNzdHQ3hmWjlvQmphV1VVTDVzV1h6N19Y?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "銀行與醫療AI面臨共同挑戰：數據品質問題制約AI落地成效",
+      "summary": "Securities.io一篇深度分析指出，銀行業與醫療產業在導入AI時面臨相似的核心障礙——數據品質不足。醫療AI系統的訓練與推論高度仰賴完整、準確且格式標準化的數據，然而現實中醫院資料庫普遍存在缺漏值、格式不一致、跨系統互通性差及歷史數據偏誤等問題，導致AI模型在實際部署時的表現遠不如實驗室環境。報導強調，數據治理（data governance）與數據清洗流程的建立是AI成功落地的前提條件，而非事後補救。對醫院資訊部門與數位轉型團隊而言，此一議題提示在採購或自建AI系統前，優先投資數據基礎建設與品質管控機制，將直接決定AI投資報酬率的高低。",
+      "tags": [
+        "數據品質",
+        "醫療AI落地",
+        "數據治理",
+        "AI導入挑戰"
+      ],
+      "author": "未標示（Securities.io｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUpfc0RhYlFtVWkwS3BGNlFKUTE3MnNnaWJFSDVRMTgwUENlRFJWczZZVWJ3YXQ2MUpaNDJYUTFCd0xOQmh2cVUwaUV4VEhhUEtLOEExZEpwcGNZWUd5ZFRJUjlGa1IzbElHaXE5ZndBV1BaQXJRVXg0UFdPRWFlbmZDaERhQQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "童綜合醫院入選2027年全球最佳智慧醫院：台灣AI醫療能量獲國際肯定",
+      "summary": "台灣童綜合醫院獲選進入2027年全球最佳智慧醫院名單，成為台灣在國際智慧醫院評比中的重要代表。此一殊榮反映該醫院在AI賦能醫療、數位化病房管理與智慧創新等面向的系統性布局成果，並獲得國際評估機構的認可。近年來台灣醫療機構積極導入AI輔助診斷、智慧護理與遠距醫療等應用，童綜合醫院的入選顯示台灣醫院在智慧化轉型上具備與國際接軌的競爭實力。對國內其他醫院領導層而言，此案例提供了可供對標的本土參考範本，特別是在AI臨床應用整合、醫院資訊系統升級及國際評鑑準備等策略面向，具有重要的示範效應。",
+      "tags": [
+        "智慧醫院",
+        "台灣醫療AI",
+        "國際認證",
+        "數位轉型"
+      ],
+      "author": "未標示（中華新聞雲／中華日報｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVcDFwd0lLbVN1clhtM1pudjFLemdZVnpaYWxYMGpuVGdxa25Vb1JEdzByeXBKUlhnT2Z3ZEI3Q1NTTmp6bjR2SmJOWURaZkp5Ync?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "布朗克斯醫院裁撤12名護理師改以外包AI系統替代：勞動力衝擊議題引發關注",
+      "summary": "美國紐約布朗克斯一家醫院被報導裁撤12名護理師，轉而引入外包AI程式執行相關工作，此事件引發醫療界對AI取代臨床人力的廣泛討論與倫理爭議。報導指出，醫院以降低成本為由採用AI系統替代部分護理職能，然而此舉引發護理師工會及病患權益團體的強烈抗議，質疑AI系統是否能在緊急狀況、個別化照護及情緒支持等場景中有效取代受過訓練的護理專業人員。此一案例不僅揭示醫療機構在導入AI時面臨的勞動關係與倫理考量，也凸顯醫院管理層在AI決策過程中需要兼顧臨床品質、員工權益與公眾信任等多重因素，對台灣醫院在規劃AI導入策略時具有重要的警示意義。",
+      "tags": [
+        "護理AI替代",
+        "醫療勞動力",
+        "AI倫理",
+        "醫院管理"
+      ],
+      "author": "未標示（Truthout｜2026-12-08）",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSjd6ZUdkTWthRFRHQWhwemg5eHQyb2lfS0IyQkZUMXEwUWNMdEY1NDFKTzRmU0tZdllXWDh3YThRNVVHNHhBS3F1ckxOd2JNVHplM05ScDhlWmNac3l3eWlCeXhRTEZQdzNxeV9ZQ1VRM2U0b2JLYTZPdWlGMjNnR25JY3BLQnkycU5id2J3SmNrLWFQS3lNVVB1V0VHcWd4WURUTGtTaGx2UWM?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "CARPL.ai與RADPAIR合作：將自主代理AI整合進放射科報告流程",
+      "summary": "放射科AI平台CARPL.ai宣布與RADPAIR建立合作夥伴關係，目標是將「代理式AI」（agentic AI）技術整合至放射科報告撰寫流程中。代理式AI能夠自主執行多步驟任務，例如自動擷取影像資訊、比對臨床病史、生成初稿報告並標記異常區域，大幅縮短放射科醫師的報告完成時間。此次合作代表放射科AI從單純的「輔助偵測」進化至「自主工作流程執行」的新世代應用模式。對放射科主任及醫院資訊部門而言，代理式AI的導入意味著工作流程整合複雜度提升，同時也帶來效率大幅提升的潛力，如何在自主化程度與醫師監督機制之間取得平衡，將是採購評估的核心議題。",
+      "tags": [
+        "放射科AI",
+        "代理式AI",
+        "報告自動化",
+        "工作流程整合"
+      ],
+      "author": "未標示（DOTmed｜2026-12-07）",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00bjJnV3k1VEFaRmd0Smw5ZFNDT3pzUE15SERURUJWdndyUDlWekt2NTdDbzFPMThDcTZuaGFueV9WbGRtNFAyU0dXQUNKYUZV?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "醫療編碼實務揭示醫院導入AI的普遍挑戰：人員培訓與流程變革是關鍵",
+      "summary": "MedCity News一篇分析文章以醫療編碼（medical coding）的AI導入歷程為案例，提煉出對整體醫院AI採用具有普遍借鑑意義的實務洞察。文章指出，醫療編碼是醫院最早大規模導入AI自動化的場景之一，其歷程揭示了幾項關鍵教訓：一、技術部署速度往往超過員工適應能力，導致抗拒與錯誤率上升；二、AI系統需要持續的人工審核機制，尤其在導入初期；三、跨部門溝通與變革管理是成功的必要條件，而非可選項目。這些教訓對於正在規劃或已在推動AI轉型的醫院各部門——包括臨床科主任、資訊部及行政管理團隊——具有直接的實務參考價值，提示AI導入成敗關鍵在於人而非技術本身。",
+      "tags": [
+        "AI導入策略",
+        "醫療編碼",
+        "變革管理",
+        "人員培訓"
+      ],
+      "author": "未標示（MedCity News｜2026-12-07）",
+      "source_url": "https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "年輕世代傾向以AI聊天機器人尋求健康建議：醫療體系如何因應患者行為轉變",
+      "summary": "MedCity News引述最新調查數據顯示，年輕成年族群（尤其是Z世代與千禧世代）越來越傾向透過AI聊天機器人或社群媒體獲取健康建議，而非主動就醫或諮詢醫療專業人員。調查同時發現，各年齡層民眾普遍面臨「不知何時、何處尋求醫療協助」的困惑，顯示健康資訊取得管道的碎片化已成為系統性問題。報告指出，這一趨勢為醫療體系提供了機會：若能主動在患者已慣用的平台上提供可信賴的AI健康資訊服務，將有效引導患者在適當時機進入正式醫療流程。此一發現對醫院的患者經驗設計、數位行銷策略及虛擬門診服務規劃具有直接參考意義。",
+      "tags": [
+        "患者行為",
+        "AI健康諮詢",
+        "數位健康",
+        "年輕族群"
+      ],
+      "author": "未標示（MedCity News｜2026-12-08）",
+      "source_url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/"
+    }
+  ]
+}
