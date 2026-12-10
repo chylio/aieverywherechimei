@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月10日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.2,
+      "title": "白宮、FDA與各州官員就醫療AI監管權責陷入「拼圖困局」，短期內無解",
+      "summary": "美國聯邦與各州官員公開承認，針對醫療保健領域自主AI工具的監管職責劃分仍混亂不清，白宮、FDA與州級主管機關各持立場，卻無法提出即時解決方案。此一監管真空狀態對醫院導入AI工具帶來法律風險，包括：誰核准AI產品上市、誰負責上市後監測、各州法規差異如何因應等問題懸而未決。隨著自主AI代理人在臨床決策、影像判讀與行政流程中快速滲透，監管體系的缺位正使醫療機構面臨責任不明的困境。此報導點出當前醫療AI治理的核心矛盾——技術部署速度遠超法規建構速度——對醫院領導層在AI採購與風險管理策略上具有高度參考價值。",
+      "tags": [
+        "醫療AI監管",
+        "FDA政策",
+        "AI治理",
+        "法規風險"
+      ],
+      "author": "未標示（STAT News｜2026-12-10）",
+      "source_url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss"
+    },
+    {
+      "rank": 2,
+      "score": 8.8,
+      "title": "AI於術中冷凍切片即時偵測癌症：醫院實地測試展現臨床潛力",
+      "summary": "最新醫院測試結果顯示，AI系統能在手術進行當下針對冷凍組織切片即時辨識癌細胞，為外科醫師提供即時病理判讀支援。傳統冷凍切片判讀需依賴病理科醫師在手術室外進行，耗時且受限於人力資源。AI輔助系統的介入可望縮短診斷等待時間、提升手術決策精準度，並降低因切緣判斷錯誤而需進行二次手術的機率。此技術若在臨床驗證後廣泛落地，將對外科腫瘤學、病理科工作流程及手術室資源配置產生深遠影響，同時也引發關於AI病理輔助系統的準確率標準、責任歸屬與臨床整合流程等議題，值得醫院數位轉型團隊持續關注。",
+      "tags": [
+        "術中AI",
+        "病理影像",
+        "腫瘤外科",
+        "臨床AI應用"
+      ],
+      "author": "未標示（Medical Xpress｜2026-12-10）",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWtMWlNVTU10ckdlUlJPZ0E5VGFGMkxFWkt0WmF6dFBqbkFHYVZzVDVVNUUxNDRRNjlYY3pId1R0aEx1djFrQmc3Vy1JeWJNNmZTbk1QRVI0TUh3YWhaeXJIS05qVE01UnQwckhtTlhwNDBPaUw4TDktblJMTXctaA"
+    },
+    {
+      "rank": 3,
+      "score": 8.5,
+      "title": "FDA新任科技長：AI定位是「支援專家」而非取代，FDA正全面加速AI監管建構",
+      "summary": "FDA首位副署長級科技長Jared Seehafer接受專訪，闡述其對醫療AI監管的核心理念：AI工具應扮演「支援專家」的角色，而非自主取代臨床判斷。他表示FDA正積極加速AI相關法規的制定工作，涵蓋軟體即醫療器材（SaMD）的審查框架、上市後持續監測要求，以及AI系統透明度標準。此次專訪透露FDA在科技治理上的組織升級——設立專責副署長一職——顯示聯邦層級對醫療AI監管的重視程度大幅提升。對於正在規劃AI導入或已部署AI產品的醫療機構而言，了解FDA監管方向有助於預判法規遵循要求，並調整AI採購及臨床應用策略。",
+      "tags": [
+        "FDA監管",
+        "AI政策",
+        "醫療器材軟體",
+        "AI治理"
+      ],
+      "author": "未標示（STAT News｜2026-12-09）",
+      "source_url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss"
+    },
+    {
+      "rank": 4,
+      "score": 8.2,
+      "title": "放射科AI的資格認證與授權問題浮上檯面：專家呼籲建立正式制度框架",
+      "summary": "放射科領域專家在近期會議中呼籲，應針對臨床使用的AI工具建立正式的「資格認證與授權」（credentialing and privileging）制度，類比於醫師執照與醫院授權機制。目前多數醫院在導入放射科AI時缺乏系統性評估流程，AI工具的能力驗證、適用範圍界定與臨床責任歸屬均處於灰色地帶。專家指出，隨著AI輔助診斷工具數量快速增加，若無統一的評估與授權標準，醫院將面臨法律責任風險與品質管理困難。此議題與放射科AI的責任與治理議題高度連動，對醫院資訊委員會、品質管理部門及各臨床科主任制定AI導入政策具有直接參考意義。",
+      "tags": [
+        "放射科AI",
+        "AI認證",
+        "臨床治理",
+        "醫療品質"
+      ],
+      "author": "未標示（Radiology Business｜2026-12-09）",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHFmQ3ZCNFRQWHdVY1daTExzTmM4TEkzOTZkXzd6VXZwYk42M05NZnE2d2cwV19UTk5vbmc3VUdmTzZEUC1FVk1JWHZhdzVzRWo0Y2JIRVF5b2JSbWxfdzhSMGNKaXIyMDJid3pJZlRXRXdDWmdWdmo2dG1ZVXlRZXl0eVZJQkNfYmRMd2U2Sk1MalR5ejRxaXFyb2R1ZWZjNk9kN24zbktOdU5Kay1zeS12QkJQdXc"
+    },
+    {
+      "rank": 5,
+      "score": 8.0,
+      "title": "Mass General Brigham測試：醫院自建AI系統捕獲97%以上緊急患者訊息，媲美雲端模型",
+      "summary": "Mass General Brigham醫療系統的測試研究顯示，院內自建的AI系統能夠捕獲至少97%的患者入口網站緊急訊息，表現媲美主流雲端AI模型。此結果對醫療機構在「採用第三方雲端AI」或「建構自主院內AI」的策略抉擇上提供了重要數據支撐。自建系統的優勢在於數據不離開院內環境，可降低患者隱私洩露風險並符合資安合規要求；而高準確率的表現則證明院內部署在技術能力上並不遜於雲端方案。對正在評估AI訊息分流系統的醫院而言，此研究顯示院內AI基礎設施建設的可行性，同時也凸顯AI應用於患者溝通管理的廣泛潛力。",
+      "tags": [
+        "院內AI",
+        "患者溝通",
+        "資訊安全",
+        "AI部署策略"
+      ],
+      "author": "未標示（Medical Daily｜2026-12-09）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzJSVDBPVXdUbFNpQmlsMWlZWVlPVDFRMXI0VzJoWDlsYmFZMEFWQUJJRUdyYTNINll0Qlpkb3dSVkd4UjVEOWJmaUswMVE0TXRnQkdXSUt2eHFibU1Kc2R1RUhBamZGeWt6dE1LNkN2eFJ1RWZJVTNfV3JSTXpVbnREajNVSnZTR1pmeFFaMWJIN1Uy"
+    },
+    {
+      "rank": 6,
+      "score": 7.8,
+      "title": "醫療AI偵測力的假象：腎臟病模型基準測試達99%但真實醫院數據僅72–95%",
+      "summary": "一項針對AI腎臟疾病診斷模型的研究揭示，這些模型在標準基準測試中表現近乎完美（99–100%準確率），但在實際醫院資料環境中準確率大幅下滑至72–95%。此落差反映醫療AI模型「過度擬合基準資料集」的普遍問題，以及真實世界臨床數據分布與訓練資料存在顯著差異的挑戰。這一發現呼應近期多份研究關於醫療AI「表現落差」的警示，對醫院採購AI產品時的評估標準設計、供應商要求以及上線後的持續效能監測機制具有高度參考價值，也進一步支持建立真實世界AI表現驗證框架的必要性。",
+      "tags": [
+        "AI準確率",
+        "腎臟疾病AI",
+        "真實世界驗證",
+        "臨床AI評估"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-09）",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2liakVLYkZTeGxrWXhBTTcyWUFFRkFnZUEwVGdSa0dwaXdpYjVMVmR4c1FaZlcwOWNkbkpXdGxjOVRNRFEteE9ORWpJS1RpckFCTnZ2VHJtWU1uOUVRMnFjLWVnbWkxRDFZSzlsWjNUaTQwRG9VcHVZTS1NbUFLMEtBdVVzOGstcWowQXBMdXBOVnJRQjlXSThtS0VHZG1keEpkdWZYY2VvbXM"
+    },
+    {
+      "rank": 7,
+      "score": 7.5,
+      "title": "ChatGPT整合Zocdoc：患者可直接透過AI對話完成醫療預約掛號",
+      "summary": "醫療預約平台Zocdoc宣布與OpenAI合作，讓患者能夠在ChatGPT對話介面中直接搜尋醫療服務提供者並完成預約掛號，無需離開AI助理環境。此整合代表生成式AI從資訊查詢延伸至實際醫療行為觸發的關鍵一步，患者就醫路徑將發生結構性改變。對醫療機構而言，此趨勢意味著AI平台可能成為患者接觸醫療服務的新入口，影響醫院的預約管理系統設計、患者導流策略以及與第三方AI平台的整合規劃。同時也引發關於患者資料隱私、預約資訊準確性及醫療可及性公平性等議題，值得醫院數位轉型團隊密切追蹤。",
+      "tags": [
+        "患者就醫路徑",
+        "生成式AI",
+        "醫療預約",
+        "ChatGPT醫療應用"
+      ],
+      "author": "未標示（MedCity News｜2026-12-10）",
+      "source_url": "https://medcitynews.com/2026/12/zocdoc-teams-up-with-openai-to-support-real-time-appointment-booking/"
+    },
+    {
+      "rank": 8,
+      "score": 7.3,
+      "title": "資安調查示警：四成醫療機構患者個資恐已流入未授權AI工具",
+      "summary": "一份最新資安調查揭示令人警惕的現象：約四成醫療機構的患者個人資料可能已在未經授權的情況下流入第三方AI工具，包括員工在日常工作中非正式使用的生成式AI服務。此問題源於「影子AI」（Shadow AI）使用行為的快速擴散——醫護人員在缺乏機構指引下自行採用外部AI工具協助工作，導致患者敏感資料在法規允許範圍外被傳輸與處理。此調查結果對醫院資訊長及資安團隊敲響警鐘，凸顯建立AI使用政策、員工教育訓練與技術管控措施的急迫性，也與台灣個人資料保護法規的遵循要求高度相關。",
+      "tags": [
+        "醫療資安",
+        "患者隱私",
+        "影子AI",
+        "資料治理"
+      ],
+      "author": "未標示（商傳媒｜2026-12-09）",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNVEF2ejdLdkM2TU9WOGRFVVdSdlNpUmRzTzBMcVBKdW51QnhJVDgtbW9VZnE0QzA4SG51X1JLSmVzemN3YTNsc3doOWFZMy1fQW1GOXU1RDFnTnJ0QU9mVExwbHFTVERwYjdPeVBJeGdDVDlMUVBzcGVHNTZtWm83ZmJTRjMzTGRwODhhcE1pcVJOMjBpNXJ1WTlSS2J4LVhsZDZMY1dqSVQ3NEJvb0JPeENLMllLQTBIX3cwbURZT1oydG9iZks5SENheVNjNXdGWEtHbTM1MGJGMDIxcFJyY25KRnJCcWN5alJlQVJjOHBrZXlVQU1FVWNiZ18xRlBjZUtLNV9GLV9JWHdJck1tZnpUaUM0M0pBWDZkc3RrcC04OXpUQ094ZkgwNzlnSFlwaGpKZV9aenNHZ0NtM24wYi01MVdQT2V5b080Skl0NTMyaWxhMVA1Y0stOGZGQ205QUNucEhNRHQ1SjQ5OGZsSGlyRFM"
+    },
+    {
+      "rank": 9,
+      "score": 7.2,
+      "title": "華碩推出代理式AI智慧醫療平台：整合醫療數據斷點、加速智慧醫療落地",
+      "summary": "華碩於2026醫療科技展發表Healthcare AI Agent智慧醫療平台，主打以「代理式AI」（Agentic AI）架構打通院內各系統間的醫療數據斷點，整合電子病歷、影像、檢驗與護理記錄等異質數據來源，支援自動化工作流程與臨床決策輔助。此平台結合實體AI裝置與代理式AI軟體雙軌佈局，目標加速智慧醫療在醫院端的實際落地應用。華碩此舉代表台灣科技大廠正式深入醫療AI應用層，從硬體供應商轉型為智慧醫療平台提供者，對台灣醫療機構在評估本土AI平台解決方案、推動數位轉型時提供了新的選項參考。",
+      "tags": [
+        "台灣醫療AI",
+        "代理式AI",
+        "智慧醫療平台",
+        "華碩"
+      ],
+      "author": "未標示（工商時報｜2026-12-09）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WQmFYTnpFWUZaRW13a0tYTG9NaldkOW5WY0VERFk3X3RFbVVJeHNlVHc1eDdxYVo2X0lvS0NkX3hUbGZ0bEQ0UWJfQlhFR3NOcFZ4Y2dJUGVaZkhqMGsw"
+    },
+    {
+      "rank": 10,
+      "score": 7.0,
+      "title": "人形機器人首次完成手術操作：Nature深度解析遠端手術技術的未來走向",
+      "summary": "Nature刊出深度分析文章，指出人形機器人已達成手術操作的歷史性突破，遠端控制手術技術正快速發展。文章探討此一里程碑背後的技術進展——包括精密觸覺感應、即時影像傳輸與AI輔助動作規劃——並評估未來在偏遠地區醫療、高風險手術輔助及外科訓練等場景的潛在應用。作者同時指出仍待克服的挑戰，涵蓋延遲容忍度、設備可靠性、監管認證路徑以及外科醫師對機器人判斷的信任建立等問題。此報導為醫院手術科室主任與醫療技術評估委員會提供了前瞻性視角，有助於理解手術機器人AI化的發展軌跡與潛在臨床影響。",
+      "tags": [
+        "手術機器人",
+        "人形機器人",
+        "遠端手術",
+        "醫療技術突破"
+      ],
+      "author": "未標示（Nature｜2026-12-09）",
+      "source_url": "https://www.nature.com/articles/d41586-026-03786-6"
+    }
+  ]
+}
