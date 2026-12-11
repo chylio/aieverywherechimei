@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月11日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "新版 AlphaFold 模型揭示細胞內隱藏化學訊號：激酶活性預測邁向虛擬細胞",
+      "summary": "DeepMind 推出新一代 AlphaFold 模型，能夠預測細胞內「激酶（kinase）」酵素的活性狀態，進而繪製出過去難以捕捉的細胞內化學訊號傳遞圖譜。激酶是細胞訊號調控的核心元件，與癌症、糖尿病、神經退化等多種疾病高度相關，長期以來因構型複雜而難以精確預測。此次新模型的突破被視為建構「虛擬細胞」的重要組成部件，未來有望加速藥物標靶發現、減少動物實驗需求，並為個人化用藥提供更精準的分子層次依據。Nature 報導指出，該工具不僅擴展了 AlphaFold 的應用範疇，更將 AI 在結構生物學的角色從蛋白質結構預測延伸至動態細胞功能模擬，對製藥研發與轉譯醫學均具重大意義。",
+      "tags": [
+        "AlphaFold",
+        "藥物研發",
+        "結構生物學",
+        "細胞訊號"
+      ],
+      "author": "未標示（Nature｜2026-12-10）",
+      "source_url": "https://www.nature.com/articles/d41586-026-04042-7"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "醫療 AI 信任危機：臨床人員對 AI 能力判斷失準將導致系統失效",
+      "summary": "Bioengineer.org 報導一項最新研究指出，當臨床人員對「自身專業知識」與「AI 系統能力」之間的相對優劣判斷錯誤時，醫療 AI 工具將面臨嚴重的失效風險。研究發現，若醫師高估 AI 而過度依賴其輸出，或低估 AI 而忽略其有效警示，兩種情境均會導致臨床決策品質下降。這一問題在診斷複雜度高、數據稀缺的情境下尤為突出。研究強調，AI 導入不應只聚焦於模型性能，更須建立有效的「人機校準機制」，包括透明化 AI 的信心區間、設計適當的介面提示，以及持續對臨床人員進行 AI 素養培訓。此研究對正推動 AI 輔助診斷的醫院而言，提供了重要的治理與設計參考。",
+      "tags": [
+        "人機協作",
+        "臨床決策",
+        "AI信任",
+        "醫療AI治理"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlNheDRHZjNOZE9JcnNNMVduazBZbjRMdUJSR3FjSlE5Snl2Ti0zRWpZbGotOGFzWUktQWRfVXg3dzZyYWwyT2MxSm0xRkQxdFc0Q3d0UUFjM1dnSF9KQk42MzhNWnlxTDdVRVB4M1RZUjFub0NmeERlYkFRMmo3LTJZdVdWczdGaFhxQnoyMW93bFg1b3hXcXlR?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "Medscape 推出「灰色地帶」AI 功能：協助醫師在證據不明確時導航臨床路徑",
+      "summary": "Medscape 宣布在其臨床搜尋 AI 平台中新增「Gray Areas（灰色地帶）」功能，專門針對現有醫學證據尚不明確或存在爭議的臨床情境提供輔助。該功能能夠彙整來自多方文獻的不同觀點，呈現各種診療路徑的支持與反對論據，協助臨床醫師在缺乏明確指引時做出更有依據的判斷。此舉回應了臨床實務中「指引盲區」的痛點，尤其對罕見病、新興療法或跨科別複雜病例特別有價值。該功能的推出標誌著醫療 AI 的應用場景從「有標準答案的查詢輔助」進一步延伸至「不確定性下的決策支援」，對提升醫療品質與降低醫師認知負荷具有實質意義。",
+      "tags": [
+        "臨床決策支援",
+        "醫療AI應用",
+        "循證醫學",
+        "醫師輔助工具"
+      ],
+      "author": "未標示（MedCity News｜2026-12-11）",
+      "source_url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "AI 輔助放射科鑑別診斷中「專業知識」的角色：RSNA 最新研究解析",
+      "summary": "北美放射學會（RSNA）發表研究，深入探討在 AI 輔助鑑別診斷流程中，放射科醫師的專業知識水準如何影響 AI 工具的實際效益。研究結果顯示，高年資放射科醫師在使用 AI 輔助時能更有效地過濾錯誤建議、強化正確診斷；而資淺醫師則存在較高的「自動化偏誤（automation bias）」風險，傾向於接受 AI 輸出而未充分批判性評估。此發現對醫院在導入放射科 AI 工具時的分層使用策略具有重要指導意義，建議針對不同資歷層級制定差異化的 AI 使用規範與監督機制，以確保 AI 真正發揮輔助而非誤導作用。",
+      "tags": [
+        "放射科AI",
+        "鑑別診斷",
+        "自動化偏誤",
+        "醫療AI治理"
+      ],
+      "author": "未標示（RSNA｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWm0tclZYRmljTndoUmpuek5iRUJNS2RzV2ZneHQyS3F1R09rZnFFT1IxMmUyWkRES0ZuQ0pubEl6R0tYTDVuS3M2UmFVSE9KdmIySU96ZzRySTZDMDJmS0ljU0k5UUl0aGZTUFF3LWdXeG1MdnBiLXRCWFNQV0k?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "墨西哥收緊智慧醫療監管：AI 醫療器材須全程追蹤「模型漂移」",
+      "summary": "據商傳媒報導，墨西哥衛生監管機關最新發布智慧醫療器材法規草案，要求所有在境內上市的 AI 醫療器材必須建立「模型漂移（model drift）」全程追蹤機制，確保 AI 系統在上市後的真實世界表現與核准時的性能保持一致。該規範要求製造商定期回報模型性能指標，並在偵測到性能衰退時主動通報主管機關。此舉與歐盟 AI 法規（EU AI Act）中對高風險 AI 系統的上市後監測要求高度呼應，顯示全球醫療 AI 監管正朝向「動態持續監管」而非「一次性核准」的方向轉型。對台灣正積極拓展海外市場的醫療 AI 業者而言，此類跨國法規動態具有重要的市場準入參考價值。",
+      "tags": [
+        "醫療AI監管",
+        "模型漂移",
+        "法規政策",
+        "國際市場"
+      ],
+      "author": "未標示（商傳媒｜2026-12-10）",
+      "source_url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxORXZNOWppZUVlWHEyX19VcEY2XzRCMl9XVjdDRV9tbFZXZF81Q0JMSV9oZm5fTnFvcE1vZkNmZTFid3lxc3Mtbm5ycG1tR3hGU2xlazJ2S1oxWGFjelJEbXhqNGZVQTNiSEhiOUVIcVdYTlJBX0FWSHNvYWFGazFDRnlFakJfZGp6WG9EUGJQYy1MNWRZNzdyTGd6SkZjc3VtMkViRUtHSnNwMVNzTkEtV2lXS2JZZEJtdG9CVWZROUw5aFFfeUpHdzdjbkpnY1RxVGF4STBwVk5jMXNDTUZSMmVWNzZ3VjVnWFUzeW9yZDVIY0dSQWtEaFRJSHZrSHV6eHByY2thZGo2WVBFaTlINkNmdUtMU2FBZ2ktekJyOTZnNFRiQVQwMFpiWFZKSVEwNExwYTA5bzdMTGJxOWxOU0lrR3BPU3MwR3VYSlN5dHUwdlVjeUVtMFdTSk1mdHI0SU1rdnoySERBd1FhZnFoX3RnSU1QV210S0NmdjF5aw?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "醫院 AI 的隱藏風險：學術觀點揭示導入盲點與治理缺口",
+      "summary": "Healthcare IT News 報導一篇來自學術界的深度分析，系統性梳理醫院在導入 AI 工具時常被忽略的潛在風險。文章指出，多數醫院在評估 AI 工具時過度聚焦於模型準確率等技術指標，而輕忽了「實施脈絡風險」，包括工作流程整合不當、訓練數據與本院人口群不匹配、缺乏明確的 AI 失效應變程序，以及責任歸屬不清等問題。研究者呼籲醫院在採購前應建立多維度的風險評估框架，涵蓋技術、倫理、法律與組織文化面向，並要求供應商提供真實世界部署數據而非僅依賴發表論文。此觀點對正處於 AI 採購決策階段的醫院管理層與資訊長具有直接參考意義。",
+      "tags": [
+        "醫院AI風險",
+        "AI治理",
+        "數位轉型",
+        "醫療AI導入"
+      ],
+      "author": "未標示（Healthcare IT News｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "Oracle Health AI 協助聖胡安醫院加速床位開放：運營 AI 實戰案例",
+      "summary": "Healthcare IT Today 報導美國新墨西哥州聖胡安地區醫療中心（San Juan Regional Medical Center）如何運用 Oracle Health AI 解決方案，大幅縮短住院床位的周轉時間。該系統透過整合電子病歷、出院預測模型與護理排班數據，提前識別即將出院的患者，並自動觸發床位清潔與準備流程，使床位可用時間平均提前數小時。此案例展示了 AI 在醫院運營管理（非臨床診斷）領域的具體落地效益，對面臨床位壓力的急性醫院具有高度參考價值。報導同時指出，系統成功的關鍵在於與臨床及行政流程的深度整合，而非單純的技術部署，為醫院資訊部門提供了實務導入啟示。",
+      "tags": [
+        "醫院運營AI",
+        "床位管理",
+        "Oracle Health",
+        "數位轉型"
+      ],
+      "author": "未標示（Healthcare IT Today｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORG9sdjRYUy00X0ZaVDBGdUdHMWZoWUdrY2UzcGZxU3VpOVJwa0cwd1ZEcl9IMUJic1N4QXJBUkI4NHBwNDhDaU1fdG1QU3JHMHRHb2FGRXRFWDRPcENyT3ZNNWU0NDgxVTJXQ3RkZGQyZS1iWWpiVXBjN2hIV2poX0lkSXNZSnNjLXNkNl9IMUVqR0VJQXlqNWpNWUFGVFgxQzJIMWNqbHI1Si1OekVROVpMYy04aXF4bXc?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "AI 輔助生殖醫學新突破：自動化系統首次獨立完成 IVF 精子選擇注射",
+      "summary": "STAT News 報導，一套名為 BAIBYS 的 AI 結合機器人自動化系統，首次在無人工直接干預的情況下，獨立完成體外受精（IVF）過程中的精子選擇與卵細胞質內精子注射（ICSI）操作。該系統透過電腦視覺與深度學習模型分析精子形態與活動力，自動篩選最佳精子並完成注射，其成功率與人工操作相當。此一突破不僅可能改善生育醫療的可及性與一致性，也為高精密度的臨床操作自動化開創先例。研究者指出，系統現階段仍需胚胎師監督，但長期而言有望降低高技術門檻操作對人力的依賴，並減少操作者間的變異性，對婦產科與生殖醫學領域具有重要的技術示範意義。",
+      "tags": [
+        "生殖醫學AI",
+        "手術機器人",
+        "IVF",
+        "臨床自動化"
+      ],
+      "author": "未標示（STAT News｜2026-12-10）",
+      "source_url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "AI 輔助分析常規心臟掃描可提前預警心臟衰竭風險，含低風險族群",
+      "summary": "MedCity News 報導一項最新研究，發現 AI 評分系統能夠透過分析常規心臟影像中的「肝臟影像特徵」，識別出具有心臟衰竭風險的患者，且此方法對傳統評估下被歸類為低風險的族群同樣有效。研究指出，肝臟充血或形態變化往往是心臟衰竭的早期徵兆，但人工判讀容易忽略這些微細變化，而 AI 模型能系統性地擷取這些特徵並量化風險。此一發現具有重要臨床意涵，意味著醫院在進行常規影像檢查時，可藉由 AI 附加分析實現對心臟衰竭的「機會性篩查」，無需額外檢查即可擴大高風險族群的早期偵測覆蓋率，對心臟科及影像科的臨床工作流程優化具有直接參考價值。",
+      "tags": [
+        "心臟AI",
+        "影像診斷",
+        "心臟衰竭篩查",
+        "機會性篩查"
+      ],
+      "author": "未標示（MedCity News｜2026-12-10）",
+      "source_url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "AI 研究者的核心憂慮：NeurIPS 大會揭示科學家對失控技術的集體焦慮",
+      "summary": "Nature 報導 2026 年 NeurIPS 人工智慧頂級學術會議的現場氛圍，指出與會的 AI 研究者普遍表達對「技術失控」的深切憂慮。科學家們坦言，當前最強大的 AI 系統已超出其原創者的完全掌握範疇，而這些系統正被快速部署至醫療、金融、國防等高風險領域。多位研究者表示，面對自己所創造卻難以完全解釋的技術被廣泛應用，內心存在強烈的道德責任感與無力感。此報導雖非直接針對醫療 AI，但對醫療機構在評估 AI 供應商可靠性、模型可解釋性要求及風險管理框架時，提供了來自 AI 研發前沿的重要警示視角。",
+      "tags": [
+        "AI風險",
+        "AI倫理",
+        "NeurIPS",
+        "醫療AI治理"
+      ],
+      "author": "未標示（Nature｜2026-12-10）",
+      "source_url": "https://www.nature.com/articles/d41586-026-04063-2"
+    }
+  ]
+}
