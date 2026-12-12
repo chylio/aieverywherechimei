@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月12日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "FDA AI 醫療器材授權持續成長但趨緩至 9%，放射科佔比下滑顯示多科室擴張",
+      "summary": "根據 Medtech Insight 最新統計，FDA 對 AI 醫療器材的授權數量雖仍持續增加，但年成長率已從雙位數放緩至約 9%，同時傳統以放射科為主的 AI 器材佔比出現下滑趨勢，反映 AI 應用正逐步向心臟科、病理科、神經科等其他臨床領域擴散。報告指出，放射科 AI 雖仍是最大宗，但其相對比重縮小意味著整體醫療 AI 市場結構正在多元化。對醫院領導層與採購決策者而言，此趨勢提示未來 AI 器材評估需跨科室、系統性納入監管合規規劃，並留意各科 AI 工具的授權狀態與臨床證據成熟度，以確保導入時符合法規要求及臨床安全標準。",
+      "tags": [
+        "FDA監管",
+        "AI醫療器材",
+        "放射科AI",
+        "市場趨勢"
+      ],
+      "author": "未標示（Medtech Insight｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZ3ZqbktjQmVoaGxCRDJqVnNLczRiUzVYaDAxMFJRMHlFM2hnNHBwMDFuWUtlakhzTUx2MWpoNGY0Q0RyQ3pVNjJMZGpGbTNkbXRya3A5Z3dhaXJmcklRc0Jiazl3UTcwRnk0Tk9nczFMTW5LeHpsdndLQl9JRjJRMTBKN1FnVEN1YXRhdXlLVVVxdHJVUU5aVnZsZ1NGN1dvbWZxYUJZR1d4emJMT013Q3EtSm1QaTFaTm9DelgwaFQzWGJuVWpfZzdlY0ZQU1laZkg1eWNhc0V6TE5oRWEtcTdWX0RqMTExVi1xcTR1LU5DTVYtSUxyS01mVGVST0dmdWItT1ZxOXlNUU9QbkI2RlgtRDZfQUNYRmU1UFFNNA"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "學術醫療中心領袖聯合呼籲強化醫院 AI 監管機制",
+      "summary": "Healthcare IT News 報導，多位學術醫療中心（AMC）領袖近期公開發聲，主張應對醫院內部 AI 系統建立更嚴格的監管與問責機制。他們指出，當前許多機構在導入臨床 AI 工具時缺乏系統性的治理框架，包括風險分層審查、持續性績效監測及透明度要求等環節均有待強化。領袖們強調，學術醫學中心作為醫療 AI 研究與臨床應用的前沿陣地，有責任率先示範嚴謹的 AI 治理模式，並推動制度化規範，避免 AI 工具在缺乏充分驗證的情況下大規模進入臨床流程，以保障病患安全與醫療品質。",
+      "tags": [
+        "AI治理",
+        "醫院監管",
+        "臨床安全",
+        "學術醫療中心"
+      ],
+      "author": "未標示（Healthcare IT News｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTF5SWUxZk9NbGNTVzlpWFlWbUEtMWFQOTVKQjJUN0RKck9GWlFUN0ZXNmNQaGZ6Vy1OQTlURU1vaDJsSm83RlhqNWxOelVpQjJxa0F1MGlpR0lDYS1BLWh5b3ZRNzFBOEIwbHhHZS12SE5LS2RIRnpiVTJaVVRZVzhXVjA5RXNERlRrQ0dkQkswT28"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "澳洲發布醫學影像 AI 倫理治理框架，系統性規範各階段責任",
+      "summary": "Bioengineer.org 報導，澳洲研究團隊發布一套針對醫學影像 AI 的倫理治理框架，涵蓋從模型開發、臨床驗證到部署後監測的完整生命週期管理。框架明確界定演算法開發者、醫療機構、放射科醫師及監管機構各方的責任邊界，並強調可解釋性（explainability）、公平性與病患知情同意的核心地位。該框架特別關注 AI 偏差（bias）對不同族群診斷結果的潛在影響，要求機構在導入前進行本地化效能驗證。此一系統性治理架構為亞太地區醫療機構提供具體參考範本，對正規劃或已部署影像 AI 工具的醫院資訊與臨床團隊具有直接政策參考價值。",
+      "tags": [
+        "AI治理",
+        "醫學影像",
+        "倫理框架",
+        "放射科AI"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFNxT2phNW1maGQ0SmtSMnh2YjRXUDN5NjVocy14Z0hjRFdDZ3NPMDBERXYyWEw2NzR4VmxaLW1xQWExb2tob09jRy1zVy1HbVdnWmxUay05cGozTEFHQjdrY2xNR2R4c292Q3ZIemtlQkE5OUNCcS10ZFNxcmpsM1RXRE9rdUVjcmJqQ25obm8tV014UVJ5VDN0VQ"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "生成式視覺語言模型能否改變放射科報告撰寫？最新研究解析",
+      "summary": "Diagnostic Imaging 報導最新研究，探討生成式視覺語言模型（Generative Vision Language Models，VLMs）在放射科報告自動生成方面的潛力與限制。研究評估模型在胸部 X 光、CT 等多模態影像的報告草稿生成能力，發現在結構化描述與常見病灶偵測上表現尚可，但在罕見病變、跨影像比較及臨床脈絡整合等複雜任務仍有明顯落差。研究強調，VLMs 目前定位宜為輔助工具而非自主報告系統，放射科醫師的監督審核機制不可省略。此研究結果對評估是否導入 AI 輔助報告系統的放射科主任及資訊團隊具有直接參考意義。",
+      "tags": [
+        "放射科AI",
+        "視覺語言模型",
+        "AI報告生成",
+        "臨床驗證"
+      ],
+      "author": "未標示（Diagnostic Imaging｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVW1CRExXNzBuaGZBYVhOd3VzTWxiWjJYM3Y0X1VLbU9aNEJBTlNqejJIWGgtQ3lVb2ZqQU1ZV2F2YWstcW1na3JReVJxVGE5WUROd1E4dDQ0bjJUYnRyYU5vZzFPWWw3d2tfc192M2ktSXFqcTBFLUdlN3pFd09hdlFCeDNlQl9fcFpqSkFZQ1R5bHY5Wi03NmF6M1oyMlE"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "醫療 AI 採購思維轉型：停止購買「醫療 AI」，改為購買明確定義的臨床能力",
+      "summary": "HIT Consultant 刊出觀點文章，主張醫院領導層在採購 AI 解決方案時應根本轉變思維框架：不應以「AI 技術」為採購標的，而應以「具體可量化的臨床能力」作為評估核心。文章指出，目前市場上充斥以 AI 為賣點的產品，但許多缺乏明確的臨床效益定義、驗證數據及成效衡量指標，導致醫院投入龐大資源卻難以評估實際價值。作者建議採購團隊應要求供應商提出：目標臨床場景、預期效益指標、真實世界驗證數據及整合維運計畫，以確保 AI 導入能真正服務臨床需求而非流於技術展示。",
+      "tags": [
+        "AI採購策略",
+        "臨床AI導入",
+        "醫院管理",
+        "數位轉型"
+      ],
+      "author": "未標示（HIT Consultant｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDh3WlQ3WFdHVzYyTjA3Tzdjb0VpY0p3c0RqdUlYOHNMZTZsUHZwaGRzbGQ4c3k4Y1lDbzg0Sl96MjdpOW00ZHMwOFVNcGFnSXZVVWVmOTh3S3NQMGdFVHVRc0RhUHF3TGgxbV9USXFNazBEb1FJTFhWa2RfakN1U1JGajdpb3VkWEFudnR4aFI0TV9NYXBaQU1uRXpGSUxKUVFzVUZHWkdfUHMxRXpwaWI2VGtvN2hIQ1E"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "醫療 AI 代理人需要專屬身份識別：醫院 AI Agent 的身份與執行控制框架",
+      "summary": "Healthcare IT Today 探討隨著醫療場域 AI Agent（自主執行任務的 AI 代理人）日益普及，機構亟需建立針對 AI Agent 的獨立身份管理與執行授權控制機制。文章指出，當 AI 系統可自主存取電子病歷、觸發臨床流程或與其他系統互動時，傳統以「人員帳號」為基礎的資安架構已不足應對，每個 AI Agent 應擁有可追蹤、可稽核的獨立數位身份，並設定明確的執行權限邊界。此議題對醫院資訊安全團隊及數位轉型推動者具有直接行動意義，特別是在評估導入多 Agent AI 工作流程前，身份治理架構應優先規劃到位。",
+      "tags": [
+        "AI Agent",
+        "資訊安全",
+        "身份管理",
+        "醫院IT治理"
+      ],
+      "author": "未標示（Healthcare IT Today｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDh3OXVoTFJxQ2IzRHlLdXpSejlRX2plR0w2WmYyUnVsWWl2cnJRSms2a1RXeVNnQ05pRERfblpuQnZuZFpROWRENG1mTTAwcVRzeWI0WGVwVTAzeEd0NTVrbElqb3VIaGFCZU5RNkpUb1RjZ3VwRXgyeGo5dllhX1Y5TE1sRG95Sl9KZU40RnNrU0I5ZEtkSEZWVkV2TDVrY2p2LXdmcTI0bzZkVkMwQW14UmctN2dFbFItTWZLdUpoeWQ4dWhPMUVwQ19Vc2s2b3c"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "新竹臺大分院攜手 Microsoft 舉辦智慧醫療研討會，聚焦 AI 六大臨床應用",
+      "summary": "新竹臺大分院近期與 Microsoft 合辦國際智慧醫療研討會，聚焦 AI 在臨床照護的六大應用領域，包含影像判讀輔助、臨床決策支援、病歷自動化、無人機醫療物資配送及遠距醫療等議題。活動廣邀國內外醫療 AI 專家交流實際導入經驗，分享在資料整合、模型驗證及臨床工作流程融合上的具體成果與挑戰。此次研討會展示台灣頂尖教學醫院與科技巨擘深度合作的模式，對推動台灣智慧醫療生態系發展具有示範意義，也為有意建立類似產學醫合作模式的醫療機構提供參考路徑。",
+      "tags": [
+        "智慧醫療",
+        "台灣醫療AI",
+        "產學合作",
+        "臨床AI應用"
+      ],
+      "author": "未標示（蕃新聞｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tWkdjUHlzems4enIwVDRGMW9IUTc5QWhqUUxoazJ4NDJzZ243eGp5MXhmUjQySklxcEtQWWpUc1JqMGxUdG82Q2hUR2lMUURaMWc"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "逾八成醫師每週使用 AI，醫療業規模化落地但治理隱憂浮現",
+      "summary": "商傳媒報導最新調查顯示，全球已有逾八成醫師每週固定使用 AI 工具輔助臨床工作，AI 在醫療場域的普及速度遠超預期。然而隨著使用規模擴大，治理層面的隱憂也隨之浮現：包括 AI 建議的責任歸屬不明、缺乏系統性的績效追蹤機制、各機構間 AI 使用標準不一，以及醫師對工具可靠性的認知落差等問題。報告指出，「規模化落地」與「有效治理」之間的鴻溝正成為醫療 AI 下一階段最關鍵的挑戰，機構若未能同步建立配套治理框架，將面臨醫療品質與法律責任的雙重風險。",
+      "tags": [
+        "AI治理",
+        "醫師AI使用率",
+        "臨床AI應用",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（商傳媒｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQTmhSMkhtMEFrQ2d1WDQ5aVdXWkpYSXRmTEFrNFc2TUhSYnBQUEVMLUpaRThCamlkMUVfS1BTOFo5dlp0cFJGT19yek5jMHNuZmgzSTYtNHFCWjBxMVJ4TzdMaEtDcVFfM0ZrOTQxT2NxZHFYZG1QYWhCNmUzek1acGFTYTZKZ2o5a19QU1dId1p5OUZsamJoQXpadVhuOXB3UkVqZTBwYzlIVHZGS2RSdFdWN3dlY2NTeG8xZ3JBOHFOeXlTMU5taWhaOVpIeHlPOTRnTEVYRXB4ZFFVNy1ad0xDMnVVMFRFeF9FUHFYX0gyZ0UyWkdUcE5GMnJiaTlZR19EY25UZk5NUFRnVG1ORmtlS1kzaEh4amR2TlNoVjFBXy13ZFFsN3BwcnA3ZmFrNXVkRDVIUHUxZGhxaFBXTERublYta3ltYmVxaFZsVDhybm51Z1AtekJsUW1SOTViWDAxYWE4Z3RNeXk5WW1uQnA5dUNGeDBvLTUxMQ"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "陽明交大成立健康科技評估中心，導入 AI 蒐集患者經驗助健保新藥給付決策",
+      "summary": "陽明交通大學宣布成立「健康科技評估中心」，將導入 AI 技術系統性蒐集與分析患者經驗數據（patient-reported outcomes），作為健保新藥給付審查決策的重要參考依據。該中心旨在填補台灣健保新藥評估流程中「病患視角」長期缺席的空缺，透過自然語言處理與結構化問卷工具，將分散於各臨床場域的患者聲音轉化為可供政策決策使用的量化證據。此舉不僅有助提升健保給付決策的透明度與公平性，也為醫療 AI 在衛生政策層面的應用開拓新的實踐路徑，對台灣醫療生態系具有長遠政策影響。",
+      "tags": [
+        "健保政策",
+        "台灣醫療AI",
+        "健康科技評估",
+        "患者經驗"
+      ],
+      "author": "未標示（PChome Online 新聞｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaXlQWEVvYlZhWVAxb2lwUE5CLS02UGtHV0hoR3RIaUhReGVkM0RkUVhtcUJOcEhIZGZCazAyYnZsd0xrdDVCeklVSjhYTldnZmtHSW05aEM5YXZERFhNenExcEpYcHp1UG00ZXZwOFFPcnozSlczcE16NWRDTDlPU213MjdLYXFiMjJqRw"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "Canon 運用 AI 自動化 TAVR 心臟瓣膜手術術前測量，因應心臟 CT 需求成長",
+      "summary": "Radiology Business 報導，Canon Medical 推出 AI 輔助自動化工具，專門針對經導管主動脈瓣置換術（TAVR）的術前心臟 CT 測量流程進行自動化處理。傳統 TAVR 術前規劃需放射科醫師手動標記與測量大量解剖結構，耗時且有操作者間差異問題。Canon 的 AI 工具可自動完成主動脈瓣環尺寸、冠狀動脈高度等關鍵參數量測，大幅縮短術前規劃時間並提升測量一致性。隨著全球高齡化帶動心臟 CT 與 TAVR 手術量持續成長，此類 AI 自動化工具的臨床價值與市場需求預期將同步提升，為心臟科與放射科的跨科合作帶來新效率。",
+      "tags": [
+        "心臟CT",
+        "TAVR",
+        "放射科AI",
+        "AI自動化測量"
+      ],
+      "author": "未標示（Radiology Business｜2026-12-11）",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOXzZvRHFRbVM5RW9MQzFYT0I1bW9jZjZjMXltREwyNEpCUDV6RkdOZDBNOURFdU9SU2s3NmRwVUY5Tmo3M0I4ZUhhdkgzRnZXVVRfM3NDaTRiLXhSUG9qY2gzRXUtTGFaVUFnTGpUMHhkR290T0E1dGlOSG5xUzRWRzNhV0pxejdBRmpralVlbkt1VUl5Qkk3T1N3Y1p2SnVBcWxHY3NuOTN1YVc4VHRRT3d6Ung2akVndWMtN3o1VDRibkp2OTZHa3RqWF9McGhpcTBxRHNIOTl2VHctNHhyTg"
+    }
+  ]
+}
