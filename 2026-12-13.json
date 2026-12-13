@@ -1,0 +1,131 @@
+{
+  "date": "2026年12月13日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 8.5,
+      "title": "醫療 AI 偏見研究仍存在系統性缺口：92 篇研究回顧揭示待解課題",
+      "summary": "一項涵蓋 92 篇研究的系統性回顧發現，現有醫療 AI 偏見研究存在持續性的方法論與資料缺口。報告指出多數研究集中於特定族群或單一場域，缺乏跨族裔、跨地區的驗證，導致 AI 模型在邊緣族群中的表現尚未獲得充分評估。研究者呼籲未來應採用更多元的訓練資料集，並在研究設計階段就納入公平性指標。此回顧對於正在評估或部署 AI 輔助診斷工具的醫療機構具有重要參考意義，特別是在臨床採購決策與模型驗證流程中，機構應主動要求廠商提供針對不同族群的效能分層報告，以降低因模型偏見導致的照護不平等風險。",
+      "tags": [
+        "AI偏見",
+        "醫療AI研究",
+        "公平性",
+        "系統性回顧"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2swTmJPLTduRFdsUGprbzlwS2ZTTDJqcEhpYzZGTkhXamxzbTA1R2RTQmtqOS02b21iN2ZPVHZobDBhQWtncnVScWliVTZ6WkwxWENHSGM5N2ViSk12aUhrWENfblZ6OHNPVW80TmJlRFBremRYRTdQd3NVSlNvMjNjd2g5Y09Ca1lfaGxvamgtSWZMRkp4MEdIYw?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.2,
+      "title": "英國擬簡化 AI 醫療設備監管：合規範圍內微調可免重新審查",
+      "summary": "英國藥品與健康產品管理局（MHRA）發布監管草案，擬允許 AI 醫療設備在符合特定條件的前提下進行模型更新或參數微調，無需重新提交完整審查申請。草案設計目標為在確保安全的前提下，降低廠商因持續優化模型所面臨的合規成本與行政負擔。草案明確要求微調須限於預先定義的性能邊界內，並附帶完整的變更紀錄與監控機制。此舉被視為歐美以外重要監管市場的先行試驗，若草案定案，可能影響全球 AI 醫療器材生命周期管理的監管標準走向，對於評估或引進境外 AI 醫療工具的機構而言，相關政策動向值得持續追蹤。",
+      "tags": [
+        "AI醫療器材監管",
+        "英國MHRA",
+        "法規政策",
+        "模型更新"
+      ],
+      "author": "未標示（商傳媒｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOLTVuTkxmSF9LZnF6YjQyMm5rM1hfbGxiT09fU2pVVWwwUVEya2VaUHhjRnpqX2hSU2kycHVxb3pGZ2UzbjFmZ2oyMlBmbnhodTBxLXVCQnF5QkYyNjRNeEZVaF91TzV1T05fc0x2cklLTF9oQUUxUGpSRHpTRUM2SmtwczRsanRmSjhnN3NobFh4d0owOGplRVBmYnVlMGhtTUpnNnduYVlCa1dleXlEUjNEMnNNQTFDa0l3QXRQaElZY3JiQjVCVjBzODZNZW1tV0lkTjlaMDlnLXJLTnh3QTRBU05NazFuamxOQ2wxRWk3QWFkV19STG0tM3BVWHhlSG9CamQ4bTRVR0E0Z3RoeC1MaXVDaENEQUFDVW5pR3VfQ2QyUVA0YU90QnJ1QVZiQlh1aTNiQmIxYzNEU3FLaFFGMnptSXMyZEhOWXVUXzZDSmVFODNMOTN1UjdUZE1weWtZSDFhaFM5dDhaT0d6bTEtVE05TjJQWkNPdGhoV01jbmNKQQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "醫療 AI 教育缺少「情境轉譯層」：Nature 刊文指出臨床應用落差根源",
+      "summary": "《Nature》刊出評論文章指出，現行醫療 AI 教育課程普遍著重技術原理，卻忽略協助醫療人員將 AI 輸出轉化為臨床決策的「情境轉譯層」訓練。作者認為，模型精確度高並不等於臨床可用性強，醫師需要具備辨識 AI 建議適用邊界、辨別模型不確定性，以及在特定患者情境下合理採納或拒絕 AI 建議的能力。文章呼籲醫學院與住院醫師培訓計畫應系統性納入 AI 素養課程，涵蓋資料偏見識別、模型失效情境演練等實務內容。此觀點對醫院推動 AI 導入時的教育訓練規劃具有直接啟發，強調技術部署與人員能力建構須同步進行。",
+      "tags": [
+        "醫療AI教育",
+        "臨床AI素養",
+        "人才培訓",
+        "Nature"
+      ],
+      "author": "未標示（Nature｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zWnc2T05NQ1dHdk12eEJ5eTVIS0p4NEFIaDROOFVXYUFlYkRaVVQwdEw3WmlmeWxBaVBZWVpkcXhqWFI1X29WZnBBRTA5Qi1mdUIyLU5SUnoxb0hqWUVr?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.8,
+      "title": "腫瘤科 AI 決策支援技術已成熟，政策與給付框架卻嚴重滯後",
+      "summary": "腫瘤學專家 Markman 於 CancerNetwork 發表評論，指出目前用於癌症治療決策輔助的 AI 工具在技術層面已達到臨床可用水準，然而相對應的醫療政策、保險給付與責任歸屬框架仍嚴重落後。他強調，許多醫院已有能力部署 AI 決策支援系統，但缺乏明確的監管指引導致機構不敢實際啟用。文章指出，政策制定者需盡快建立 AI 輔助診療的責任分擔機制、建立臨床使用標準，並將 AI 工具的使用納入給付考量。此一觀察對於正在評估腫瘤科 AI 採購或試驗的醫療機構而言，點出了政策環境的現實限制，提示機構在推動應用時需同步關注法規與倫理框架的配套。",
+      "tags": [
+        "腫瘤AI",
+        "AI政策",
+        "決策支援",
+        "給付框架"
+      ],
+      "author": "未標示（CancerNetwork｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTBvNUlvaHRKZ2E5eFBZUjRWTk5BT3p2V0tXMHVxenotcnhiQVp1N0ViQlN1UXRJZTd0Tzh3dkN1TzZOTHFydXdpemVjT252NHJOeE41eFhtSzV3aXhIWm9Ya2s1VktNVl8yM1h0NXZDSjdBRlJxVTJtanZaUDVQR0M4cmk3Zk13OXg0TnJtZzdXYUtTZDhhek1LYUJkSklMZ25RbUdac3g?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "單張手機照片預測急診死亡風險：丹麥 AI 模型精準度超越傳統評估 34%",
+      "summary": "丹麥研究團隊開發出一套以手機拍攝患者單張面部照片即可預測急診死亡風險的 AI 模型，研究顯示其精準度較傳統急診評估工具高出約 34%。模型透過深度學習分析皮膚色澤、面部特徵等視覺線索，快速輸出風險評分。研究成果已發表於同儕審查期刊，並在多個急診場域完成初步驗證。若此技術進一步臨床驗證成功，可望在資源有限的場域或偏遠地區協助醫護人員快速分流高風險患者。然而研究者也指出，模型目前在特定族裔與年齡層的表現仍需更大規模測試，且隱私保護與資料使用同意機制需完善後方能推廣應用。",
+      "tags": [
+        "急診AI",
+        "影像辨識",
+        "死亡風險預測",
+        "臨床驗證"
+      ],
+      "author": "未標示（TechNews 科技新報｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rTzFXeGdHZ29odlFwYTMySjBxY3kzX0VmcUluNHpBc2FRZXhHNkFzR1JHVFdVM0JWV3NJTFRONENIbGp3RjhWdVZ4RW1MWHRNLWtGZmVzR0tKeTBnSGxvazZNaHBmck1FbVRUZHJHS2xHZjBu?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.3,
+      "title": "AI 與 DNA 定序聯手偵測隱性院內感染：擴散前即可預警",
+      "summary": "一項結合人工智慧與全基因體定序（WGS）技術的院內感染監控研究顯示，此方法能在病原體尚未造成大規模傳播前，提早偵測出隱性感染鏈。系統透過 AI 分析基因序列相似度，自動比對病患間的潛在接觸史與菌株親緣關係，協助感管團隊精準鎖定傳播路徑。傳統以症狀為基礎的監控往往在感染已擴散後才啟動應對，此新方法可將介入時機大幅提前。研究結果顯示，採用此系統的醫院在院內群聚事件偵測速度上明顯優於對照組。此技術對感染管制、加護病房管理及抗藥菌株監測具有高度實務應用潛力，值得感染科與資訊部門共同評估導入可行性。",
+      "tags": [
+        "院內感染",
+        "基因定序",
+        "感染管制",
+        "AI監控"
+      ],
+      "author": "未標示（The Indian Practitioner｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmxlcG1SZ2RxTFUtVmFYVjI5V3p6d29QcFZQUjJ1cHg2SGFRR1E2OGVkSHRfMW02a0ZabUFyUXlzams0aXhXekI3OTRVRlBlSnBzWEM0WEsyRjZaaGNfUWhNOG15NHY0T3lBMUFYQWszcGRoTUhZcGVxMnhHQ1gyQUYzLW4xaUl4Smk3LTRveVRLczd1dkFSbS1xNlhTOWpIaUxKM1N6TU5PN1NpbWJ6QUhSRUY?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "長期依賴 AI 恐致技能退化：美國研究團隊借鏡自動駕駛提出醫師能力維護策略",
+      "summary": "美國研究團隊發表論文，警示醫療機構長期使用 AI 輔助工具可能導致臨床醫師的核心診斷技能逐漸退化，現象類似自動駕駛車輛普及後駕駛人操控能力下降的「技能生疏效應」。研究者援引航空業與自動駕駛領域的應對策略，建議醫院採用「適應性自動化」模式，定期安排醫師在無 AI 輔助情況下執行診斷練習，以維持手動技能水準。文章也提出建立 AI 使用分層機制的構想，依任務複雜度與臨床情境決定 AI 介入深度。此研究對於正在規劃 AI 長期整合策略的醫院教育訓練與品質管理部門，提供了重要的風險視角與制度設計參考。",
+      "tags": [
+        "技能退化",
+        "AI依賴",
+        "醫師訓練",
+        "人機協作"
+      ],
+      "author": "未標示（商傳媒｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNNE12bEVERm15LVhIck8tWWQ3elRQMWZlWDdzWUQ0M3pGaEdHcFhUQ0dSdzl2c3FkbzgwdlhIR01WRkdRdEpKUEZxZnBOZ25Qbm1odGxISG10aWktZHhlVDRfaVd6NTJlYnlEOENGbHdBeHI5UF9YMGlMajhKdkdWLVBaZFlrd3JOQk44Z3QydE43UWVPRjFDZFlhRFhZY0xYSWRWYjJJOHE3UEhEelZ6cWdpNDQ4T01YRzFoMWwwVGlrX0hqbWpfWVA0aHpnNDdtTDkxVXJlelZhT3I3UWNjNVJrT1pMSDhpM3hCdlFWV09uWDhwVHFGVklHeUNQenV2TlY4bmVwRVplVHpwNGhXNkFXWGprRHlJSWs0U1N2aGM5N3BtMUtiYkEzRW0zZ2FtQWlpYU1VMmdvZURWelA1TlN5c3FkVkltMld3TjdhVUQxcVJtVnV4ZldMUS1nOF83QTRIVWthbU4zV3pIM0FvUEpoX0FXNVl6TkxBM3MxRUE?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.8,
+      "title": "AI 壓瘡預防工具在瑞士醫院試驗中使用率偏低：臨床採納障礙解析",
+      "summary": "一項發表於 Bioengineer.org 的瑞士醫院實地研究顯示，專為預防壓力性損傷（壓瘡）而設計的 AI 決策支援工具，在臨床實際運作中使用率顯著偏低，遠低於試驗規劃預期。研究分析指出，主要障礙包括工作流程整合不順暢、護理人員對 AI 建議的信任度不足，以及警示訊息設計過於頻繁導致疲勞效應。研究者強調，AI 工具的技術效能與臨床採納率之間存在明顯落差，提示醫院在導入 AI 照護工具時，需在技術部署前充分進行使用者需求調查與流程共設計，否則即便模型精準度高，也難以轉化為實質的照護品質提升。",
+      "tags": [
+        "壓瘡預防",
+        "臨床採納",
+        "護理AI",
+        "使用者體驗"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-12）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2VXZTMyZjhJZHZTUXAwaEdVUmVCcDQ3UXhXR1RkMmtualhxOWJWTVpBd2Y2S2cxVlNIeWRrSG03Y3RycWpiSF9DeTQxS2xValNnZkF6ZlNDUHdCYmxaS2JncWZPbHBWTlQ2OVozM05od0U0dHNqVEZnWkNNS3VkVlgxazVranMzeUhVYjNIRHFQZlB0?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "新HIPAA規則擴大醫療資料共享範圍，資安與隱私保護疑慮同步升高",
+      "summary": "美國衛生及公共服務部（HHS）公布新版 HIPAA 規則，允許患者更便捷地透過第三方應用程式存取並分享個人健康資料，旨在促進醫療資訊互通性。然而在 2026 年已發生數百起重大醫療資料外洩事件的背景下，資安專家與隱私倡議者對新規則提出疑慮，認為開放共享機制可能大幅擴大攻擊面，使患者資料面臨更高的洩漏風險。部分專家指出，規則對第三方應用程式的資安標準要求仍不夠嚴格，且患者對資料被二次利用的知情同意機制仍待完善。此規則調整對於正在評估患者資料開放政策與第三方 AI 廠商整合方案的醫療機構，具有重要的合規與風險評估參考意義。",
+      "tags": [
+        "HIPAA",
+        "醫療資料安全",
+        "隱私保護",
+        "法規"
+      ],
+      "author": "未標示（MedCity News｜2026-12-12）",
+      "source_url": "https://medcitynews.com/2026/12/new-hipaa-rule-makes-data-easily-shareable-but-will-it-keep-it-safe/"
+    }
+  ]
+}
