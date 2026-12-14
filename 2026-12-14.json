@@ -1,0 +1,117 @@
+{
+  "date": "2026年12月14日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "AI 語音書記員進駐病床旁：隱私、準確性與知情同意三大挑戰浮現",
+      "summary": "AI 語音書記員（AI scribe）技術正快速從門診擴展至住院病床旁，能即時將醫病對話轉譯為病歷紀錄，大幅減輕臨床人員文書負擔。然而隨著應用場域深入病房，三項核心疑慮隨之浮現：一是隱私保護，病床旁對話往往涉及多名患者及家屬，錄音範圍難以精確界定；二是準確性，環境噪音與多人交談恐導致轉錄錯誤，衍生醫療安全風險；三是知情同意，患者是否充分了解 AI 正在記錄其對話仍存爭議。報導指出，部分醫院尚未建立明確的揭露流程與退出機制，法規配套亦落後於技術部署速度。此議題對正規劃或已導入 AI 書記系統的醫療機構而言，涉及病患權益保障與臨床資訊治理，具有高度參考價值。",
+      "tags": [
+        "AI語音書記",
+        "病患隱私",
+        "知情同意",
+        "臨床資訊治理"
+      ],
+      "author": "未標示（FOX 56 News｜2026-12-14）",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUWJGcnlxMjR5TV9pYlF1SjBhS21MNkdXTUNBY2Q2OUs3aDJnNU5ncHpuTG9TVWcySlJmZ0xiMV84Q1d1dkxsOFVmYXI0REt6MUNuZWRfdmhIRklocnNIQTVjaWwxMmJyeUYzUWp0MklqX3ZJYnJ5TzNNLWJWajhaeWs1MDVTTDVxZ2Z3OUVXSW82Y2Q1SHFKaFRtZXVOMjM4UjNEYVFNOHZVX1l6b3ZfZmh4RUhwT1QxRGxHXzRwdHhSbnVBMUhGWE5QaXNzbGhqMElhbjVuZ9IB3AFBVV95cUxPN0g1NU1xUmNQaG83TzliOEdQaFVFM2M5bTROYmhMMkhacGNWY3Z5UEVHS1FLUFo1Z3M5emt5aHN0VlhBREZfTVN4dnB0alJTUTA5dkZTT0E1S3MwUlRwMXUxdmxmUjZvdUdRekg2Q0gyTmF2Nkx0SWRlbVJ0Zm1rTldXb0NZX2ZOdHFSTFZ3NWhhNTRvXy1aS3ZtY0ZPOTFVN1RTd0dsd3VSTmEtR1EwV3FKT0swOEJ0N2NFMTZ2cEtmcmc3Ym5jck1FWlVBS2d1VXlxSm5GWnpHM1Iy?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "Microsoft 將醫療 AI 整合進臨床工作流程與心理健康服務",
+      "summary": "Microsoft 宣布進一步深化醫療 AI 布局，將旗下 AI 工具（包含 Copilot 系列與 Azure 健康雲端服務）整合至醫院臨床工作流程，涵蓋電子病歷摘要、術前備藥建議、護理排班輔助等多項功能。同時，公司亦將 AI 能力延伸至心理健康領域，推出支援心理諮商師的輔助工具，可協助追蹤患者情緒變化並提供會談摘要。此舉反映科技巨頭持續加速醫療 AI 商業化，尤其聚焦於減輕臨床人員行政負擔與提升精神科照護可及性。對於已與 Microsoft 有合作關係的醫療機構而言，此波功能更新可能帶來新的整合契機，但同時也需評估資料主權、模型透明度與臨床驗證等治理面向的配套需求。",
+      "tags": [
+        "Microsoft",
+        "臨床工作流程",
+        "心理健康AI",
+        "醫療雲端"
+      ],
+      "author": "未標示（Simply Wall St｜2026-12-14）",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdXUzMUh4dHBzYlltNTFJeGEwa0RtZHNHbFloM3p1Rnh4SnJZQWNDR2NPNE1wZnlCeGRzY213Y2FOVk9Fb1kwWHpYX2NESUR1XzNpcUtnSENJUnZQNVZsMnVjdlo0NFRhRVd0WThjSVFZeFNfcEZOSTRsWkRLa1RsdTFMWE1GMGlNbTVtOWJKWjBnak9zN2V1eFFHWTRlVjFIUnBPbkluU0J6bUhBZWYyNmVmeW45MkdWYlpTbnBkalFyNFVNVlHSAcsBQVVfeXFMTnc2ZkwtMlFZc01qWk1semRTMzZpZXRBNm1EVW9SZkpUOVBDMEsxZzVaaXFQSm41TVZGU3ZDWTNJQjVZdUxxWHR1czZ1Ukp1NHhyOWZtWmc0dk0wNllBQkZUUUpaOTBlZkYwdVNvMk56Wk5kNVdQN1V1aWk0M04xV0phUk9zRUdKbFlPbnY0dFNIcndfaVFiVlhLNW1iOWh0MGh1RlhUZTBmYkFzSjZMa3RmelVoU3VrSDBRTkp2bEx5dE9jWjc5OXNLbGc?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "鴻海揭醫療 AI 模型布局：「把名醫腦袋變成 AI」，三年內完成系列取證",
+      "summary": "鴻海集團公開其醫療大型語言模型發展藍圖，核心目標是將頂尖臨床醫師的診斷邏輯與知識體系數位化，打造可複製、可擴展的專科 AI 模型。鴻海計畫在三年內針對多個醫療專科完成台灣法規取證（TFDA 核准），以確保模型在臨床場域的合規部署。此舉標誌台灣科技製造業龍頭正式跨入醫療 AI 核心賽道，不再侷限於硬體或基礎設施，而是直接挑戰診斷輔助與臨床決策支援市場。此發展對台灣醫療生態系具有深遠影響：一方面為醫院提供潛在的本土化 AI 解決方案，另一方面也引發如何確保模型知識品質、臨床驗證標準及醫師責任歸屬等核心治理問題，值得醫療機構持續關注。",
+      "tags": [
+        "鴻海",
+        "醫療大模型",
+        "台灣醫療AI",
+        "TFDA取證"
+      ],
+      "author": "未標示（TechNews 科技新報｜2026-12-13）",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fV2UzUHBFTU1STnk5SWh6ejByb1BDcHV3T25TV05ZenRqa1hYejlFc2U4QmJRTjdtdTUtSUg5enQ3ak9tYl8xOTd1WTVJSk0yc0l1TjJTTk1IdHlWVFJTdzdvU29VaDRnanpkUHVDbjN0Q05wT20wSXlfWHA2QQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "AI「宣判」放射科死亡十年後：美國放射科醫師薪資達 57.1 萬美元且持續成長",
+      "summary": "十年前，「AI 教父」Geoffrey Hinton 曾預言放射科醫師將被 AI 取代，然而最新數據顯示，美國放射科醫師平均年薪已達 57.1 萬美元（約新台幣 1,870 萬元），且仍在成長。Fortune 報導深入分析其背後原因：AI 工具雖大幅提升影像判讀效率，卻同步帶動影像檢查需求量激增，使放射科工作量不減反增；同時，AI 仍高度依賴放射科醫師進行模型訓練標注、結果審核與臨床整合。此案例提供重要啟示：AI 並未如預期取代放射科，而是重塑其工作型態，並催生對「能與 AI 協作的放射科醫師」的更高需求。此一發展趨勢對醫院人力資源規劃與 AI 投資效益評估具有直接參考價值。",
+      "tags": [
+        "放射科AI",
+        "人機協作",
+        "醫師薪資",
+        "AI取代論"
+      ],
+      "author": "未標示（Fortune｜2026-12-13）",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnc1Ymc3YW56Rmt4S2dmN2E3NURoZGxHb2pWZkFvTEJyR2M1bkFKNUxGd3Jyb1Ewel9SdmV4b1F2Y1R0SjdCNjBiek8yWTFBMHM0RU12SE5ma0w4ejRXU21VWFBTUjNlaElJZE8wa3lSUUJ1THNVanVxSHNPSXdCSVZJeUV3SFJyOG9ZMzR1YXhKR3dEZ3ZCdW1NX01Mc1l2eFpBVkx5QUlJMzNvRXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "2027 年醫療 AI 投資評估趨勢：投資人如何重新定義機會與風險",
+      "summary": "醫療策略顧問機構 Nelson Advisors 發布前瞻分析，預測 2027 年投資人評估醫療 AI 機會的思維將出現結構性轉變。報告指出，投資人將從過去關注技術演示與概念驗證，轉向要求清晰的臨床驗證資料、可量化的醫院採用率與明確的給付路徑。在監管環境趨嚴、AI 醫療器材核准標準提高的背景下，具備真實世界數據支撐、符合法規要求且已取得醫院系統整合的 AI 解決方案將獲得更高估值。反之，缺乏臨床證據或過度依賴單一醫療機構試點的新創企業將面臨資金壓力。此分析對醫院評估潛在 AI 供應商財務穩健性，以及判斷合作夥伴長期存續能力具有間接但重要的參考意義。",
+      "tags": [
+        "醫療AI投資",
+        "臨床驗證",
+        "市場趨勢",
+        "AI新創"
+      ],
+      "author": "未標示（RamaOnHealthcare｜2026-12-13）",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONklPdGlTV0hxMVJWa0lwZE5mS1h1WlZSdERsaGh6TDBOOUY3bTZMM3R6MV9ZR3ZNQ1JQcjFSSUE0WXlaV2dWaDVXWXdBWERsM1J1US0xWWQ3VmdLQ1k2YVVhYlRjMVJYcGZ1SGVvQk9vNlhMMVVsVE4zVmVhOElZUTRqdFlhYzlRbjB2ZmlIaUtNS094OGtEMEd5ZG13UDFVeUtDZWhVTjRKQmdFaWZjbTUzcw?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 6.5,
+      "title": "奈及利亞五年流失萬名醫師，專家力推 AI 與遠距醫療填補醫療缺口",
+      "summary": "奈及利亞在過去五年間因醫師大量外流（主要流向英國、加拿大、美國等國），造成醫療人力嚴重短缺，估計已有逾萬名醫師離境執業。面對此一結構性危機，當地衛生專家與政策倡議者積極推動以 AI 診斷輔助工具和遠距醫療平台作為短期補救方案，期望在人力缺口填補前維持基本醫療服務可及性。相關技術應用包含 AI 輔助症狀評估、遠端問診、AI 判讀影像等。然而論者也指出，技術解決方案無法根本取代足夠的臨床人力，且在基礎設施薄弱的低收入地區，AI 工具的可靠性與公平性仍待驗證。此案例從全球視角呈現醫療 AI 在資源匱乏環境中的應用潛力與侷限，對全球醫療 AI 政策討論具有參考價值。",
+      "tags": [
+        "醫療人力短缺",
+        "遠距醫療",
+        "全球醫療AI",
+        "低收入國家"
+      ],
+      "author": "未標示（商傳媒｜2026-12-13）",
+      "source_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNZ2g0R2ZEWGo3SDRZcHphMWRuazhnRTEtVHRVZmg0eF80ZlFCTmNvU3lBN2ltdDkzRmNENzVXM0RHbmFzMzJvYlliZTZzT08ycXR5c0tIWmpjSHRDc3JaeDhkTUhyb0R2Nl9xSms3UmdzU2JUNTJ3VFNHd3k1U05YXzM0bTNXRW9yYmRDaFNtd3lEN1hFUTNEV3BiUFdVdlpKMkszSEtFQTRTMjFnZUxiUzluRkJuMFVSRHVYUVNwR0c5eUk0WW1sbUkwaC1SNTVTRjNGVnVhVzY2cGhaaGJEQlhaR3VYd0I2S0RqQWhHeXh3N2kxMXdEUjdQVWpKa0JIWmdmMXljUlo3SUQ1LXNIaVI4b21tQUVsOWRyY2hITERNbnY2Wjk3Q2dUdXlQeHo2NXd6cGRYcWpzamVQNU9EbDNxYll2bWZQNVBTS3h2MVpTc0dxVFl4aVF2akpLS0ZfWWpzSzRDcFVHaHBvU2RzZWtOVWFDenYzRVE?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 6.0,
+      "title": "LigoLab 與 Techcyte 合作：數位病理 AI 與實驗室資訊系統整合新進展",
+      "summary": "實驗室資訊系統供應商 LigoLab 與數位病理 AI 公司 Techcyte 宣布策略合作，目標是將 Techcyte 的 AI 影像分析能力直接整合進 LigoLab 的實驗室作業平台（LIS），實現從玻片數位化掃描、AI 輔助判讀到報告生成的端對端自動化流程。此整合方案旨在解決目前數位病理導入的核心痛點：AI 判讀結果難以無縫回傳至既有 LIS 並觸發後續工作流程。兩家公司表示，合作初期聚焦於細胞學與血液學項目，未來將擴展至組織病理。對正在評估或已部署數位病理系統的醫療機構而言，此案例展示了 AI 與 LIS 深度整合的可行路徑，也凸顯跨系統互操作性對病理 AI 落地的關鍵重要性。",
+      "tags": [
+        "數位病理",
+        "AI影像分析",
+        "實驗室資訊系統",
+        "系統整合"
+      ],
+      "author": "未標示（Business Insider｜2026-12-14）",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcjNpMmlBS0RTX056Nkk1dW9yTUd3a0pLTXV0elAzQktoYUlNMFhHSmRNeTNlNzRlZUxVV1ljV0ZSb01tWng5YWFlYzRBRHFJXy1YcVhSemdOSlFSaFFYVWtMUWFCSjVQNTI3RDRpY2RTdEdVbk5pWlJoZS1lSjlxSHNrckVuZUZkTGxUdC1ZaVMyR1ZxNEJsQmJQbzZhT2lrN2ZtTzc1TF80aWs3dWR1cGJzSzA2UUM5bkhCZFFnekVmZnpMSUM3SlE0aTB5WGFPWk1LWlZHUEk4cFhYdWluZEtTTGdxQXM5TzZJVjh4SnFRXzBpeElYVmNnaVc?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 5.5,
+      "title": "放射科 AI 新創 New Lantern 完成 5,500 萬美元 B 輪融資",
+      "summary": "放射科 AI 新創公司 New Lantern 宣布完成由 Bessemer Venture Partners 領投的 5,500 萬美元 B 輪融資，累計融資總額已超過 8,000 萬美元。New Lantern 的核心產品聚焦於輔助放射科醫師進行優先排序與異常偵測，透過 AI 自動標記高風險影像以縮短閱片等待時間。此輪資金將用於擴大臨床合作醫院數量、加速 FDA 510(k) 審查流程，並強化模型在不同醫院影像設備環境下的泛化能力。此次融資反映投資市場對具備明確臨床應用場景與監管路徑的放射科 AI 仍保持高度信心，同時也顯示該賽道競爭格局持續加劇，醫院在評選放射科 AI 供應商時需審慎考量各家財務穩定性與產品差異化能力。",
+      "tags": [
+        "放射科AI",
+        "新創融資",
+        "AI影像判讀",
+        "FDA510k"
+      ],
+      "author": "未標示（Wowtale｜2026-12-13）",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5"
+    }
+  ]
+}
