@@ -1,0 +1,131 @@
+{
+  "date": "2026年12月16日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.2,
+      "title": "FDA 首次批准多癌種血液篩檢測試 Galleri，適用 50 歲以上成人",
+      "summary": "美國 FDA 於 2026 年 12 月 16 日正式批准 Grail 公司研發的 Galleri 液態活檢血液測試，成為史上第一個獲 FDA 核准的多癌種早期篩檢工具。Galleri 透過單次抽血即可偵測約 100 種癌症類型及其亞型的癌症訊號，同時指出腫瘤可能起源的器官或組織，適用對象為 50 歲以上、尚未因疑似癌症接受評估的成人。本次核准依據的臨床試驗數據顯示其具備可接受的敏感度與特異度，但 FDA 聲明書中並未明確允許 Grail 以「早期癌症偵測」為宣稱用途，與公司原申請範疇略有落差。此一里程碑批准預示多癌種早篩市場正式進入法規認可階段，對醫院腫瘤篩檢流程、健保給付政策及臨床檢驗部門均具重大影響，預期將帶動亞太地區包括台灣在內的監管討論與臨床驗證需求。",
+      "tags": [
+        "多癌種篩檢",
+        "液態活檢",
+        "FDA核准",
+        "腫瘤早期偵測"
+      ],
+      "author": "未標示（FDA Press Releases｜2026-12-16）",
+      "source_url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+    },
+    {
+      "rank": 2,
+      "score": 8.8,
+      "title": "AMA 發布醫療 AI 法規沙盒指引，提出六大核心要素框架",
+      "summary": "美國醫師協會（AMA）於 2026 年 12 月發布醫療 AI 法規沙盒（regulatory sandbox）指引，明確提出六項核心要素，為醫療機構與 AI 開發商在受控環境中測試創新產品提供監管路徑。此舉與醫師執照委員會聯合會（FSMB）的 AI 監管草案立場有所差異：AMA 更強調在正式法規框架形成前，透過沙盒機制加速臨床驗證；FSMB 則傾向先建立責任歸屬規範再開放測試。兩者的分歧折射出醫療 AI 監管方向尚未形成共識。對醫院資訊部與臨床科主任而言，了解 AMA 六大核心要素有助於評估未來採購或共同開發 AI 工具時的合規風險，也為內部 AI 治理政策制定提供參考依據。此一指引亦可能影響台灣衛福部及健保署在研擬醫療 AI 監管機制時的方向。",
+      "tags": [
+        "醫療AI監管",
+        "法規沙盒",
+        "AMA",
+        "AI治理"
+      ],
+      "author": "未標示（GNews-Medical AI｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSTUxdjNCSU9Eek1uV1VjWHd1OTJPeUI4YXFUYWhKWS1rWEJRWlZRVjV0QTBiakhVazZzVVpaYzJ3Tkk2MnJuWHhSY093ZjdKTE1BNzEyTmtjOHlmX2puUXdieUt4OEE0Z3BPc29pbTN2NVRXLXgzdE5wMF8xY3BKWW5YcUI3VTlnQ3ptbHJvVTBYcm5sMzJ0S2pFYzhkZnFTcFZkX0kwbGdxX3BoTDNvTnp4ZkNKZUQwaTQ3TG1ZY2c2UQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.5,
+      "title": "a2z Radiology AI 獲 FDA 核准頭部與胸部 CT，分診項目擴增至 38 項",
+      "summary": "放射科 AI 新創公司 a2z Radiology AI 宣布旗下 CT 分診產品再度獲得 FDA 核准，涵蓋頭部與胸部影像分析，使其可偵測的放射科發現總項目數達 38 項，大幅擴展臨床應用廣度。此一進展對急診與重症加護場域尤具意義，系統可在放射科醫師正式閱片前自動標記高優先級異常，縮短急危重症處置時間。就醫院資訊整合而言，此類多項目分診 AI 通常需對接 PACS 與 RIS 系統，且 FDA 核准範疇明確，有助降低院方在採購合規上的不確定性。對台灣醫療機構而言，此案例也提示本土廠商或進口產品申請衛福部醫療器材許可時，擴大核准項目的可行路徑，以及多項目 AI 分診在值班人力有限醫院的潛在價值。",
+      "tags": [
+        "放射科AI",
+        "CT分診",
+        "FDA核准",
+        "影像辨識"
+      ],
+      "author": "未標示（GNews-AI radiology｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlNEY3JVU185RkFmeGdGcGF2c29kMWEwaU90TFlSX0U0bVc0LUJrZVg1SkdFVVlvMTFBYmNfcG42Y0o0VmFaamlIS2pfeU9zLWxtRVdPSWVpdE81UWZhdGNOcG1ha3Y1cENUV05wMVdRUzVvR1pSa2lWU29jcmp2WXZWZHkyVmljbE4zVUJOSTJMRXRtVU9jYkJWa09jcVVUQWVQQXV5VWpteWU0OWxyQWlycEQ3WVpLLUZyRGZITlRva0pEdkcxOG1PckxoVE5lN3JPRDRhS3o1NEZZR3c?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 8.1,
+      "title": "美國司法部發布醫療 AI 合規指引，重點鎖定詐欺行為與臨床決策失當",
+      "summary": "美國司法部（DOJ）發布醫療 AI 合規指引，明確聚焦兩大風險領域：一是利用 AI 工具進行醫療詐欺，例如虛報診療項目或操縱保險申報；二是 AI 輔助臨床決策失當所衍生的法律責任。指引要求醫療機構對所部署的 AI 系統負最終責任，並強調演算法透明度、人工監督機制及稽核紀錄的必要性。此舉標誌著 AI 相關醫療法律責任正式進入聯邦執法視野，對使用 AI 輔助診斷、病歷編碼或保險審核的醫院影響尤為深遠。台灣醫療機構雖未直接受美國法規約束，但此指引反映全球醫療 AI 合規趨勢，對衛福部未來制定相應監理框架、以及醫院法務與資訊部門評估 AI 導入風險均具重要參考價值。",
+      "tags": [
+        "醫療AI合規",
+        "法律責任",
+        "臨床決策",
+        "監管政策"
+      ],
+      "author": "未標示（GNews-台灣醫療AI｜2026-12-15）",
+      "source_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNGZZYzBTT2F5cjlJNENaZlZaVFFBdHBsQ1RSMW04cWJaQlEyRnBoQW41LTZJbU10dEdPMmRaSlJZWkpZcFp4TDdlZUw5LV9TQXZkMk5ZYVZROVdsUGRvaHh0SV82ckZTNGtmOW9sdDZVNnRZU2U2cGlpWHdrN0xTVHk0MkRRanR5NnpfanhBcE5Xc0xMd3l1YTlwX2E3NmRJeVVBeXhuNmRYYi1xU1ZNaTJKODFOOW5sTmpoc19KMHZCY08zSW9kTmZJbElOZnJvdUc1d09xa3ZJNU9jcl95Mzd2Y29zV3k2M1I1WDhDa2pFR29zVUItZWh2MkxVX29wWWF3WWU2TUlmdUMzQm5pNXVOd1cxbXR6QmRHRkZzU0NqbHZZeVdnT01nYWVURHpFS2NBQzdjQ0p1ZW9YTi1UMnpwVUlqaVplSmh1Nl9yUHdOcnhyMnhOSE1UcjUwQmcweXBtNnBUanc5VTBEQUZkRkJDekdYQVBuOUpPYTRFNmtLNTlh?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.8,
+      "title": "Healthcare+ Expo Taiwan 2026：次世代醫療 AI 落地與生態系跨域整合",
+      "summary": "2026 台灣醫療科技展（Healthcare+ Expo Taiwan）於 12 月登場，本屆聚焦次世代醫療 AI 的實際落地部署，以及醫療生態系與跨領域產業的整合模式。展會匯聚醫院、醫療器材商、資訊科技廠商與新創公司，展示 AI 在臨床診斷、病患管理、智慧手術及遠距醫療等場域的最新應用成果。重點議題涵蓋 AI 工具如何跨越概念驗證、真正嵌入醫院日常工作流程，以及公私協力在加速 AI 醫療落地中的角色。此外，生態系整合議題強調醫療 AI 不能孤立運作，需與 EHR、健保系統、醫療器材及資安架構協同發展。對台灣醫療機構數位轉型團隊而言，此次展會提供觀摩同業落地經驗、評估潛在合作夥伴及掌握市場趨勢的重要窗口。",
+      "tags": [
+        "台灣醫療展",
+        "AI落地",
+        "數位轉型",
+        "醫療生態系"
+      ],
+      "author": "未標示（GNews-台灣醫療AI｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94X2FsMHU3M1laRE1IZUZESDFJSUJqTjVtR0tmVTE4elBpV256Q2g2NVZnUXlyRlRtOWJDWi1kS0ZPcEFpRHZmTlVobTRpODFROTM2cHpvRmx1TFh5cHpGVVhBQzRYZV9NNmVJ?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.6,
+      "title": "駭客全流程導入 AI：資安專家示警醫療體系面臨身分防禦危機",
+      "summary": "資安專家發出警告，指出駭客已將 AI 技術系統性導入攻擊流程的每個環節，包括社交工程、身分偽造、釣魚郵件生成及滲透路徑規劃，使得醫療體系面臨前所未有的「身分防禦危機」。相較於傳統攻擊，AI 強化後的攻擊手法更難被人工識別，且能快速適應防禦機制。醫療機構因儲存大量高敏感性個人健康資料，加之 IoT 醫療設備與老舊 IT 系統並存，成為高價值攻擊目標。報告特別強調，單純依賴密碼或靜態身分驗證已不足夠，需建立零信任架構與動態身分驗證機制。此一趨勢與同日發布的 RadNet 遭 AI 強化網路入侵事件相互呼應，提示台灣醫療機構資訊部門應即刻重新評估身分存取管理與資安防禦策略。",
+      "tags": [
+        "醫療資安",
+        "AI攻擊",
+        "身分防禦",
+        "零信任架構"
+      ],
+      "author": "未標示（GNews-台灣醫療AI｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZHNiQXVJSW51em1nZTM5YVpYak1jTXI2NEE5aHc4XzZROUcyZ2J1VWtuSVBUTGV2NmFDeUhXa05Xc1I0X25odFZNem9LeC00MDlPSEdlRmxBMkN4eWlta2MzZklITENzLW9HN2dyY1VEMEVCUkd3TjI5NVJMaFAtdG5YUG9PWTZoRHJzSkpubUJJalBTYk44U3NCWUptNWRMQ1hoTjlWeXZXSldvYlptUThLY096TnQ0UHdENzFVbnZrVXNqWGpFXzU5eWZxSncyRktTUnppQ2FjN0xGd0I3V0RwN3FvZVpHQk9Lc0NGTVZYV0lZQ25RY2U0SUV5UFJoUUNMSjgyUWkyeXRLeWpxQkhLeUp6T2xKaTk2UENsa0NCdVI2RnF6UXJfOVhhQnZFN1ZUM3VDVHVfY3hZREl2M05aUlpZSkdHNnU0VUpmY1NOUUlfX3BHS2dzOHBCRXJCcmt1Sm5NLTJ6Umd0Ukh0Y2R4V0RJcWhfZ01PVjhOdlN0Uzd3T0lvWTdJNA?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.4,
+      "title": "越南 OUCRU 加入國際研究聯盟，推動更安全的醫療 AI 開發",
+      "summary": "牛津大學臨床研究所越南分部（OUCRU Vietnam）宣布加入一項國際合作研究計畫，致力於提升醫療 AI 系統的安全性與可信賴性。此計畫聚焦於低中收入國家（LMICs）醫療 AI 部署中常見的資料品質不均、訓練偏差及臨床驗證不足等問題，力圖建立跨地域、跨族群皆適用的 AI 安全評估標準。越南等東南亞國家在醫療資源分配與疾病譜上與台灣有若干相似之處，其參與全球醫療 AI 安全研究具示範意義。此計畫的進展也將為世界衛生組織及各國衛生主管機關提供制定醫療 AI 安全指引的實證依據，對正積極推動 AI 醫療落地的亞太地區具有直接參考價值。",
+      "tags": [
+        "醫療AI安全",
+        "國際合作",
+        "東南亞醫療",
+        "AI偏差"
+      ],
+      "author": "未標示（GNews-Medical AI｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVJpM2twWTdKMExaRGxTQW44M3Y0dk5xOHJtZVluNmdfVlBaRmlLRW5MUlEyUjBnRUJOd292c2hKdkljVzc5ZldpUlpFN0EyU3loeHp2bUowTVBzX0lUTTJpYUwxMHJmT2hLd2QxT0NZdHlkWXhVRWVIekxPN0lzOWRkZVd3UlBFOTc1SjhFN3ZaQVFsQ1hZUlJOMHpWa2dKOGNmVGdaMkFnQUFaQkdVSVlUcXg?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 7.3,
+      "title": "AI 是否正在成為生物醫學最大挑戰？Nature 探討研究者如何保留科學推理能力",
+      "summary": "Nature 刊出深度評析，探討生物醫學研究者廣泛擁抱 AI 工具之際，如何辨別 AI 真正能創造最大價值的場域，以及如何保存科學家在訓練過程中所培養的推理能力與領域知識。文章指出，AI 在加速文獻整合、假設生成與跨領域分析方面潛力巨大，但過度依賴可能侵蝕研究者對底層生物機制的深層理解。此一議題不僅關乎基礎研究，對臨床醫師在日常使用 AI 輔助診斷工具時同樣適用，呼應近期關於長期依賴 AI 可能導致臨床技能退化的研究討論。文章呼籲學術機構與醫院在 AI 教育培訓中，同步維護醫師與研究者的批判性思考與獨立判斷能力，避免形成「黑盒子依賴症」。",
+      "tags": [
+        "生物醫學AI",
+        "科學推理",
+        "技能退化",
+        "AI教育"
+      ],
+      "author": "未標示（Nature｜2026-12-15）",
+      "source_url": "https://www.nature.com/articles/d41586-026-03979-z"
+    },
+    {
+      "rank": 9,
+      "score": 7.1,
+      "title": "疾病爆發期間誰有資格取用前沿 AI？Nature 聚焦信任存取機制爭議",
+      "summary": "Nature 刊出評論，聚焦一個在新冠疫情後日益迫切的問題：當傳染病或公共衛生緊急事件爆發時，哪些機構或個人應獲准優先使用最先進的 AI 模型進行疫情監測、病原分析或藥物開發？文章指出，前沿 AI 的存取管制涉及國家安全、智慧財產及全球衛生公平性等多重張力，現行機制尚無明確規範。部分大型 AI 實驗室已建立緊急存取通道，但透明度不足，且主要惠及高收入國家研究機構。文章呼籲建立多邊治理框架，確保低中收入國家及國際公衛組織在緊急情境下也能獲得必要的 AI 工具支援。對台灣疾管署及醫療機構傳染病應變團隊而言，此議題具有前瞻性政策參考價值。",
+      "tags": [
+        "公衛緊急應變",
+        "前沿AI存取",
+        "全球衛生",
+        "AI治理"
+      ],
+      "author": "未標示（Nature｜2026-12-15）",
+      "source_url": "https://www.nature.com/articles/d41586-026-04086-9"
+    }
+  ]
+}
