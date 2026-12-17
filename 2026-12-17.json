@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月17日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "前沿 AI 模型行醫測試：最佳模型 GPT6.3 Astra 通過率僅 47%",
+      "summary": "Alterra Labs 推出全新臨床 AI 基準測試，專門評估前沿 AI 模型在實際行醫情境中的表現。測試結果顯示，目前表現最佳的模型 OpenAI GPT6.3 Astra 通過率僅達 47%，意味著超過半數的臨床決策情境仍無法達標。其餘主流模型表現更為遜色。此一基準測試涵蓋診斷推理、用藥建議、病情評估等多項臨床核心任務，旨在提供醫療機構導入 AI 時的客觀參考依據。研究結果凸顯出目前 AI 模型距離獨立承擔臨床決策仍有相當差距，對於醫院評估 AI 輔助工具時具有重要的警示意義，同時也呼籲業界持續強化醫療專用 AI 的研發與嚴格驗證，避免過度仰賴現有通用型大型語言模型於高風險醫療場域。",
+      "tags": [
+        "臨床AI評估",
+        "大型語言模型",
+        "AI安全性",
+        "醫療決策"
+      ],
+      "author": "未標示（MedCity News｜2026-12-17）",
+      "source_url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "醫療 AI 需要持續監控：專家示警部署後管理不可或缺",
+      "summary": "Healthcare Finance News 刊出深度分析，強調醫療 AI 系統並非部署後即可放任運作，而需要建立持續性的監控機制。文章指出，AI 模型在臨床環境中可能因病患族群變化、資料分布飄移（data drift）及臨床實務更新而逐漸失準，若缺乏定期再驗證與效能追蹤，將對病患安全構成潛在威脅。專家建議醫療機構應設立 AI 治理委員會，訂定模型效能關鍵指標（KPI）及警示閾值，並建立異常回報流程。此外，監管單位對於已上市醫療 AI 的上市後監測要求也日趨嚴格，醫院資訊部門與臨床科室須共同承擔 AI 系統全生命週期的管理責任，而非僅在導入階段投入資源。",
+      "tags": [
+        "AI監控",
+        "AI治理",
+        "模型效能",
+        "病患安全"
+      ],
+      "author": "未標示（GNews-Medical AI｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnl1cTNHZXRtLWVkN3Z4b2hmMDlub3Y3WndXRTNodFRGeHV1WU5hS0lOM0lWVVA2Wkc2azl0X3J3Y3FtaHMycUgycXN5WG9ZNGo1cmVZZEtONVFrYl9uMG1EcWZRdU1qQUU1bjc2anlTMWRFOEo3UmE0V3dRQWNsU2ZPTllhemU5TlpWU1ozaw?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "加拿大新創推出 AI 護欄系統，統一監管醫院內多套 AI 工具",
+      "summary": "一家加拿大新創公司開發出專為醫院設計的「AI 護欄（AI guardrail）」平台，旨在統一監督院內同時運行的多套異質 AI 系統。隨著醫療機構陸續引入來自不同廠商的 AI 工具，各系統之間缺乏統一管理介面、稽核紀錄分散、風險難以整合評估等問題日益突出。該平台可即時攔截 AI 輸出中的異常建議、記錄決策軌跡並提供合規報告，協助醫院滿足日益嚴格的監管要求。此一解決方案的出現反映出醫療機構在 AI 多元部署後所面臨的治理挑戰，對於正在規劃或已導入多款 AI 產品的醫院資訊部門及數位轉型團隊具有重要的參考價值。",
+      "tags": [
+        "AI治理",
+        "醫院資訊系統",
+        "AI護欄",
+        "數位轉型"
+      ],
+      "author": "未標示（Financial Post｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEJqRlpoRUp5MjBreEVmTW5yZ1U2ck16R0IwMEN6VTZCa21ncUR4S1RKSDhGemJNR3N4eldBTmVidlpEczB4MWR6TzdxLUotNjdyTjBPYWUzU001T1pWUVRJQjF6TmUzQzcwWlFfWXZLLW1zQUprWlJfMnZ5N2dRTTd1Mk1OY016TlktM0U1MkFEbjVocC1lbU8yYw?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "Circle AI 冠狀動脈 CT 斑塊分析工具擴展心血管風險評估應用",
+      "summary": "Radiology Business 報導，Circle Cardiovascular Imaging 推出的 AI 斑塊分析模組已可整合於冠狀動脈電腦斷層攝影（CCTA）工作流程中，自動量化斑塊成分、體積及高風險特徵，大幅提升心血管風險分層的精準度與效率。傳統 CCTA 判讀仰賴放射科醫師人工評估，耗時且存在觀察者間差異；AI 輔助分析不僅可標準化報告，亦可提供定量數據供心臟科醫師進行治療決策參考。此一工具的臨床應用擴展，代表 AI 在影像診斷領域從單純「偵測異常」進化至「風險預測」的重要里程碑，對於心臟科與放射科跨科協作模式具有實質影響。",
+      "tags": [
+        "AI影像判讀",
+        "心血管AI",
+        "冠狀動脈CT",
+        "放射科"
+      ],
+      "author": "未標示（GNews-AI radiology｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNm5QSjFaNUxnZDkzNlJWbzNoTTVOT3FfTW5ESWdyaXM1cDliYXd5MDNsdVZwVS1VWXd1dWJTTHd5cXprdzJWVmVWLVM3WU1rUHRKQkViLUtLRW8yclJPQ3NsdkJ2bWFTRmJDellzdEpSaXJXM2dQZ2Rkd1NaTm9zZzJyLXF3YTd6VGVsU1RYN2NYN0VDOUJjdUx6Z2lRWksyXzdUTmJFT1N5dEJpa1pIUzloVUxEZnFPS3hodDMyUlcyQnRsZ3hiY2RZZDZrTXFXWnhwYmE4MWVKSC1Ca24xWlhoMjc?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "新加坡醫院 AI 輔助過敏照護：每百名病患減少 17 次專科複診",
+      "summary": "新加坡一家醫院導入 AI 輔助過敏照護系統後，數據顯示每百名病患可減少約 17 次專科醫師追蹤複診，有效降低醫療資源消耗並改善照護效率。該系統透過分析病患過敏史、用藥反應及症狀記錄，提供個人化管理建議，協助基層醫療人員進行初步評估，減少不必要的轉介。此案例展示 AI 在慢性病及過敏性疾病管理中的實際效益，尤其對於減輕專科門診壅塞、優化分級醫療體系具有重要的政策參考價值。在亞太地區醫療資源普遍緊張的背景下，此類 AI 應用的實證成果對其他醫療機構具有高度可複製性與推廣潛力。",
+      "tags": [
+        "AI臨床應用",
+        "過敏照護",
+        "分級醫療",
+        "醫療效率"
+      ],
+      "author": "未標示（GNews-AI clinical｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1dwd3pZNC0teTZfbkdqMnhwYWhkMEJfTWFCUFpVUU5CVjRvVzB1UC1vYjFlMTdLSU42RmllR1FfRXFiRGRLTm85d0pQUTJpbjdXZGgySTZRc01EVGNjem9XOEczTkVkYVlfNWMtX3I0OXFnQTF4WHdRZHhyRUVIN2N1OFk0VGJrSkRqRjNLZnVtY3BrRFpIQllmREtkSjJVZmxiOU9iRHlvRUt6Tkp3OVd5TWtrSnpIU0pGbWtOTlFNeGVyMHdF?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "GSK 與 Onyx Bio 簽署資料授權協議，以免疫數據驅動 AI 模型開發",
+      "summary": "GSK 宣布與生醫新創 Onyx Bio 達成資料授權協議，取得涵蓋健康成人及自體免疫疾病患者的免疫反應數據使用權，用於訓練免疫系統 AI 模型。此舉反映大型藥廠積極以高品質、疾病專屬生物數據強化 AI 研發能力的策略趨勢。免疫系統的複雜性長期以來是 AI 建模的一大挑戰，擁有多樣化的真實世界免疫數據將有助於提升模型在藥物開發、生物標記探索及個人化治療設計等應用上的準確性。此一合作模式也揭示生醫數據資產的戰略價值日益凸顯，資料授權正成為推動醫療 AI 生態系發展的重要商業模式之一。",
+      "tags": [
+        "AI藥物開發",
+        "生醫數據",
+        "免疫AI",
+        "產業合作"
+      ],
+      "author": "未標示（STAT News｜2026-12-16）",
+      "source_url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "Epic 積極介入威斯康辛州立法，主導制定醫療 AI 試驗監管框架",
+      "summary": "STAT News 深度報導揭露，電子病歷巨頭 Epic Systems 近期在其總部所在地威斯康辛州，積極參與並實質影響州政府針對醫療 AI 試驗（pilot）的監管立法草案內容。Epic 的遊說行動使其得以在法規框架尚未成形之際，提前植入有利自身業務的條文設計。此事件引發外界對於科技廠商「球員兼裁判」角色的疑慮，尤其在醫療 AI 沙盒（sandbox）機制的設計上，廠商主導法規走向可能削弱對醫院及病患的保護力道。此一案例對正在研擬醫療 AI 監理政策的各國政府及醫療機構均具有高度的警示意義，凸顯公私協力邊界劃定的重要性。",
+      "tags": [
+        "醫療AI法規",
+        "AI沙盒",
+        "產業遊說",
+        "政策影響"
+      ],
+      "author": "未標示（STAT News｜2026-12-16）",
+      "source_url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss"
+    },
+    {
+      "rank": 8,
+      "score": 7.0,
+      "title": "在宅醫療新面貌：AI 智慧驅動全人照護生態系整合",
+      "summary": "環球生技月刊報導台灣在宅醫療領域結合 AI 技術的最新發展，聚焦於如何透過智慧化工具串聯居家照護、遠距監測與多科協作，構建以病患為核心的全人照護生態系。AI 應用涵蓋遠端生理數據即時分析、異常狀況自動預警、照護計畫智慧調整及跨機構資訊整合等面向。在台灣高齡化社會加速進展、在宅醫療需求快速成長的背景下，AI 的導入不僅能提升照護品質與連續性，亦可緩解醫護人力不足的結構性壓力。此報導呈現台灣本土智慧醫療在社區與居家場域的落地實踐，對推動分散式照護模式具有重要的政策與臨床參考價值。",
+      "tags": [
+        "在宅醫療",
+        "智慧照護",
+        "台灣醫療AI",
+        "全人照護"
+      ],
+      "author": "未標示（環球生技月刊｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LRE5LWjBseS1zMzluUFZNc216aVM2YTVNT2E3c2JUcmpXWDdNM084czdkcUJqY0djNTlsbVVfNDllRkR3UmEzcktvNngxVHl4NVhzTktkOTRtUHNaZlpYRWdKY3p3V1ZP?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "AI 在放射科的歐洲採用困境：高度期待與緩慢落地的落差",
+      "summary": "AuntMinnieEurope 報導指出，歐洲醫療機構對 AI 輔助放射診斷抱有高度期望，然而實際採用率卻遠落後於預期。報告歸納出多項阻礙因素：包括 CE 認證流程繁瑣、各國醫療數據法規不一致、醫院資訊基礎建設整合難度高，以及臨床放射科醫師對 AI 工具信任度不足等。此外，採購決策流程冗長、成本效益實證數據匱乏，也使醫院管理層難以做出導入決定。歐洲經驗提供亞太地區醫療機構重要的借鏡，顯示技術成熟度之外，法規環境、組織文化與臨床整合策略同樣是決定 AI 放射應用能否成功落地的關鍵要素。",
+      "tags": [
+        "放射科AI",
+        "歐洲醫療",
+        "AI採用障礙",
+        "法規環境"
+      ],
+      "author": "未標示（GNews-AI radiology｜2026-12-16）",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY09yRERzTUZ6QWJTYkxlX1U2b3lqeUFyUm1BRFNScWlhTXhGSlpfVG9oUGNxeHJZcDBZWTJqa2VFLUpGT3ktb0ticG5ac3E1aHM3a2ZlSFdqaTVIdC1xWmI2dkQ0TGc1S1VwSEprcnE5WTFOVGMxWGUtS2JQckhFMk1taUFFcVVsMnJzYlRaUjlQV3Bhelc4eXZsMloyMUJNbUdxaHMwZGdaeTZid3NfQmU2bDJ3dVlwakpTaHBNLXoxeDVrQkVzaFA2SUR5emlKUjh6bF9DdkszZW8?oc=5"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "2026 年醫療 AI 預測回顧：哪些預言成真、哪些落空？",
+      "summary": "STAT News「AI Prognosis」專欄記者 Brittany Trang 彙整讀者於 2026 年初對醫療 AI 發展所做的預測，逐一檢視哪些判斷命中要害、哪些則與現實相去甚遠。回顧範疇涵蓋 FDA 核准進程、大型語言模型的臨床應用速度、AI 醫師取代論的爭議走向，以及醫療機構實際採用率等多項指標。此一年度盤點不僅呈現醫療 AI 領域的實際進展節奏，也揭示業界對技術成熟度普遍存在的高估傾向。對於醫院領導層規劃 2027 年 AI 策略而言，理解過去一年預期與現實的落差，有助於校準未來的投資決策與期望管理。",
+      "tags": [
+        "醫療AI趨勢",
+        "年度回顧",
+        "AI預測",
+        "產業觀察"
+      ],
+      "author": "Brittany Trang（STAT News｜2026-12-17）",
+      "source_url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss"
+    }
+  ]
+}
