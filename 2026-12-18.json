@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月18日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "臺北榮總建置 AI 算力二號雲：雙雲架構分工研發與臨床，首攻心衰竭研究",
+      "summary": "臺北榮總正式啟用以 16 張 NVIDIA B300 GPU 建置的「AI 算力二號雲」，採雙雲架構將 AI 研發與臨床應用明確分工。二號雲定位為院內研發專用環境，強調病歷資料不出院，確保患者資料主權與隱私合規；一號雲則持續承載臨床端推論服務。首波研究聚焦心臟衰竭預測與照護優化，透過大量結構化電子病歷訓練專科模型。此架構不僅回應《個人資料保護法》等法規對資料本地化的要求，也為院內 AI 模型的快速迭代提供算力基礎。同期，中華電信與北榮合作成立 AI 研創中心，並以 Agentic AI 結合 FHIR 標準打造臨床 AI 助理，同步以機器人串聯化療藥品調配與配送流程，顯示台灣頂尖醫學中心正加速推動 AI 全院落地。此案例對評估本院 AI 基礎建設擴充策略、資料治理架構具重要參考價值。",
+      "tags": [
+        "臺灣醫療AI",
+        "醫院AI基礎建設",
+        "資料治理",
+        "臨床AI助理"
+      ],
+      "author": "未標示（iThome｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zeldndi1DbzB4TFFaYzZUTFdKWTF2SjM4anVVcmtkWUx1NktZdE5WRmE3NkkyVmVPcmNmM21HYXltVVd2UG5Xbk5wTWREdw?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "多倫多 AI 醫院試驗獲 2.2 億美元研究資金挹注",
+      "summary": "加拿大多倫多一項以醫院為場域的大規模 AI 臨床試驗，獲得高達 2.2 億美元的研究資金支持，成為目前全球規模最大的醫院 AI 實地測試計畫之一。該計畫旨在於真實臨床環境中系統性驗證多種 AI 工具，涵蓋診斷輔助、病患流量管理、臨床決策支援等應用場景，並設計嚴謹的對照試驗架構以評估 AI 介入對病患預後與醫療效率的實際影響。此次鉅額資金投入標誌著醫療 AI 研究從小規模概念驗證邁向大型臨床隨機對照試驗的關鍵轉折，也凸顯國際社會對醫療 AI 實證基礎建立的高度重視。對台灣醫療體系而言，此案揭示建立 AI 臨床試驗標準流程與跨院合作機制的迫切性，以及爭取政策與研究資金支持的重要性。",
+      "tags": [
+        "醫院AI試驗",
+        "臨床驗證",
+        "研究資金",
+        "加拿大"
+      ],
+      "author": "未標示（CP24｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1E0aXdDbGQwejJ3eFdDVS0wbS1uX1FkTVRVMTcySm9vNEx2ZGl0Yk1TYXNJUEd5enhXdmtkM2w4ZGI4ajhaUmYwYkt0S2ZYZkRyUG1fRDhkZDAyeEVPYllDcTlpR3N5S0s4b0EzYjd6X2RVaTRwY2hPZGZaNG9LRUlhX2dhc3RlejhXUEFvYXVCSlFGX2x3eWdwZnJxUGs?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "醫療 AI Agent 權限管控缺口：逾六成機構難以辨識代理人操作行為",
+      "summary": "最新調查顯示，逾六成醫療機構對院內部署的 AI Agent 缺乏有效的權限控管機制，難以區分系統自動操作與人工操作，形成顯著的資安與法規合規風險。隨著 Agentic AI 在醫療場景快速擴展——涵蓋自動排程、病歷摘要、藥品核對等高風險流程——AI 代理人在未受監控的情況下存取敏感資料或執行關鍵操作的風險日益升高。報告指出，現行多數醫院的身分驗證與存取稽核架構並未針對非人類代理人設計，導致操作日誌無法精準歸因、異常行為難以即時偵測。此議題直接影響醫療資訊安全、病患資料保護及醫療責任認定，各醫院資訊部與資安團隊應優先評估現有 AI Agent 的權限邊界與稽核能力，建立相應的治理框架。",
+      "tags": [
+        "AI Agent",
+        "資訊安全",
+        "權限管控",
+        "醫療資安"
+      ],
+      "author": "未標示（奧丁丁新聞 OwlNews｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHRVNCN2xUUnNZakU2UHg3ejJFM0wzZlY0VlR1alNxWGRxWklob3pERDlOYWpVelRmNVprd18ybzJKdVB3ajNpenNSM1puZDdJS2U4?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "新框架評估醫療 AI 公司是否具備臨床實證，或僅有引人入勝的故事",
+      "summary": "一項新發布的評估框架專門針對醫療 AI 公司進行臨床實證程度的系統性審查，要求企業明確區分「已有臨床隨機對照試驗支持」與「僅有演算法性能指標或案例研究」的產品。該框架提出多個評估維度，包括試驗設計嚴謹度、外部驗證資料集的多樣性、族群代表性，以及臨床終點指標的臨床意義。背景是近年醫療 AI 市場快速膨脹，大量產品以亮眼的 AUC 數值或單一機構回顧研究行銷，卻缺乏足夠的前瞻性多中心臨床驗證。此框架提供醫院採購委員會、臨床科主任及法規單位一套結構化的供應商盡職調查工具，有助於降低導入未經充分驗證 AI 工具的臨床風險與合規風險。",
+      "tags": [
+        "醫療AI評估",
+        "臨床實證",
+        "採購決策",
+        "法規合規"
+      ],
+      "author": "未標示（International Business Times｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmxWeDR0d09PZlRaQzFFb1ZLWTRiRW9uVlgyT0lWcnMtNEhLcVRGMl83bjhaa0Y5Rko2SVFRWC1wcDZ2YllDZGJZM283RHM3LVE0ZVROU1JwS0otdTJiYXBySWhBbWxtWWRoaVh3eC1aeDlnZmY3S2szWHpNVnN5X0pER2ZEVDEzR2dFY01SMXA?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "AI 心臟病學工具能否同時減少不必要的侵入性手術並降低醫療成本？",
+      "summary": "STAT News 深度分析一款用於冠狀動脈疾病的 AI 工具（FFR-CT）在真實世界的成本效益表現。該工具原被期待能透過非侵入性虛擬血流分數計算，減少不必要的心導管手術，進而降低整體醫療支出。然而，真實世界數據呈現更為複雜的面貌：雖然部分機構確實減少了侵入性檢查數量，但因 AI 工具本身費用、後續追加檢查以及病患分層差異，整體成本節省效果未如預期顯著。報告同時指出，AI 工具的臨床效益因部署情境、操作醫師熟悉度及病患族群而有明顯差異。此案例對正在評估或已導入心血管 AI 診斷工具的醫療機構，提供了重要的真實世界成效參照，顯示導入前需進行嚴謹的本土成本效益分析。",
+      "tags": [
+        "心臟科AI",
+        "成本效益",
+        "冠狀動脈疾病",
+        "真實世界數據"
+      ],
+      "author": "未標示（STAT News｜2026-12-17）",
+      "source_url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "SingHealth 試行可解釋醫療 AI：提升臨床信任與決策透明度",
+      "summary": "新加坡 SingHealth 醫療集團宣布啟動可解釋 AI（Explainable AI）的臨床試驗計畫，目標是在保有 AI 預測性能的同時，讓臨床醫師能理解模型的決策依據。可解釋 AI 透過視覺化特徵權重、風險因子貢獻度等機制，使醫師在採納 AI 建議時能進行批判性評估而非盲目接受，有助於強化醫療 AI 的臨床信任度，並在出現錯誤時釐清責任歸屬。此舉呼應近年國際醫療 AI 治理趨勢，包括歐盟 AI 法案對高風險 AI 透明度的強制要求。SingHealth 的試驗結果預計將為亞洲醫療機構建立可解釋 AI 的臨床部署標準提供重要參考，對台灣醫療體系在推動 AI 落地過程中強化醫師接受度及滿足未來潛在法規要求具有借鑑意義。",
+      "tags": [
+        "可解釋AI",
+        "新加坡醫療",
+        "AI透明度",
+        "臨床信任"
+      ],
+      "author": "未標示（MobiHealthNews｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWU4TzJPUGotdHNGc0lNb1RBeG8yR3dWQ1Vsa3RjVTgwZGt0UUU4MWJlOE1pcXlfbUlwV2tQX0JFYk5NODYwcjZGSVZRRlFJSTcwazRzc292LTJzVkg0d212VkdTNm51WWt3N0VnNmtyNUZHUFZKSHFkalpsQXFNcHI3T0pWZTg?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "Google 在醫療 AI 競賽中的差異化優勢：EmbeddingGemma for Biomedicine 強化 MedGemma 2",
+      "summary": "Google 發布 EmbeddingGemma for Biomedicine，作為 MedGemma 2 的核心強化元件，專為生物醫學文本與多模態臨床資料的嵌入表示學習而設計。此模型能將電子病歷、醫學文獻、影像報告等異質資料轉換為高維語義向量，大幅提升下游任務如相似病例檢索、藥物交互作用預測與臨床文件分類的表現。Healthcare Brew 同步分析 Google 在擁擠的醫療 AI 市場中的核心競爭力，認為其優勢在於整合搜尋、雲端基礎設施與大規模醫療資料合作夥伴的生態系能力，而非單純的模型性能。對醫療機構而言，評估如何將 Google 生醫嵌入模型整合進現有 EHR 系統與臨床工作流程，將是未來 AI 策略規劃的重要議題。",
+      "tags": [
+        "Google醫療AI",
+        "生物醫學語言模型",
+        "MedGemma",
+        "AI生態系"
+      ],
+      "author": "未標示（R&D World｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG1wbmJfQVYtbl9fcEJFNE1KQTZycTJHQ0x5WTQ0RTRUVjJXRFliV1B6NG5ZY2N5d1dzbVdrbjl1ZXdSWFBGbkZTTU1ETGtEMGQ2RUhlQkRrUktEMi1pUFh6Z1FOSGFTYkJBV1k3aXJncVJZSkJNLVJobEJtNmZ6VnU3QWN5cEJWNzhBVHlB?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "NICE 草案支持兩款 AI 工具用於前列腺切片導引，英國數位病理走向臨床標準化",
+      "summary": "英國國家健康與照護卓越研究院（NICE）發布草案指引，支持兩款 AI 工具應用於前列腺切片術的精準導引與病理判讀輔助。草案認定這兩款工具在提升切片取樣準確率、減少重複切片次數及輔助病理醫師分級方面具有臨床效益，並初步評估其成本效益符合 NHS 採購門檻。同期，數位病理 AI 在前列腺癌風險評估的多模態生物標記驗證研究（POP-RT 試驗）亦顯示 AI 能精準識別高風險局部前列腺癌的病理特徵，強化放射治療決策依據。NICE 的正式背書代表醫療 AI 工具從研究走向國家級臨床實踐的重要里程碑，對台灣病理科及泌尿科評估引入 AI 輔助診斷工具具有政策參考價值。",
+      "tags": [
+        "NICE指引",
+        "前列腺癌",
+        "數位病理AI",
+        "英國醫療政策"
+      ],
+      "author": "未標示（Medscape｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWNpdlJJb3F3djBEOWJrNVc1NWw5VWFDMElnQVhhWmc5Z3pXOUd1UEJLaEsyMXR4YlEtOVRldFdKbGpBLTExbTFaTTEtMlZ3Rlk2Yk5GRE10U2JSWExWTjdmbXlaNk1sR2RsbWJyZWRxam0wN3VtZDlvM1QxU004Sk5NbVZWR3VTVVNwZ1lQMGxoVl9zNlpoZG9xYTB5akpweVhvZWxIc3J4UQ?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "Anthropic 公開數百項 AI 生物學「推論假設」並提供一億美元資金供實驗驗證",
+      "summary": "Anthropic 宣布釋出數百項由 AI 生成的生物學推論假設（Conjectures），涵蓋蛋白質功能、疾病機制與藥物靶點等領域，並承諾提供高達一億美元的研究資金，邀請全球科學家針對這些假設進行實驗驗證。這些推論是以計算證據為基礎但尚未經實驗證實的科學洞見，代表 AI 在加速生物醫學假設生成方面的新興能力。Nature 報導指出，此舉開創了「AI 提問、人類實驗驗證」的新型研究正規化流程，有潛力大幅縮短從基礎研究到臨床轉譯的週期。對醫療機構研究部門而言，了解 AI 輔助假設生成如何重塑生醫研究生態，以及評估參與此類開放式科學合作的機會，具有重要的前瞻意義。",
+      "tags": [
+        "Anthropic",
+        "生物醫學AI",
+        "科學假設生成",
+        "研究資金"
+      ],
+      "author": "未標示（Nature｜2026-12-17）",
+      "source_url": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "韓國擴大醫師科學家支援計畫，目標 2029 年培育千名醫療 AI 專科人才",
+      "summary": "韓國政府宣布擴大「醫師科學家」培育政策，明確設定 2029 年前培訓 1,000 名具備 AI 專業能力的醫療 AI 專科人才的量化目標。計畫內容包括在醫學院課程中系統性納入機器學習、醫療資料科學與臨床 AI 評估等模組，並提供臨床醫師接受在職 AI 技能培訓的補助與誘因。韓國此舉回應了醫療 AI 快速發展下臨床端技術人才嚴重不足的結構性問題，強調需要同時具備臨床判斷力與 AI 技術素養的「雙棲人才」。此政策方向對台灣醫療 AI 人才培育策略具有直接參考價值，顯示亞洲主要醫療體系正積極從制度面解決 AI 落地的人才瓶頸，值得衛生主管機關與醫學教育界關注。",
+      "tags": [
+        "醫療AI人才",
+        "韓國醫療政策",
+        "醫學教育",
+        "醫師科學家"
+      ],
+      "author": "未標示（Korea Biomedical Review｜2026-12-17）",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQWYySS14alZ4YmJteU9CVjN0ZFZqcmtzVkFiQTNPR1E0dklYU1Fxa3NGQjBYd3dZQmpBMWd5aU9ZaUZIS3NDcHRZQzZ1NVJMRFg2YlM1VEQ5Z0lDOVZTT1gwb2VwM0lJNkc0ZXlR0gFyQVVfeXFMT3JzcS05Vzc3NVg3QVNDN09lUklGMHV4RGdTTDVSampyOE5rdzRWc2FuMjgwaFktZS1YWGp1ejU4YzNoRFVVeldVckQzUzJ0WVNuQUxHT3dNWnRhdUZwRkE5Ym5QN0RRMkRaOURnU3l1R0xB?oc=5"
+    }
+  ]
+}
