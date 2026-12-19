@@ -1,0 +1,131 @@
+{
+  "date": "2026年12月19日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.2,
+      "title": "AI 病理評分系統精準預測乳癌復發風險，強化個人化治療決策",
+      "summary": "一項發表於腫瘤護理新聞的研究顯示，AI 病理評分系統（AI Pathology Score）能有效標記乳癌患者的復發風險，為臨床醫師提供更客觀的預後判斷依據。該工具透過分析數位病理切片影像，自動量化腫瘤微環境特徵，補足傳統病理分級在預後預測上的不足。研究結果顯示，AI 評分與患者長期存活率及復發率呈現顯著相關，尤其在早期乳癌族群中具較高鑑別力。此外，同一系列研究亦探討 AI 病理評分在前列腺癌風險分層的應用潛力，以及在 NSABP B-20 乳癌試驗中展現的預後預測效力。隨著數位病理平台逐步進入臨床，AI 輔助病理評分有望成為腫瘤科標準工作流程的一部分，協助醫師在手術後更精準地決定是否需要輔助化療或其他治療介入，同時降低過度治療風險。",
+      "tags": [
+        "AI病理",
+        "乳癌",
+        "預後預測",
+        "數位病理"
+      ],
+      "author": "未標示（Oncology Nursing News｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE9oN1FuZC12Z3F2NXBvU3htQUN3Nm4wQ29GMmQ2eWExTVNQWk1ncXUwVGJkYXBwQkh3YWp2WEJDX1JnZ3hFNDJ6dXFfc2NhbXZwbnFMeFZOdHFMdTVWVGZwcjZ3X2N6eG81YnVqSms1WXd5MWVZT1lweHRMM2RuSkpYSzJjQi1iNTFoX0JqZUJkSWxv?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 9.0,
+      "title": "智慧手錶心衰竭篩檢 AI 研究刊登 JACC，可穿戴裝置診斷再獲臨床實證",
+      "summary": "韓國 Medical AI 公司的智慧手錶心臟衰竭篩檢 AI 研究成果正式發表於《美國心臟病學會期刊》（JACC），標誌著可穿戴裝置輔助心衰竭早期診斷的臨床實證向前邁進重要一步。該 AI 模型透過分析智慧手錶持續收集的心電圖與生理訊號，自動識別心衰竭高風險族群，有望在患者出現明顯症狀前及早介入。研究在大規模受試者中驗證了演算法的敏感性與特異性，並展示其在社區篩檢場域的可行性。此項成果對於偏遠地區或就醫不便族群的心血管疾病防治具重要意義，也呼應近年醫療 AI 從院內走向院外、從治療走向預防的趨勢。對於心臟科、家庭醫學科及預防醫學團隊而言，此類工具的臨床整合策略值得持續關注。",
+      "tags": [
+        "心臟衰竭",
+        "可穿戴裝置",
+        "AI篩檢",
+        "心血管AI"
+      ],
+      "author": "未標示（Businesskorea｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pVFp3eUpTMV83UWphcGlsMXk5YlVlcFZmVnFldzF3VjFxSEFPa3ZUTEthMWZjLVJDalBOUlAyNjBESzFxSWJjTWtFdUZHTkVickVfNW95YjZrblFnSHU4SV82U244YXlQVFJqTHdWaW9tTlJM?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.8,
+      "title": "十款 AI 皮膚癌檢測 App 實測結果：無一同時通過準確度門檻，消費級醫療 AI 品質隱憂浮現",
+      "summary": "TechNews 科技新報報導一項針對市售十款 AI 皮膚癌檢測行動應用程式的實測研究，結果顯示沒有任何一款 App 能同時通過敏感性與特異性的準確度雙重門檻。部分 App 敏感性較高但誤報率偏高，另一些則過於保守而遺漏真實病灶，整體表現參差不齊。研究指出，這些 App 多未經嚴格臨床驗證即上市，且使用者通常缺乏醫療背景，容易對陰性結果過度信任，延誤就醫。此發現再度引發外界對消費級醫療 AI 監管缺口的關注，亦凸顯現行 App 商店審查機制無法有效篩除不合格醫療 AI 工具的問題。對於皮膚科及家庭醫學科臨床團隊而言，如何向患者溝通此類工具的局限性，並建立正確使用觀念，已成為當前重要的衛教課題。",
+      "tags": [
+        "皮膚癌",
+        "醫療AI準確度",
+        "App監管",
+        "消費級醫療AI"
+      ],
+      "author": "未標示（TechNews 科技新報｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56M2g5N253Skh4dndUaTg1c0hBUENjbkx4akRLUktsYi1jb1VvUFNtdzVwNWQxRHpndVNCM0p1MGlSTWVmc1d2NzByNXdWc0NnTTVXLXRpa29HRldSR3BCS2xIXy1QVTRzS2thTW9NNFdnalk?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 8.5,
+      "title": "醫療 AI 工具必須優先保護患者隱私：Healthcare Finance News 提出資料治理核心框架",
+      "summary": "Healthcare Finance News 刊文指出，隨著醫療機構大規模部署 AI 工具，患者資料的隱私保護已成為不可迴避的核心議題。文章強調，許多醫療 AI 系統在訓練與推論階段皆需存取高度敏感的個人健康資訊（PHI），若缺乏完善的資料治理架構，將面臨法規違規、資安外洩及患者信任崩潰等多重風險。作者建議醫療機構在導入 AI 前應落實最小化資料使用原則、建立嚴格的存取控制機制，並確保 AI 供應商合約中明確規範資料使用範圍與刪除義務。此外，聯邦學習（federated learning）及差分隱私（differential privacy）等技術方案亦被視為在不犧牲模型效能前提下保護患者隱私的可行路徑，值得各醫院資訊團隊評估採用。",
+      "tags": [
+        "患者隱私",
+        "資料治理",
+        "醫療AI合規",
+        "資安"
+      ],
+      "author": "未標示（Healthcare Finance News｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTJsUF9YOEg3U0ZxVVRvaHVfODFKTDQxNEthaUhLX1o0aG1weTJQWHZ2VE9HNENzU0dyUEVzdUVtYmp1a3Q1RnZzT1VOMkJUaVJiOWZ0b29PQjRFRmNCNXBSTmJtcnBRVkxzaVZaM0hhZkpOUXpfbmcwZi0wVGhnSU1yNjBDdjJjS3JIZTQ5OV92aFlQVXpSUHVvbVVNQi02?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 8.3,
+      "title": "亞洲醫療 AI 治理：風險管控與問責制度的雙重挑戰",
+      "summary": "Asian Hospital & Healthcare Management 發表深度分析，聚焦亞洲各國醫療 AI 治理現況，探討風險管控與問責機制的落差。文章指出，亞洲醫療體系在快速採用 AI 技術的同時，各國在法規框架、監管機構職權與問責標準上仍存在顯著差異，部分國家甚至缺乏針對醫療 AI 的專項法規。研究強調，當 AI 決策導致不良醫療事件時，責任歸屬問題（開發商、醫院或臨床醫師）至今仍無清晰界定，形成灰色地帶。作者建議亞洲各國參考歐盟 AI 法案框架，建立分級風險管理制度，並要求高風險醫療 AI 工具在上市前完成嚴格的臨床驗證。對於同處亞洲醫療生態的台灣醫院而言，此議題具有高度參考價值，尤其在自行開發或採購 AI 工具的問責機制設計上。",
+      "tags": [
+        "AI治理",
+        "亞洲醫療",
+        "問責機制",
+        "醫療AI法規"
+      ],
+      "author": "未標示（Asian Hospital & Healthcare Management｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GVUNVZVcwbDlfenhPN2tMNTdrZGNENlE3dmhkem9rYTJ6b3RzcENEMFFwbFRDS3VsTFloQ1hwdnBHUFJ5N211TzRYelJfSy1GbHE0RENVUXVldU1Nc0JiX2JTSE5yUXJnU01LRFRWeHA?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 8.0,
+      "title": "fMRI 相同資料產生不同腦圖：醫療 AI 可重複性危機的信效度警訊",
+      "summary": "KoreaTechDesk 報導一項引發廣泛關注的研究，發現以完全相同的功能性磁振造影（fMRI）資料輸入不同醫療 AI 系統後，所產生的腦部活動圖譜呈現顯著差異。此一「可重複性危機」揭示當前醫療影像 AI 在演算法穩定性與跨平台一致性上的潛在缺陷，對神經科學研究及臨床腦影像診斷的可信度構成挑戰。研究人員指出，造成差異的原因包括前處理流程不同、模型架構選擇及訓練資料集差異等，呼籲建立統一的驗證標準與基準測試集。此發現對放射科、神經科及精神科等倚重影像 AI 的科別具有直接臨床意涵，提醒臨床醫師在解讀 AI 輔助影像分析結果時，需對工具的技術背景保持審慎態度。",
+      "tags": [
+        "fMRI",
+        "醫療AI可靠性",
+        "神經影像",
+        "AI驗證"
+      ],
+      "author": "未標示（KoreaTechDesk｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0eGJNN1hXaUdrMWM0MGt0WkxGZnliRXBYNlhJcldQcUE3Z24yRGVMbnpheHdMTjdXd0N2WjY5OWg1VXNKNHdSWHRIQnNkNzQyZjk1ckprQ1BaOGZxUXVZRFZTRDdFTDREcFlWNTM2ZkV6NFllM1E?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.8,
+      "title": "鴻海攜手樂天醫藥共同開發 AI 3D 治療規劃軟體，推進頭頸癌光免疫療法精準化",
+      "summary": "鴻海精密宣布與日本樂天醫藥（Rakuten Medical）簽署合作協議，共同開發 AI 驅動的三維治療規劃軟體，主要應用於頭頸癌光免疫療法（photoimmunotherapy）的精準治療場景。樂天醫藥旗下光免疫療法藥物 Akalux 已在日本、台灣等市場取得核准，透過特定波長近紅外線照射活化藥物，精準殺滅癌細胞。此次合作中，鴻海將提供 AI 與製造技術能量，協助開發能精確計算光纖探針放置位置與照射劑量的 3D 規劃系統，以提升治療的均勻性與安全性。此一台日跨業合作模式，代表台灣科技大廠正積極切入高階醫療 AI 軟體市場，對本土醫療 AI 生態系發展具有指標意義。",
+      "tags": [
+        "鴻海",
+        "頭頸癌",
+        "光免疫療法",
+        "治療規劃AI"
+      ],
+      "author": "未標示（BigGo 財經｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PYk9DOWw0a0l5OURrUmUtV2g4dTg0VDZSWnJxa3VWWm9sNVhiQl9hc29iUUF2ZkFDOEFxZjdQQnBsbkdrRXoxM212MjFxV3NROUVubmt5M3BrZVJSb0pqRVI4LS13d3FEU2JYelhQOEFuWVY5di1Iek93?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 7.5,
+      "title": "金門三總深化遠距醫療合作：AI 心電圖進駐基層衛生所，建立偏鄉心血管篩檢新模式",
+      "summary": "三軍總醫院與金門縣衛生局深化醫療合作，將 AI 輔助心電圖判讀系統正式引進金寧鄉衛生所，讓原本需要轉診至本島才能完成的心電圖判讀，得以在地快速完成。AI 系統可自動分析心電圖波形，識別心律不整、心肌梗塞等高風險訊號，並即時回傳判讀結果給衛生所醫護人員，大幅縮短診斷等待時間。此外，雙方亦研議建立轉診綠色通道，確保高風險患者能即時獲得後送與專科照護。此一模式充分展示 AI 心電圖技術在資源有限的離島偏鄉地區的實用價值，對台灣推動基層醫療 AI 化與縮短城鄉醫療落差具有重要的示範意義。",
+      "tags": [
+        "AI心電圖",
+        "偏鄉醫療",
+        "遠距照護",
+        "基層衛生"
+      ],
+      "author": "未標示（台灣好報｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rR0ZTS0VOeWJpclNWRkNoNlRyZVVJN2NvWWRhVWctNjlmM1Zub3VHM2JtaUhwVUN4cHZQV1QwcUFNaFV1WDVtSWo0VzBWZlhkUUpJ?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 7.2,
+      "title": "放射科 AI 臨床應用：脈絡判斷比評分數值更關鍵，AuntMinnie 發表實務省思",
+      "summary": "AuntMinnie 刊登分析文章，探討放射科 AI 工具在臨床落地過程中一個常被忽視的核心問題：AI 輸出的量化評分（如結節惡性機率分數、骨折信心指數）在缺乏臨床脈絡的情況下，可能誤導醫師決策。作者指出，現行許多放射科 AI 工具過度強調數字化輸出，卻未充分整合患者病史、症狀、用藥及影像品質等背景資訊，導致臨床醫師在解讀時面臨困惑或產生錯誤的過度信賴。文章建議 AI 開發商與醫院資訊團隊在設計工作流程整合方案時，應將臨床脈絡嵌入 AI 輸出介面，並加強放射科住院醫師對 AI 工具局限性的教育訓練，以確保 AI 輔助診斷真正服務臨床判斷而非取代它。",
+      "tags": [
+        "放射科AI",
+        "臨床決策支援",
+        "AI局限性",
+        "工作流程整合"
+      ],
+      "author": "未標示（AuntMinnie｜2026-12-18）",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVRYeUNGOWw1SUhHb0Y4X201TlM4cDN0M19PUVFGOGw0VVBFSFA3TWs5WXVQcndJRFdvd05CM1MwcFgtbXpwUHpDSkgySFJFRlZqT0lvdEVNemNYUEcweWxWdXdOVDJCUzlNdF9PdTg0UnVPUjQxcnFDVnZ4UVB5S3FWejk0WmdMeFlDMGdRVjV2MWhpTjFDMFc4LVJxSy01VFRYOVAzT0ZtNF9JUUhCdkJ2ZjFKb3UxOXF3TUlZWXV4RHozR2ZucA?oc=5"
+    }
+  ]
+}
