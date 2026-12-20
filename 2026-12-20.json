@@ -1,0 +1,103 @@
+{
+  "date": "2026年12月20日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "賴清德宣示「AI新十大建設」結合智慧醫療，台灣要有醫療 AI 大語言模型",
+      "summary": "台灣總統賴清德於2026年12月宣示推動「AI新十大建設」，將智慧醫療列為核心發展項目，並明確表示台灣須建立本土醫療 AI 大語言模型（Medical LLM）。賴清德強調，台灣智慧醫院排名已躋身全球第五，未來將透過國家隊模式整合醫療機構、科技廠商與學術單位，打造專屬台灣醫療場域的 AI 推論能力，涵蓋病歷分析、臨床決策支援及健康管理等應用。此政策宣示意義重大，代表政府將醫療 AI 自主研發提升至國家戰略層級，有望帶動健保資料庫開放、醫療數據標準化及跨院所 AI 協作等具體措施，對醫療機構數位轉型布局、資料治理策略及與政府合作機會均具關鍵參考價值。",
+      "tags": [
+        "智慧醫療",
+        "醫療AI政策",
+        "大語言模型",
+        "台灣"
+      ],
+      "author": "未標示（Yahoo股市｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQ3FYZW5FSl9COXlKdURoMFUxQTA0enhrSW1sc1FkSm1GMzlfSHdGZ0UzRjVXTnhfdkdEcVNuakJXNC1Namd3ZEpPVXZZXzR6ZmpfTGNURDRYTVJGWWdrMUpGME1iUEhZX3Z6U0N1cllLY0RpamJhSks0b19pZ1U2aFB6RkhqZGpGQTQxWTFPQVFJdGhVdGR0RndfcUYxR0FfeDZFeW1ydFlSRU4zdndtdEhOTHMwSFkwWXJHUmZZSG1jY1lVZGdHd3VUam43dE95LVNGYzdlUXQxWHE4ZFpaTXdRUDk4Z2xzaV84RFcwZ1FlR21aRDJDSmc2dzNEUzgxOU5MMVd6bXIxVGhncVZhT2xFVGhBVURIS0d6Wko4TmJCOUlKUE1wNElhMVhkSFlDT2RrTVpFdS1HY0FaczNIQWRlc0RuaHRHSTZHRUxRNUlrRFktUlJmSVNDZk0teDlpMG1QRVpEb3c?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "美加兩大醫學中心聚焦臨床 AI 落地，直指醫師監督與處方權核心挑戰",
+      "summary": "美國與加拿大兩大頂尖醫學中心針對臨床 AI 實際部署經驗發表深度報告，聚焦於 AI 工具從研究階段進入真實臨床場域時所面臨的關鍵障礙。報告特別指出，醫師監督責任歸屬不清、AI 建議與處方權之間的法律灰色地帶，以及臨床工作流程整合不足，是目前最迫切待解的問題。此外，報告也強調當 AI 輔助決策出現錯誤時，責任認定機制尚未成熟，可能削弱臨床人員對工具的信任與採納意願。對醫院領導層而言，此報告提供了評估 AI 採購與部署策略的實務框架，提醒機構在引入 AI 工具前，必須同步建立明確的監督流程、訓練計畫及責任歸屬制度，以確保臨床安全與法規合規。",
+      "tags": [
+        "臨床AI落地",
+        "醫師監督",
+        "AI責任歸屬",
+        "醫療治理"
+      ],
+      "author": "未標示（商傳媒 SUN MEDIA｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPWjBDaG9tSGFtUkZGRVJHdHZMdkw4RVgtRU9WWHlrWFQ3TGJfZnQzQjVHclZFYjY3aDN0dHc0NUZnV1RzQXRzNUdyMDZzank5XzJwdFF5Zmd4LVJ6REVXOG9MSnFQZjJrU3U2c3NUVlVWdEk0eEJzOGF3US0zRW1JWXpJZGhfMXQwVm9ROU1tZXd5ZlBuT3JUX0hKTTZET3pZMjNXZkpoc0hTLWpmMVBtS0dibi1ERGNJZHhBbkx5QzRNVUxVWDdnMHpNX2RwN1RFTnpxTDJrOXVGRUNHT193MkdzMTloU3R6b0Z5VUpKQjFmVlozcmozWmZPOEozYWF6cE9acHJXbmxaa2dPSlNpNjBCcjBJbVlSb2l2RjJMU3N5VWVUY3BPV3ppVFJDZHNQT0cxZl9mV09qNDlsZG5DZDFJbjhIU2hIM2lTRF9paS13SWRTaHVVbjBXQXdhWEw0eDhzakFJUjlMNWV1UmNOTUwzU1Z0Q0RSUVN1Yy1kclNaMW9UdVlKNFYzTkgwYUpZaDRpRUliOW85TWtN?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "AI-Grade 評分系統在 NSABP B-20 乳癌試驗展現強力預後預測效能",
+      "summary": "一項針對歷史性乳癌臨床試驗 NSABP B-20 資料庫的回溯性分析顯示，AI 病理評分系統「AI-Grade」在預測乳癌患者預後與化療獲益方面具備顯著的臨床效力。研究結果發表於 Targeted Oncology，指出 AI-Grade 透過深度學習分析腫瘤組織病理切片，能有效區分高風險與低風險患者族群，其預後預測能力優於或等同於傳統病理分級系統。此工具不依賴基因檢測，具備成本效益優勢，有潛力應用於資源有限的醫療場域。對放射病理及腫瘤科而言，此研究強化了 AI 輔助病理判讀在乳癌個人化治療決策中的臨床實證基礎，值得關注其後續監管審核與臨床導入進程。",
+      "tags": [
+        "AI病理",
+        "乳癌",
+        "預後預測",
+        "數位病理"
+      ],
+      "author": "未標示（Targeted Oncology｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXhwYXljVHZnU0xsang5cUliSGp6M0RMQkp4eTZ5dHhYSDBqYTNyM040YlFhaC1VekxkOGVfUkc1RllydzdhbDlEMjBJZkJCLVFoLUJnbzlLZkhzMDdSZmtRWmlQTU5oT3E0UWY2QXRpWXlfUjhwdGFjeE9yQUN1MnlKT1pDcmZ3ZnJxcA?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "智慧戒指 Oura 攜手美國政府開發心臟衰竭預測 AI",
+      "summary": "可穿戴裝置品牌 Oura（以智慧戒指聞名）宣布與美國政府機構合作，共同開發以穿戴式生理數據驅動的心臟衰竭早期預測 AI 模型。該計畫將整合 Oura Ring 持續蒐集的心率、心率變異度、體溫及睡眠品質等多模態生理訊號，建立可偵測心衰竭早期異常徵兆的演算法。此合作代表可穿戴裝置從消費性健康追蹤邁向臨床級疾病預警的重要里程碑，也顯示政府對數位健康數據應用於高風險心血管族群主動監測的政策支持。對醫院心臟科及遠距醫療團隊而言，此類工具若獲監管核准，將有望擴展院外持續監測能力，並補充現有心衰竭門診追蹤的不足。",
+      "tags": [
+        "可穿戴裝置",
+        "心臟衰竭",
+        "遠距監測",
+        "預測AI"
+      ],
+      "author": "未標示（商傳媒 SUN MEDIA｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOeFlNWFJ2YnlfSWJ2UmJUVy1DaXlhQm11cGhKLXlMNWdaWi1NLUtqa3F1WVpQWldYWXpldXJMQnFxSkE1RDJkaWZrNkprdENDTk9DRmQ5YTJYd2JvNHJBbGtLZTFXOFpUcEx6NjdCX1lnLUJTMC1oUlM3cko1SnR2eTA4NFZhUEdaa21NQm1JZkxqQWxuVkF6a1ljbzdxblZIZENkcmM0T1RUeUM4NXA5Szl3MjVnNW05OUNwSkFYWmxHVHJlOUFpOExfLXRpdzNoRW15WjdxdGlvSGhkRndfblRhb0ZONXplMGNDbUdfVDY1T0JYTloybU9kb3IxeS13NlppYVRMUkROUjIyU2Zyck8xbnZJRFR2OWpsMHdaNnJScFJOekdVTUNBS0xTX0NuaEFOZi1xQW9SLWV5b3lsZFE0WDFHcUk?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "亞洲大學第三家附屬醫院啟用，整合醫療 AI 與機器人技術培育新世代臨床人才",
+      "summary": "亞洲大學第三家附屬醫院正式啟用，以整合醫療 AI 與醫療機器人為核心特色，定位為兼具臨床服務與人才培育功能的智慧醫院示範場域。新院區導入 AI 輔助診斷、智慧病房管理及手術機器人等先進技術，並規劃將 AI 實作納入醫學生與住院醫師的訓練課程，強化新世代臨床人員的數位醫療素養。此舉呼應台灣政府推動智慧醫療的整體政策方向，也反映醫學教育與 AI 技術整合的趨勢正在加速落地。對於有志推動 AI 人才培訓的醫療機構而言，此案例提供了將智慧醫療設施與教育體系深度結合的具體參考模式。",
+      "tags": [
+        "智慧醫院",
+        "醫療機器人",
+        "醫學教育",
+        "台灣"
+      ],
+      "author": "未標示（自由健康網｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zd1VQWXpHakFBb1dfNFlzOG1ZVE1yLTVDYTdVVDRKT0t3emhkT3gxUkRMd3RMSnpvMTV6d213WXAwV3ZmbjJwWXFNYWVZaXdlTzNhbjJaX3ppb01wbFlWUEp0RVM?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 6.5,
+      "title": "加拿大醫師協會攜手女性學院醫院，啟動醫療 AI 臨床評估合作計畫",
+      "summary": "加拿大醫師協會（Canadian Medical Association）與多倫多女性學院醫院（Women's College Hospital）宣布合作，共同建立針對醫療 AI 工具的系統性臨床評估框架。此合作旨在解決目前醫療 AI 產品缺乏獨立、標準化評估機制的問題，計畫將整合臨床專家意見、真實世界數據分析及倫理審查，提供醫療機構採購與部署 AI 工具時的參考依據。合作機構強調，評估過程將特別關注 AI 工具在不同患者族群間的公平性與效能差異。此項目對亞洲醫療機構同樣具有借鏡意義，可作為建立本土醫療 AI 評估標準的參考案例，有助於推動更嚴謹的採購決策流程。",
+      "tags": [
+        "醫療AI評估",
+        "臨床驗證",
+        "加拿大",
+        "AI治理"
+      ],
+      "author": "未標示（WestCentralOnline｜2026-12-19）",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUNyd2k0ODNuUFJQbDVoUnNqZzVueFFDTGhPTVlqd3lMeWFmTXVCd3VWWHB3dkhPYzd3VlJ6dTNWX2hUN0RnZUNCWXhsVy1uVkxyNVlYT3h1Qzh3Y2syWTJ5ZldZQW5PTnVIT0J3emNmM1dxQnFCSHJTUUpObU9UZXZycHgxZ1Z6XzVfLTJXTmEwZXBvV3NsX2c3NzFFeTIzTDN2YjA3NlpobHpGWktuWGN2c2xfQmZyeFB1azhpSU1lR2hmVnRZVQ?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 6.0,
+      "title": "機器學習對醫療諮詢的挑戰與機遇：Lancet 通訊深度探討臨床專業的不可取代性",
+      "summary": "《刺胳針》（The Lancet）近期刊登一篇通訊文章，呼應 Victoria Ekstrom 與 John Launer 的 Perspectives 論點，探討機器學習技術在醫療諮詢場域中的角色定位。作者指出，AI 目前擅長從大量文字紀錄中找出詞彙關聯，卻難以複製醫師在問診過程中運用視覺、聽覺、觸覺及情感判斷的整體臨床評估能力。文章強調，隨著 AI 工具逐漸滲透電子病歷與臨床輔助決策系統，醫療界應更清晰地定義並記錄醫師專業知識的隱性價值，避免過度依賴 AI 而喪失臨床判斷的核心能力。此論點對醫院推動 AI 導入時的人機協作策略設計具有參考意義。",
+      "tags": [
+        "臨床AI倫理",
+        "人機協作",
+        "醫師專業",
+        "機器學習"
+      ],
+      "author": "未標示（The Lancet｜2026-12-19）",
+      "source_url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02452-9/fulltext?rss=yes"
+    }
+  ]
+}
