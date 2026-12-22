@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月22日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "臨床 AI 究竟會推高醫療費用還是降低成本？健康經濟學家深入追蹤研究",
+      "summary": "健康經濟學家 Hannah Neprash 長期研究臨床 AI 對醫療支出的影響，指出目前保險業者面臨的核心挑戰在於：如何為臨床 AI 工具合理定價與給付。她的研究顯示，AI 工具若能有效減少不必要的診療程序與住院天數，理論上可壓低整體費用；然而若 AI 反而促使醫師開立更多檢查或提高就診頻率，則可能反向推升醫療總支出。此議題對醫療機構、保險公司及政策制定者均具有關鍵意涵——AI 的財務效益並不自動成立，必須搭配嚴謹的使用場景設計與給付機制，才能實現降本增效的目標。該研究強調，在缺乏明確給付標準的情況下，AI 工具的廣泛採用可能造成費用結構的不確定性，醫院領導層在導入臨床 AI 時應同步規劃成本效益評估框架。",
+      "tags": [
+        "臨床AI成本效益",
+        "醫療給付政策",
+        "健康經濟學",
+        "AI落地挑戰"
+      ],
+      "author": "未標示（STAT News｜2026-12-21）",
+      "source_url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "醫療 AI 常高估心臟功能，美國研究提出「選擇性評估」機制以矯正系統偏差",
+      "summary": "美國最新研究指出，現有醫療 AI 模型在評估心臟功能時存在系統性高估問題，尤其在射出分率（EF）等心功能指標上，AI 預測值普遍偏高，可能導致臨床決策偏差。研究團隊提出「選擇性評估（selective assessment）」機制，建議 AI 系統在判斷不確定度較高的案例時，主動標記並回傳人工審核，而非直接輸出單一預測值。此一設計旨在讓 AI 學習「拒答」風險較高的情境，降低誤診風險。此發現對心臟科及放射科具有直接臨床影響——若 AI 工具系統性高估心功能，可能使病情較重的患者未獲及時治療。報導指出，現階段許多心臟 AI 工具尚未建置此類不確定度回報機制，醫院採購及驗證流程應將此列為重要評估項目。",
+      "tags": [
+        "心臟AI",
+        "模型偏差",
+        "選擇性評估",
+        "AI安全性"
+      ],
+      "author": "未標示（商傳媒 SUN MEDIA｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNcnZhVld4bkppNmMzUDAxX1ozZ3luOFJGLWE1MS10MG5qSzNfUjNnVUpwa1R5SV9uUGpRZlBfc2plZ1haSFJNM1c5bjVDNWJWMkhhQ3hWNHlsTnhQOHJuaWFPdXpCa0k3M1BsLXF6RFp0MnRNMWtRWE96LWh4SGhOVEZNUG94YWx4aTdlU2tVbnQwbFRHY1U5RkdEcXRXN05fcnZheVZkemw4MUFOOHg1ZEc3WHpLX1hNQXRJaC1kNGZrb1JRSGpBV1FTTDFQd01wY3ItVEliQnhJYVd6Zk15UTl2ZGpNWlkzb1BHTktKbDI1T0EyTEVMRFFCNWdDNUl3Z3poRnBjdnFaVXAwd2dUZVNhenZZMklYWGVHckNiODEzSjVaaV9IRUtSaFlaa2p5WjhjN2dNR1JyQmdDLWI0?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "Red Hat 加入 HARBOR 聯盟，推進醫學影像聯邦式 AI 跨機構協作",
+      "summary": "Red Hat 宣布正式加入 HARBOR（Health AI Research Benchmarking and Open Repository）聯盟，致力於將聯邦式學習（federated learning）技術應用於醫學影像 AI 的跨機構訓練與驗證。聯邦式 AI 允許各醫療機構在不共享原始病患資料的前提下，協同訓練更具泛化能力的影像辨識模型，直接回應醫療資料隱私與跨院資料孤島問題。Red Hat 將提供其開源基礎設施與混合雲平台支援，協助 HARBOR 成員機構建立標準化的 AI 模型訓練管線。此舉對放射科及病理科 AI 開發具有重要意涵：聯邦學習框架可提升模型在不同院所、不同影像設備間的穩健性，同時符合 HIPAA 及歐盟 GDPR 等隱私法規要求，為醫療 AI 大規模落地提供技術基礎。",
+      "tags": [
+        "聯邦學習",
+        "醫學影像AI",
+        "資料隱私",
+        "跨機構協作"
+      ],
+      "author": "未標示（HPCwire｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXZJeERJMzVkMGMyM1ppNlVzdHlWdndGNHdtMHZjeG9IUXZHSll0cGpjM2tZcG9KZktmVkhfc2g5TjM0T21YcFdVa3MzQlRPa2lqVVAyZjJMQ01kTzJIUklfQjJqbHNUS2htTHhOSEt3dXRQbWpUOVppeENnTGphTnNXM2xlQ1VEdFdLZ1VkSm5oVjdCZXIzUjlneWFvbGRDbktTeGFubV9aY0lPZklMOWN2Y2s?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "Doximity 與 Wolters Kluwer 擴大整合 AI 助理與 UpToDate 臨床知識庫",
+      "summary": "Doximity 與醫療資訊出版商 Wolters Kluwer 宣布擴大合作，將 Doximity 的 AI 助理功能「Ask」與臨床決策支援工具 UpToDate 深度整合。此整合使臨床醫師可在 Doximity 平台內直接查詢 UpToDate 的循證醫學內容，並透過 AI 助理快速摘要、提問及比對診斷建議，大幅縮短臨床查閱時間。UpToDate 目前為全球逾 180 萬名醫師使用，此次整合代表臨床知識庫與生成式 AI 工作流程的進一步融合。對醫院資訊部門而言，此類「AI 嵌入式臨床決策工具」正逐漸成為主流採購模式，如何評估其準確性、更新頻率及與院內 EMR 的互通性，將是導入前的關鍵考量。",
+      "tags": [
+        "臨床決策支援",
+        "AI助理",
+        "知識庫整合",
+        "醫師工作流程"
+      ],
+      "author": "未標示（Fierce Healthcare｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUs3U3dXMHFQajdROUFtVm9zRWRiaGZSSktkRE81Z19pOHdYbnl2aGhoQlFaVjNZTWxYNVh4UVgxaHVFcmVGRm1FdDByZE1BYXJMNlotUlRsSXRtcFdNeUtvNGcwdHVHeW5pc2FScjNEczdVdWZOSjlzM0tUd1JoOFZHNmUxRlJfV2tRWTQ1b1JQVm01azUtYWtONDd3dmJWQ2VTTDNFNDNTWHRHRFhqNE5pQW9CSDBlSHlTRlJkTlVWN2Q3REc3R2Nn?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "AI 大審：科學質疑者如何利用研究論文造假偵測結果，煽動公眾對疫苗的不信任",
+      "summary": "AI 文本分析工具近年被廣泛應用於學術論文造假偵測，形成所謂「大 AI 審查（Great AI Audit）」浪潮。然而 STAT News 報導指出，部分科學懷疑論者與反疫苗群體正刻意挪用這些 AI 偵測結果，斷章取義地放大論文瑕疵，藉以動搖公眾對疫苗及 mRNA 技術的信任。此現象揭示了醫療 AI 工具「雙刃劍」效應：同一套 AI 技術既能協助科學社群提升研究品質，也可能被惡意利用為資訊操弄的工具。對醫療機構傳播部門而言，當 AI 偵測到某項研究存在問題時，如何釐清脈絡、避免被斷章取義，已成為重要的風險溝通議題。此報導提醒醫療領導層在引用 AI 稽核結果時，須同步做好公眾溝通策略。",
+      "tags": [
+        "AI研究稽核",
+        "醫療資訊信任",
+        "反疫苗",
+        "科學傳播"
+      ],
+      "author": "未標示（STAT News｜2026-12-21）",
+      "source_url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "燒燙傷 AI 模型評分亮眼，但鮮少真正整合進醫院臨床工作流程",
+      "summary": "Bioengineer.org 最新報導指出，現有燒燙傷面積與深度評估 AI 模型在學術測試中表現優異，多數達到或超越資深燒傷科醫師的判讀準確率；然而，這些模型實際被整合進醫院日常臨床工作流程的案例極為稀少。研究者分析，主要障礙包括：缺乏與 EMR 系統的標準化介面、模型輸出格式不符合臨床文件需求、訓練資料缺乏多族群多膚色代表性，以及醫院採購與驗證程序繁瑣。此現象反映出醫療 AI 領域普遍存在的「實驗室至臨床落差」問題——高效能模型若無法嵌入真實工作流程，臨床價值將大打折扣。對有意導入燒燙傷或傷口評估 AI 的醫療機構，本報導提供了實際落地挑戰的具體參考。",
+      "tags": [
+        "燒燙傷AI",
+        "臨床工作流程整合",
+        "AI落地障礙",
+        "傷口評估"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-21）",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVFkSHdOZmJrY2ZEMTUtME9oN3Z6RzlHQzBkTWo3X05ITVFUWTQ1WUVrMDlGZGk1MGVMd3BTaGJhU0VlZTBEUXp4UGk0TXJyZU9rX1ZRTkltUUhsUVdxOVFwUXpqM0g4N3J2TW15clQwVkltV0RUSUcycUFrbmlqMFQ1dXYzTjU3U2ZJ?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "韓國醫療 AI 市場啟示：決定勝負的是通路布局，而非獲得許可的數量",
+      "summary": "K-EnterTech Hub 深度分析韓國醫療 AI 市場競爭態勢，指出在已獲得食藥處（MFDS）許可的眾多 AI 醫療器材中，真正轉化為商業成功的企業，關鍵差異在於「銷售通路與醫院導入網絡」，而非許可數量或技術指標。報告顯示，部分企業持有多項許可卻難以進入醫院，原因在於缺乏與醫院採購部門、醫療器材代理商的穩固合作關係，以及未能提供符合醫師工作習慣的使用者體驗。反之，通路布局成熟的企業即便產品線較少，市場滲透率卻明顯較高。此分析對台灣醫療 AI 生態系具有參考價值，顯示技術驗證之外，醫院端的採購決策流程與臨床科室關係維繫，同樣是 AI 工具商業化成功的關鍵因素。",
+      "tags": [
+        "醫療AI市場",
+        "商業化策略",
+        "韓國醫療AI",
+        "AI採購"
+      ],
+      "author": "未標示（K-EnterTech Hub｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQ0g0ZGVQTVJKdDVZTThFcTRUay14UjZYSXNMMVJmUUk5aUg3bzZQRVVWRmV1dDZYMkNtYzdPeTZ1ODlZbVk3QXJwQnBWYzYyLTNpR3FlT1lvaW1VaUtpcHZIaV9tOWJ2X2Q4?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "Anthropic 發布逾 250 項生物科學假說，引發科學界對 AI 生醫研究倫理的深切關注",
+      "summary": "Anthropic 近日指示其大型語言模型 Claude 分析基因體資料，自動生成逾 250 項涵蓋鯊魚基因至自體免疫疾病的科學假說，並主動尋求研究機構合作驗證。Nature 報導指出，Anthropic 已就部分早期發現申請專利，此舉引發生物科學界強烈質疑：AI 自動生成的假說品質、智慧財產歸屬，以及商業公司主導基礎研究方向的倫理問題，均引起研究社群廣泛討論。MIT Technology Review 同步報導生物學家對「AI 重塑研究生態」的憂慮與期待並存的複雜心態。對醫療機構研究部門而言，此案例顯示 AI 輔助科學發現正快速從概念走向實踐，同時也預示著未來學術研究、商業 AI 與知識產權之間的潛在衝突將更加複雜。",
+      "tags": [
+        "AI科學假說生成",
+        "生醫研究倫理",
+        "Anthropic",
+        "知識產權"
+      ],
+      "author": "未標示（Nature｜2026-12-21）",
+      "source_url": "https://www.nature.com/articles/d41586-026-04177-7"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "KT 與延世醫療院啟動 FHIR 標準開放式醫療 AI 平台，預計 2027 年上半年試行",
+      "summary": "韓國電信業者 KT 與延世大學醫療院宣布合作，以 FHIR（Fast Healthcare Interoperability Resources）標準建構開放式醫療 AI 平台，預計於 2027 年上半年進入試行階段。此平台旨在建立統一的醫療資料交換框架，使不同醫院、不同系統的臨床資料能夠標準化流通，進而支援 AI 模型的跨院訓練與部署。FHIR 標準已逐漸成為國際醫療資料互通的核心規範，台灣衛福部亦已啟動相關推動計畫。此韓國案例展示了電信業者如何透過基礎設施能力切入醫療 AI 市場，並以標準化資料介面降低各醫療機構的 AI 整合門檻，對台灣正在推動健保資料 AI 應用及跨院資料協作的相關單位，具有重要參考意義。",
+      "tags": [
+        "FHIR標準",
+        "醫療資料互通",
+        "韓國醫療AI",
+        "跨院AI平台"
+      ],
+      "author": "未標示（BigGo 財經｜2026-12-21）",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qWnVFMmtscUV1ZEdLUTFweWdKbE9oampCa21MWjZya1ZtYUh4cXVaYkEtRVZwcDQ4VG52dUtoYVBWbENfVkV3S2lvd2h2enM1SmtLZGszQ3cxaEZyZmFqdXZQdUlJOVFLaDA1ZTBpVmNYRVlpV2MtX3VB?oc=5"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "AI 對可穿戴裝置與生物感測器創新的加速效應：2024 至 2025 年專利申請量暴增 87%",
+      "summary": "根據 Patsnap 最新報告，可穿戴健康科技的專利申請數量從 2024 年至 2025 年激增 87%，AI 技術的融入被認為是驅動此一爆發式成長的核心因素。報告顯示，AI 不僅提升了可穿戴裝置的生理訊號辨識精度（如心律、血氧、睡眠分期），更推動了連續血糖監測、皮膚電導、核心體溫等新型生物感測器的商業化速度。大量專利集中於 AI 演算法與感測器硬體的協同最佳化，以及邊緣運算（edge AI）架構下的即時生理數據分析。此趨勢對醫院遠距監測、慢性病管理及術後居家照護等應用場景具有直接影響，預示未來數年內可穿戴醫療 AI 裝置的臨床整合需求將顯著提升，醫療機構應提前評估相關資料接收與整合標準。",
+      "tags": [
+        "可穿戴裝置",
+        "生物感測AI",
+        "邊緣運算",
+        "遠距監測"
+      ],
+      "author": "未標示（MedCity News｜2026-12-22）",
+      "source_url": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/"
+    }
+  ]
+}
