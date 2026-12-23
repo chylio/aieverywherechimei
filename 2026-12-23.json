@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月23日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "醫療委員會提出自主臨床 AI 防護框架，明確守門責任與問責機制",
+      "summary": "Healthcare IT News 報導，多個醫療委員會針對自主臨床 AI 系統提出具體防護規範框架，要求在 AI 執行臨床決策時須設有明確的監督責任鏈與問責機制。此舉反映出隨著 AI 在診斷、用藥建議乃至手術輔助領域的自主程度日益提升，監管單位與專業組織正積極從制度面補強安全防線。框架核心包括：定義 AI 自主行為的邊界條件、強制設置人類介入節點、建立不良事件通報流程，以及明確醫師在 AI 輔助決策中的最終責任歸屬。此一規範動向對醫院領導層與資訊部門而言具有高度參考價值，預示未來採購及部署臨床 AI 工具時，合規審查將成為必要前置作業，並可能影響院內 AI 治理政策的制定方向。",
+      "tags": [
+        "臨床AI治理",
+        "自主AI",
+        "法規監管",
+        "問責機制"
+      ],
+      "author": "未標示（Healthcare IT News｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTNURHJ6Z2FUblduTkYxdGd5VzVZbGFhbW5udTV1bHA5MU9DM09kMExleFVtWW5odGdFMGFRV3lraDJKNXZaVFNCNnNuS0x4cVhPS2ZoSmIxWHVRM1kya3ZSRGhCb0treWJBWXRMYk1yekVlOU1YSEJXMmdoYzZGaFRnS0llTDBVSF9Bek83NGVGSEpXUGpDS0Fn?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "美國護理師反彈醫院 AI 推行浪潮：加州 2.5 萬人罷工，要求建立患者安全防護規範",
+      "summary": "The Guardian 與多家媒體報導，加州 Kaiser Permanente 約 2.5 萬名護理師發動大規模罷工，核心訴求之一是醫院大力導入 AI 工具的同時，護病比未獲改善、工作負擔反而加重。護理師指控 AI 系統產生大量警示與行政任務，使臨床人員疲於應付，部分護理師甚至反映在連續多班次中需同時照顧 15 名患者。工會要求醫院在引進 AI 前，必須先完成患者安全評估、訂定人力配置標準，並建立 AI 建議的覆核機制。此事件凸顯醫療 AI 導入的社會面挑戰：技術投資不能取代人力資源，AI 工具若未能有效減輕臨床負擔，恐引發勞資衝突並影響照護品質，對正在規劃 AI 導入的醫院管理層具有重要的警示意義。",
+      "tags": [
+        "護理師罷工",
+        "醫療AI導入",
+        "人力配置",
+        "患者安全"
+      ],
+      "author": "未標示（The Guardian｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTTBLeVhrdG51Vm05d1QtMVViQi1IVGJqN0ItLUxTcUNiclFyT3hQMElTZFVUb2ZxLWtsZmgyU3pieDhyZnFQYXh1dUFVVnJKLVBZS0Noc1hlUlhLTzkxaUxFZ0ZjdTNub3otd3FNMExqMU50VUxXcUdNamdFVWQ3b2JSbWh6QQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "Nature 發表醫療 AI 永續實施生態系框架，提供醫院系統性落地路徑",
+      "summary": "Nature 於 2026 年 12 月 23 日刊登研究，提出一套供醫療機構建立「醫療 AI 永續實施生態系」的完整框架。該框架系統性整合技術、組織、法規與文化等多個維度，強調醫療 AI 的成功落地不能僅靠技術採購，更需要跨部門治理結構、持續性績效評估機制、以及與臨床工作流程深度融合的設計原則。研究團隊指出，許多醫院在 AI 概念驗證後面臨規模化困難，根本原因在於缺乏系統性生態思維。框架涵蓋：利害關係人參與模式、資料基礎設施要求、倫理審查流程、以及量測 AI 實際效益的指標體系。此研究為醫院資訊長、數位轉型團隊與臨床科主任提供了兼具學術嚴謹性與實務操作性的參考藍圖。",
+      "tags": [
+        "AI實施框架",
+        "醫療AI治理",
+        "數位轉型",
+        "永續發展"
+      ],
+      "author": "未標示（Nature｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TEhDYkpQRjI4NjN1Qm16RkVpdm5ZZEVhbzVfd1B4QXNGZy12eWNjUGc4MUhGbnEwU2cxOTZqWkFld1E1X09hZFJ6UnNkZlM5Ql90cFV5YXdFTTV6M2tF?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "FDA 核准 a2z Radiology AI 兩款產品，放射科自動化分析再添新兵",
+      "summary": "Imaging Technology News 報導，FDA 於近期正式核准 a2z Radiology AI 公司的兩款放射科 AI 產品，進一步擴充臨床可用的影像分析工具庫。a2z 的產品定位於協助放射科醫師在胸部 X 光與 CT 影像中自動偵測異常，藉由減少漏診與縮短報告時間，提升放射科工作效率。此次雙品項同步獲批顯示 FDA 對具有明確臨床用途之放射 AI 工具的審查節奏持續加快。對於正在評估影像 AI 解決方案的醫院而言，此核准訊息意味著市場上獲 FDA 背書的選項持續增加，採購決策時的合規風險相對降低。放射科主任及資訊部門可追蹤此類產品的臨床驗證數據，作為本院影像 AI 導入規劃的參考依據。",
+      "tags": [
+        "放射科AI",
+        "FDA核准",
+        "影像辨識",
+        "臨床工具"
+      ],
+      "author": "未標示（Imaging Technology News｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RWNMSzJtemtZdzAzVzBTN0xYc0p6S2tMWlRUdzVQUHNhbkdzaEJCVmRJU0M1emRQZ0xlMFZ5bnBTc3gwWV82R0ZhZUFRcEd4TjBnWGxlbEhMckFlLWNfUjdPQm9xTkdGTW1RS0djOUxJbjNJdm5yUklsZ0xNRHM?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "醫療科技 AI 概念驗證泡沫破裂：投資報酬不如預期，醫院預算重整浪潮來臨",
+      "summary": "商傳媒報導，全球多家醫院與醫療科技投資方正面臨 AI 概念驗證（PoC）項目大規模退潮的衝擊。儘管過去數年醫療 AI 吸引龐大資金挹注，許多試驗性部署卻未能轉化為可量測的臨床或財務效益，導致院方與投資人開始重新審視 AI 預算配置。報導指出，造成此現象的原因包括：AI 工具與既有電子病歷系統整合困難、臨床人員採用率偏低、缺乏嚴謹的效益評估機制，以及對 AI 解決方案過度樂觀的期待落差。部分機構已開始削減非核心 AI 項目，優先保留具明確 ROI 的應用場景。此趨勢提示醫院領導層在規劃 AI 投資時，應建立更嚴格的效益驗證標準，避免資源浪費於無法規模化的試驗項目。",
+      "tags": [
+        "AI投資",
+        "概念驗證",
+        "醫院預算",
+        "數位轉型"
+      ],
+      "author": "未標示（商傳媒 SUN MEDIA｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQUZ3blFZTklqWGtJQ3M4ZjNUXy1ZNVdKNmlZMEtnOWlwVEdPRWQ5YXF2Sm00U1k5SVFOdktOcTlWM3J5cWNYTURVMW9TWU5EcmZIUDZOelVTLW1pY3pTZVlocEpIeDg5N1VQOXRfdFNiZUhFWDJfbkpUV1hza3pGOFpTQW55TFJOR3dQVnZwNHdlM3JFN0NXY0Nqc3FSekJLMjNXNW5ROGZEeGRUTEdZUFRhOF9KeTVCUkRZZzZjbDBmT0xXTk4wbmtjY203M1JsNzlfUTNEQTBJZEZSQU1zMXg0NE9uYnd4YW5HV3d5MHcycUxZckRLc3IxOFdjNDdUUGFtWklNcnhJVEVmZUtOSjltV0JYWGVVbEFmTDdTeDMwVVNiMTFqSXIzLTdvSU9hRGxwQjUtNlY1bjdTc1lBSWlR?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "台灣單人開發醫療 AI 新創獲跨國收購，自動化臨床試驗表單技術受國際肯定",
+      "summary": "商傳媒報導，台灣一名工程師以深夜單打獨鬥方式開發出能自動化處理臨床試驗表單的醫療 AI 新創產品，意外獲得跨國企業青睞並完成收購。該工具針對臨床試驗數據蒐集與表單填報流程中耗時費力的痛點，運用 AI 技術實現自動化，大幅降低研究人員的行政負擔並提升資料準確性。此案例不僅展現台灣本土醫療 AI 人才的技術能量，也凸顯臨床研究流程自動化的市場需求已受到國際資本認可。對正在推動臨床研究數位化的醫療機構而言，此類工具代表了一個可快速導入、效益明確的應用場景，值得研究部門與資訊團隊共同評估其適用性與潛在合作機會。",
+      "tags": [
+        "台灣醫療AI",
+        "臨床試驗自動化",
+        "新創收購",
+        "醫療資訊化"
+      ],
+      "author": "未標示（商傳媒 SUN MEDIA｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQeERWcXBha1YtTjZ3M0dWUk5WbmtBR0RTYTVmMEZFMzREeHlWYXl1OVlsWC1oeHFWek1qQVFZR0Z2Z2RRdnlWU1BqTXpreE8xejN3UXlVak1MVjF5NEdlTExFMEdQLWFiTW1Md0NyalZUMmlPazhneG9OTF94LUdhdnhjUVJ2Tkpqb2hSS3dtZ2tPclR5cFgyTTB3NHNsNnJpSWdJYTJuUGJCVm9mb1dxVDdEbzFqdThWUkJIdjN1UWlkaDFvZkF2RFhYRWpKcXRRVExuLW9XeHhvSTZJc00zWGNLM2x4MFhlaDU2Rk5XYVNENHIxVW9WSlVZMmZ6aS04X0FIaGo4cDdrOGN4TENRTGVPaVo4WVF6d0huMEhKMG5yYTFDR3piWnBVZGZqWXpPbWRneEJIajRTSnIzdlczdmJSX2l5NWgwRlFPX3dZdzk1S01mNDZXZW8tdEpmeUlKZUtBbjdhZVRvZmRGa1Y2OEdDLUEycmIwQjFlbERXdDRzMnF0VGRfZHFR?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "AI 出院摘要試驗結果：患者理解度顯著提升，院方溝通品質改善可期",
+      "summary": "Bioengineer.org 報導一項試驗性研究結果：醫院採用 AI 自動撰寫出院摘要後，參與試驗的患者回報對自身病情、後續照護指引與用藥說明的理解程度明顯優於傳統醫師手寫版本。研究團隊指出，傳統出院摘要常含大量醫學術語，對一般患者而言閱讀門檻過高，導致出院後遵醫囑率偏低、再入院風險上升。AI 生成版本透過調整語言複雜度、結構化重要提醒事項，有效改善患者溝通體驗。此研究雖屬早期試驗階段，但對正在評估生成式 AI 臨床應用的醫院而言，出院文件自動化是一個兼顧效率提升與照護品質改善的切入點，同時也涉及資料隱私保護與醫師最終審核責任等配套議題需一併考量。",
+      "tags": [
+        "生成式AI",
+        "出院摘要",
+        "患者溝通",
+        "臨床品質"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWldFalBsdy1ibHZoQnBILWNHMVNzTVh3blBkb0d1azlUVzRmZGNfT24wVzFaZEhuUzFqSXRxbVIweWpMX3hqWGVyUjVGMXd1MV9KUklRRmlKQk5JMkQ4ek1nb2E5REFULTBwX3pCM2c4SlN6czNzLUZQc2hKdnQ3c3V5NFhVbVVCOElyYzFtT0xJMk1rZkVtOXRKbGhjSGpNRE9KV0pFOA?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "ECRI 徵集醫院加入真實世界 AI 效能量測計畫，推動臨床 AI 透明問責",
+      "summary": "ECRI 發布公告，邀請醫院加入其「真實世界 AI 效能量測」合作計畫，目標是在實際臨床環境中系統性蒐集 AI 工具的績效數據，以填補學術驗證與臨床現場之間的落差。ECRI 指出，目前絕大多數醫療 AI 產品的效能數據來自受控的研究環境，一旦進入真實醫院部署，往往出現準確率下滑、族群偏差或工作流程不相容等問題，卻缺乏系統性監測機制加以發現與回饋。此計畫將建立標準化的 AI 效能監測指標，並彙整跨機構數據以供比較分析。對於已導入或正在評估 AI 工具的醫院而言，參與此類計畫不僅有助於強化自身的 AI 管理能力，也能為整體醫療產業提供寶貴的真實世界證據，具有較高的策略參與價值。",
+      "tags": [
+        "AI效能監測",
+        "真實世界證據",
+        "醫院治理",
+        "ECRI"
+      ],
+      "author": "未標示（ECRI｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2lsal9vQmlXUzBjS28wUC1wMjhSMzVrbWh5NVZvOWVDdm54Q3F4cjZ3MWJiNnF0QXVscnhzR3ZpSzRadUY3bkRjazVhSXJHNURQcW1YclU2WlBMTmx1LWFwcW5xcVNIZVU5REpSaEg1QVpMZVppOW9OSDVHRzVGVjhUcERaVnZwVzhybVhSQmRzVmtmQ0o5N3NpeFc3b1oybTk5dnRCLTU4UQ?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "Opmed 完成 3,000 萬美元融資，以 AI 優化醫院手術室排程效率",
+      "summary": "PYMNTS.com 報導，手術室 AI 排程新創 Opmed 宣布完成 3,000 萬美元新一輪融資，將用於擴大產品部署規模與深化醫院系統整合。Opmed 的核心技術透過機器學習分析歷史手術數據、設備使用率與人員配置，自動優化手術室排程，目標是降低空室率、縮短手術等待時間並提升整體資源利用效益。手術室是醫院最高成本中心之一，排程效率的微幅改善即可帶來顯著的財務效益。此輪融資顯示資本市場持續看好醫院營運效率 AI 的商業前景。對於面臨手術量增加但資源有限壓力的醫院管理層而言，此類 AI 排程工具代表了一個兼顧臨床效能與成本控制的潛在解決方案，值得手術部門與醫院營運團隊共同評估。",
+      "tags": [
+        "手術室AI",
+        "醫院營運",
+        "排程優化",
+        "新創融資"
+      ],
+      "author": "未標示（PYMNTS.com｜2026-12-22）",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHpMY0hObExiaVFicEJDY2JVNGlkTHZZOWdzTmU4dnplQk1XcGdqVGtnNWQ5ckJxWXdrLWpxQldBZzljM3VUWXY4TTBTS0FIeW9YazRqb3NKTTVZdTBCc1NSY1IxM3hXcFlWNGlGWlBUbkZuV0ZYeklJclI1Q3B5TGNOZ0s3WVJqSVdUeXNxRDlqT1d6QWtFR0dEcWswWGFKT2tVa2p1TU5jYVJLdHVfOFdMN3BlZE5T?oc=5"
+    },
+    {
+      "rank": 10,
+      "score": 6.0,
+      "title": "鴻海子公司攜手川崎重工在台成立 AI 機器人公司，醫療與製造雙軌並進",
+      "summary": "科技新報報導，鴻海旗下子公司與日本川崎重工在台灣正式成立合資 AI 機器人公司，初期鎖定製造業與醫療兩大應用領域。醫療方向預計聚焦於手術輔助機器人、醫院物流自動化及復健輔助裝置等應用場景，結合鴻海的製造規模優勢與川崎重工的精密機器人技術，意圖在台灣建立完整的醫療機器人研發與生產生態鏈。此合資案反映台灣正積極將 AI 與機器人技術導入醫療場域，呼應政府「AI 新十大建設」中智慧醫療的政策方向。對台灣醫療機構而言，本土供應鏈的強化意味著未來在採購醫療機器人時，將有更多在地化選項，售後服務與客製化整合的門檻也可望降低。",
+      "tags": [
+        "醫療機器人",
+        "AI產業",
+        "台灣",
+        "鴻海川崎"
+      ],
+      "author": "未標示（科技新報 LINE TODAY｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jMEtOY2xLQjRSWExoNjd5VVJQUzNabzFkY2lLbEFwS1ZHbDVmNGNQMzNzN2VxQllHNjNsdDdJa2M0TGtCNDFuQmNkQXFWNW13QzFQSEl3?oc=5"
+    }
+  ]
+}
