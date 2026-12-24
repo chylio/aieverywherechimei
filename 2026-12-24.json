@@ -1,0 +1,145 @@
+{
+  "date": "2026年12月24日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "Palantir 醫院 AI 排班系統遭護理師投訴：連排六班、每人照護 15 名患者，患者安全堪憂",
+      "summary": "多名護理師公開指控 Palantir 為醫院部署的 AI 排班軟體，將其安排連續六個班次、單班負責多達 15 名患者，遠超安全照護比例標準。護理師表示，系統在排班決策時未充分考量臨床疲勞風險與護病比規範，導致第一線人員超負荷，並對患者安全構成直接威脅。此事件引發醫療界對 AI 排班系統缺乏臨床判斷能力的廣泛質疑，亦凸顯醫院在引入 AI 自動化人力管理工具時，若缺乏適當的人為監督機制與安全護欄，可能衍生嚴重的勞動條件與患者安全問題。此一案例與去年加州護理師罷工事件形成呼應，顯示 AI 人力排班議題已成為全球醫院數位化轉型中不可迴避的治理挑戰，醫院領導層需審慎評估 AI 系統的決策邊界與問責機制。",
+      "tags": [
+        "AI排班",
+        "護理師安全",
+        "患者安全",
+        "醫院治理"
+      ],
+      "author": "未標示（Gadget Review｜2026-12-24）",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFNzekFtTS1DaVhJOWs1MnRoWTk1Wm8wY1IyMVY0WWZrWkM3NHoyS0h2YUp1ZDYyRHhibVFRZ0YtV29nOU4wU2x4ZDY2OUZzSE1GNjdLcnRqZHlHdGtGcC1pVUFKVFVHWk1EQVQ5UV91bTBKdnlLejhvNFYzU1YtSzJJYkN5RTVuWVVpaGVTMDI5UkNzbGJR?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "AI 偵測高血壓新突破：智慧手錶感測器準確度媲美診間血壓計",
+      "summary": "Nature 刊載最新研究顯示，一套結合光學感測器與加速度計資料的 AI 系統，能在日常使用情境下透過消費級智慧手錶即時偵測高血壓，其準確度與傳統診間袖帶式血壓計相當。此項突破意義重大：高血壓為全球最主要的心血管疾病風險因子之一，傳統篩檢仰賴患者主動就醫，往往錯失早期介入時機。若此技術成熟落地，將有望實現連續、非侵入性的血壓監測，大幅擴展高風險族群的遠距管理覆蓋範圍。對醫院心臟科、高齡醫學科及遠距醫療部門而言，此技術為慢性病照護模式帶來潛在轉型契機，亦可能推動可穿戴裝置在臨床決策輔助上的法規認可進程。",
+      "tags": [
+        "智慧穿戴",
+        "高血壓偵測",
+        "遠距醫療",
+        "AI生理監測"
+      ],
+      "author": "未標示（Nature｜2026-12-23）",
+      "source_url": "https://www.nature.com/articles/d41586-026-03871-w"
+    },
+    {
+      "rank": 3,
+      "score": 8.5,
+      "title": "2027 臨床 AI 發展預測：哪些應用將規模化，哪些將停滯",
+      "summary": "MedCity News 彙整產業專家觀點，針對 2027 年臨床 AI 的發展走向提出系統性預測，指出三類應用將有望在醫院端真正規模化：自然語言處理輔助的臨床文件自動化、AI 輔助診斷影像判讀，以及預測性出院與病床管理。另有兩類應用可能陷入停滯：患者自主對話 AI 在高風險臨床場景中的信任赤字，以及缺乏 EHR 深度整合的獨立 AI 點解決方案。報告強調，規模化成功的關鍵在於工作流程嵌入深度、與現有系統的互操作性，以及可量測的臨床結果數據，而非單純的技術性能。此預測框架可供醫院資訊部門與數位轉型團隊作為 2027 年 AI 採購與優先順序規劃的參考依據。",
+      "tags": [
+        "臨床AI趨勢",
+        "數位轉型",
+        "AI規模化",
+        "醫院資訊系統"
+      ],
+      "author": "未標示（MedCity News｜2026-12-23）",
+      "source_url": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/"
+    },
+    {
+      "rank": 4,
+      "score": 8.0,
+      "title": "機器人跨洲遠程手術首次臨床試驗成功：FDA 監督下完成十例前列腺手術",
+      "summary": "Nature 報導一項里程碑式前瞻臨床試驗：在 FDA 監督下，美國外科醫師透過遠端操控，成功在安哥拉為十名患者完成前列腺切除手術，術中與術後均無報告併發症。此次跨洲遠端手術的成功，驗證了超長距離機器人手術的技術可行性，並揭示其在縮短全球外科醫療資源不均等方面的巨大潛力。對於醫療資源匱乏的偏遠地區或開發中國家，此技術或可提供原本難以獲得的專科手術服務。就醫院層面而言，遠距手術的法規框架、連線穩定性要求、跨境醫療責任歸屬，以及外科醫師訓練模式，均將成為下一步需面對的核心治理議題。",
+      "tags": [
+        "遠距手術",
+        "機器人手術",
+        "FDA",
+        "外科技術突破"
+      ],
+      "author": "未標示（Nature｜2026-12-23）",
+      "source_url": "https://www.nature.com/articles/d41586-026-03946-8"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "Philips 推出放射科 AI 統一治理平台，協助 CIO 整合多廠商 AI 模型",
+      "summary": "Philips 發布開放式放射科 AI 協調平台，旨在解決醫院 AI 工具快速增生所帶來的「AI 蔓生」（AI sprawl）治理難題。該平台提供單一管理介面，讓醫院資訊長（CIO）能夠統一部署、監控並管理來自不同廠商的放射科 AI 模型，包含效能追蹤、稽核記錄及版本控制等功能。隨著各醫院放射科採購的 AI 輔助診斷工具日益增多，如何確保各模型在臨床工作流程中的一致性、安全性與問責性，已成為重要的 IT 治理挑戰。此平台的開放架構設計，亦有助於降低廠商鎖定風險，提升機構對 AI 供應鏈的掌控能力，對正在建立醫療 AI 採購與管理框架的醫院資訊部門具有重要參考價值。",
+      "tags": [
+        "放射科AI",
+        "AI治理",
+        "醫院資訊管理",
+        "多廠商整合"
+      ],
+      "author": "未標示（Healthcare IT Today｜2026-12-24）",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdk1VOGVvRHI0SDJ1cktKZFlMM1ZBYm95RVFpYUJ5ZHFJMzZXUXpUV2FvZ0tuUmhRQk1sMlNUMHBoMGlKd2piTjRld0dNb3pLNGtuWktRV3lqUEdnTTJRdWQ5YnlNSXdjdVYxM1pPNlFEWGdIenM1TzBzdEQ4emtyc1Zwcnd6NnF0TTdOWE14X29LV3pmb2FzOXYyR0N2X3JPTGlpaGRqVzBOWDhhRGVXSzNWcG1mVlNVYVpla3RDS3k1M3pwOVVTX0IxcVVyWWNrdkQxakJxOG5mQWNZ?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.5,
+      "title": "醫療 AI 工具評估標準不一致問題再受關注，業界呼籲建立統一評鑑框架",
+      "summary": "Healthcare Finance News 報導指出，目前醫療院所在評估與採購 AI 工具時，面臨缺乏一致性標準的系統性問題。各廠商提交的性能數據往往來自不同測試環境、患者族群與評估方法，導致醫院決策者難以進行客觀比較，亦使臨床端對 AI 工具的信任度受到影響。業界人士呼籲主管機關、學術機構與醫院聯盟共同推動標準化評估框架，涵蓋臨床有效性、偏差檢測、數據代表性及真實世界績效追蹤等面向。此議題對於正在推動 AI 採購決策的醫院資訊部門與臨床科主任而言具有高度參考價值，亦與 FDA AI 監管政策的發展方向密切相關。",
+      "tags": [
+        "AI評估標準",
+        "醫療AI採購",
+        "法規政策",
+        "AI品質管理"
+      ],
+      "author": "未標示（Healthcare Finance News｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDRtVEJ4eTFETS1FUlFyMk1pX1F0eTVfRGpPQndKVF81d2ltNHFVeTZnNEs3bjNiWkd2NDVMREtCRVNDdDRwYlAtTS1fbEF6QlVHLTZ1MjhQeG9TeUF2clM3aENJSGpIY0J0OTk0MVFJUk81a3FjSTAtaFNaSG1pd1RPOWtybURnd0kyYzhVUGdONFVOSkFKV3FqWGRDWlNKQkE?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "AI 病房系統實測：護理工作流程效率顯著提升，單院試驗數據出爐",
+      "summary": "Bioengineer.org 報導一家醫院導入 AI 病房管理系統後的實測結果，數據顯示護理工作流程速度出現可量測的提升，包含患者呼叫回應時間縮短、交班資訊傳遞效率改善等指標。此系統透過即時感測與預測分析，協助護理師預判患者需求並優先排序照護任務。研究人員指出，雖然單一醫院的試驗結果需謹慎解讀，難以直接外推至其他機構，但此案例提供了 AI 嵌入護理工作流程的具體實證基礎。對於正評估 AI 病房管理解決方案的醫院而言，此報告可作為效益評估與導入規劃的參考，同時亦凸顯建立標準化量測指標的必要性，以利未來多中心研究驗證。",
+      "tags": [
+        "AI病房管理",
+        "護理效率",
+        "臨床工作流程",
+        "醫療品質"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0lWYVotUlRuR3BjOU9HTG9KdW9WXzRkVURjQTVGMFRfWHVwUEJucmJGcjlSdUVzcXg1NGVTY0tCS21lR1dnTF9IOW96eEphZU1zX3hxQ3RSVVNMdU1wMDhTOXVLeU1xLXZsWHVsa1RJem80NmYzUE1lRGM0U0xYR0xDQ0FlOW5wMEs2N29hM2ZjcVZp?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 7.0,
+      "title": "台灣長聯科技登興櫃，以醫療 AI 大腦平台搶攻全球智慧照護市場",
+      "summary": "台灣醫療 AI 新創長聯科技於 2026 年 12 月 24 日以每股 46 元登錄興櫃，成為台灣醫療 AI 板塊新兵。公司核心業務為開發「醫療 AI 大腦」平台，整合感測、分析與照護決策功能，首款醫療照護機器人已出貨逾百台，並規劃 2027 年啟動居家照護與海外市場布局，目標 2028 年達損益兩平。公司負責人表示，醫院場景不需要具備雜技能力的人形機器人，強調 AI 軟體智能整合才是核心競爭力，並認為人形機器人硬體降價趨勢對公司反而是有利因素。此次掛牌顯示台灣醫療機器人與 AI 照護產業正逐步受到資本市場關注，對醫療體系評估智慧照護技術供應商布局具有參考意義。",
+      "tags": [
+        "台灣醫療AI",
+        "照護機器人",
+        "智慧醫療",
+        "產業動態"
+      ],
+      "author": "未標示（Yahoo新聞｜2026-12-24）",
+      "source_url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOZTVxMkQtWjhUal9JUURfVEZ0bUVrR29JWDlsa3poWXlfYW16UUFqbzJOUnFuQm5JWTV4a0doTnpNSWdUTXp0czBrVmF1RmVlYWtZX0lGMnl2S3hrYVlDemNBdWRaVHlwdjFlNVpDQXB1MGt5QWJZTnN5T1pXdFZaY01sTWJLem5wTW5RdVlwMkNPMHFpUHVBOFd6R0ljdnNfaUVGTjZ4aG9yREV1YnlTMmxORkEtWjZJMDQ1bktESFFLeW83QkZ4dlJzdEdfd3JGZkcweXY3d2FIMzJXT0o0aEQ2a2gtVkxmb0NLSUlSN21iTmY2bVB0SzMtRmp2cTdGeTg2UUxSNzFFZ29QNWEwbENKaDRqZXJVWl9VQ2l2MXRBQ1lZNm5aY3dnaklRT3lfdjZHOXhmRzlWc2UtVDhVWTRVaHNQTXc?oc=5"
+    },
+    {
+      "rank": 9,
+      "score": 6.5,
+      "title": "LLM 論文幻覺引用問題嚴重：550 萬篇科學論文分析揭示 AI 偽造文獻危機",
+      "summary": "Nature 刊載大規模分析研究，針對 550 萬篇科學論文進行系統性掃描，發現 AI 語言模型產生的幻覺引用（hallucinated citations）數量急遽攀升，且呈現結構性偏差：小型研究團隊、資歷較淺的作者，以及引用知名男性學者的論文中幻覺引用比例尤其突出。研究指出，許多錯誤引用即使通過期刊同儕審查仍未被察覺，現有出版防護機制難以有效攔截。此現象對醫療 AI 與臨床研究領域具有特殊警示意義：若醫療決策支持系統或臨床指引的文獻基礎受到 AI 幻覺引用污染，將對證據品質與患者安全構成潛在風險。醫療機構在引用 AI 輔助撰寫的研究報告時，需建立更嚴格的文獻核實程序。",
+      "tags": [
+        "AI幻覺",
+        "科學誠信",
+        "LLM風險",
+        "醫療研究品質"
+      ],
+      "author": "未標示（Nature｜2026-12-23）",
+      "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+    },
+    {
+      "rank": 10,
+      "score": 6.5,
+      "title": "商研院攜手馬偕醫院，鎖定 AI 醫療與歐洲市場推動台灣醫療國際化",
+      "summary": "商業發展研究院與馬偕醫院簽署策略聯盟，宣布以 AI 醫療技術為核心，合力開拓歐洲市場商機，推動台灣醫療從臨床服務轉型為具國際競爭力的輸出產業。雙方計畫結合馬偕在臨床數據與醫療場域驗證上的優勢，以及商研院在市場分析與商業推廣上的能量，針對歐洲醫療 AI 法規環境（包含 EU AI Act 相關合規要求）進行布局。此聯盟代表台灣學術醫療機構積極尋求 AI 技術國際落地的新模式，對於有意評估台灣醫療 AI 競爭力或探索跨境合作機會的醫院體系具有參考意義，亦顯示台灣正逐步從 AI 技術採購方轉型為輸出方。",
+      "tags": [
+        "台灣醫療AI",
+        "國際市場",
+        "醫療輸出",
+        "歐洲市場"
+      ],
+      "author": "未標示（LIFE 生活網｜2026-12-23）",
+      "source_url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQQ3B1cmF4cEcteGpjWmFNNW54U3VwakFEWWNEZ0V4bV9EemMxZjU3cGsxUHJkT01JYVJRZmc0Sll5LWdPV3ZkSUpEZlNIQ3AwQjZWd3BkUHBObFZIY1hpMWN2SHZ0MWVySEg1OWVpTFFmN3BCZ2tjZ0NpZXl1ZWVyc0NNcTJuYUZRQk10bGhmS3hsOHRmbDJMa0JaVzF1SmtjRHFmZ0NZRzU5ZFFUNlJOaG1rYUhKb1N0RmxtOVdKUm1zZjRVTXVWNExtWHhDWWNvX1hHSEtLUDZZVHdOZW9ydThQU3o5WFhLRTRyeGc0OFJZa1dOX0ZueDdXZUZQOVV5dFNMZTdfa1M5eHloN0lFQ240YUJidDFSMGgzMXBGMWhuRXBjZVROWktZQWE0WFFReHNUQVhJelprZkdKeGJ1ZjdLMk9tcGFRRjJrbGhpdnlEaUhpZ1kwWTh0ZjRMVWN1ZThVYVRiaWZtck1aZUhUdEVUakhNWUkxbWlWcUhfV0NzTEcxZTk2YUV6Z3d0WmM?oc=5"
+    }
+  ]
+}
