@@ -1,0 +1,89 @@
+{
+  "date": "2026年12月28日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "AI加速精準腫瘤學發展，腫瘤專家展望2027年臨床試驗普及化",
+      "summary": "隨著人工智慧技術在基因體學、影像分析與生物標記辨識等領域的深度整合，精準腫瘤學正進入高速發展階段。多位腫瘤科專家預測，2027年將是AI輔助臨床試驗設計普及化的關鍵轉折點，AI工具有望大幅縮短患者篩選週期、優化試驗分組策略，並提升臨床試驗整體效率。報導指出，AI不僅能協助匹配患者與最適合的試驗方案，更可即時分析治療反應數據，動態調整研究方向。然而專家亦提醒，AI導入臨床試驗仍面臨資料標準化不足、跨院合作法規差異以及演算法可解釋性等挑戰。對醫院領導層而言，提前佈局AI輔助研究基礎設施、建立跨科別數據治理機制，將是把握這波精準醫療紅利的關鍵前提。",
+      "tags": [
+        "精準腫瘤學",
+        "臨床試驗",
+        "AI研究應用",
+        "醫療AI趨勢"
+      ],
+      "author": "未標示（LIFE 生活網｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOYUtZLXhBcFhFSGREaFkyc0pQZUREcldpc3JVS05uYmE2eS1zaFl4QllFNFVvLTdwTTFZSF9hVHlMTW53WGpZX3ctSkRKRG5oMUJRNk9peTRQOHROMU9Wd19leWl6Q09FX1VYZ0VSdmhxcVVqWUpTUkFCSU1ndXF2NUlGclVBS0RUOERHdmFCMXZxa3dqNW55Um9JQ1N0YTJZc0lzXzZpYTRjcEF4cmFYWXEtZkRXWjR5NzR5N0sxYlpLYm1iQ09pQ2djQVFUNkFYR1NMaWtjbmVsUlJ2NXpSbGYyX09iU3pjVlJoQmlQY2lYWFB2aC00eEtvYVhPZVZMei1qREYtMGszRl8zRXpqdzN1RFZwTHJ6QjV4dDladDVmWVYxNS1GSUxxZUw1dmptVlpJWW5aX0o1TjlUNldhN2ZIU3loT25VSkdxdWZRN2RJX2RodzRKZUFwbmhxXzBMMXppSw"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "Dartmouth Health放射科導入AI校對工具，提升報告品質與安全性",
+      "summary": "美國Dartmouth Health宣布為放射科醫師配備AI輔助校對系統，該工具能在報告定稿前自動偵測潛在錯誤、遺漏發現或措辭歧義，扮演「AI審稿人」角色。系統設計上強調不取代醫師判斷，而是提供即時的二次確認機制，尤其針對複雜多部位掃描報告，可有效降低因疲勞或工作量過載導致的報告疏失。Dartmouth的導入經驗顯示，AI校對工具可在不改變現有工作流程前提下無縫整合，放射科醫師對工具的接受度優於預期。此舉呼應了近年放射科界對AI應用應聚焦「輔助」而非「取代」的共識，對正在評估放射AI導入路徑的醫院資訊團隊與科主任具有高度參考價值。",
+      "tags": [
+        "放射科AI",
+        "報告品質管理",
+        "臨床輔助工具",
+        "醫療AI導入"
+      ],
+      "author": "未標示（Valley News｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84bktRUXZuNmpuNlFvWDZacVM1aVZYV2FPMldmWE5qeWZlOGYyVjVqeVN4dmlMbnZ3T01fZ3FRMk5SZTl2SVF2MEdZUTFyN2VsWWlMdGtERzU0VW9BOG1md3JKWmtqQS1JeS1UVnZRZzluSWVmQkdJ"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "醫院整合AI提升放射判讀與急診效率，隱私保護成首要挑戰",
+      "summary": "加拿大CBC深度報導多家醫院在導入AI工具過程中如何同步兼顧效率提升與患者隱私保護的實務經驗。報導聚焦兩大應用場景：一是放射科AI輔助影像判讀，協助醫師快速辨識異常，縮短報告等待時間；二是急診候診預測系統，透過即時資料分析動態調配人力與床位。多家醫院受訪表示，AI工具確實帶來可量化的流程改善，但在資料蒐集、模型訓練與系統維運過程中，如何符合隱私法規、取得患者知情同意，以及避免演算法偏見，仍是尚待解決的核心問題。報導也指出，醫院在快速部署AI的同時，需建立完善的資料治理框架與透明的患者溝通機制。",
+      "tags": [
+        "放射科AI",
+        "急診效率",
+        "資料隱私",
+        "AI治理"
+      ],
+      "author": "未標示（CBC｜2026-12-27）",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGpYVldNaXRTV05HQllvWGd6MW5ZM0FUWk5abU1iMDBvRmZNWXJveVc4ZzJkaW9OVVN5YmhJM1JDcTNFeDlaSFE3OUkxTm1NcWJha2lua3J0RzZMSzFIRWgtendzVkZVb1dKMVdzaE1rbzR4R3pPOWM3MlJVcVQyM2tOd1pHNjd0OGNabXRR"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "Palantir醫院AI排班工具與護理師超時工作率上升6.5%關聯性受調查",
+      "summary": "最新報導指出，Palantir為醫院開發的AI排班管理工具被發現與護理師每週工作逾80小時比例上升6.5%存在統計相關性。研究人員分析多家導入該系統的醫院人事數據後發現，AI在優化病床使用率與人力覆蓋率的同時，可能系統性地忽略了護理師的疲勞累積與職業健康考量。批評者認為，此工具過度追求資源效率最大化，卻未將人員身心健康納入優化目標。Palantir方面尚未正式回應此一關聯性數據。此事件再度引發醫療界對AI排班系統設計原則的討論，強調演算法目標函數必須同時納入患者安全與員工福祉兩項核心指標，對評估導入類似工具的醫院管理層具有重要警示意義。",
+      "tags": [
+        "AI排班系統",
+        "護理師勞動權益",
+        "Palantir",
+        "醫療人力管理"
+      ],
+      "author": "未標示（TechTimes UK｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94eHZoZ25qSXpKQ1dxNU1JSnEzNkx1VXZZVGx4YWFGQUhTZmRJM20yUVVSVnNlTVhKTHJiSktKWXhpbGRISDE3Z1hDeUM4azRvaWhmcWI4bDV0N0g5UUhYNTVTMWxPSmdDNDlZSEpfMXVHYTduTERDeldSZm5RQQ"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "放射科AI革命的真正核心：教育、成熟資料與知情同意，而非搶奪工作",
+      "summary": "澳洲Croakey Health Media刊出深度分析，探討放射科AI浪潮的本質與正確推進路徑。文章指出，目前業界對AI取代放射科醫師的憂慮過度渲染，真正決定AI導入成效的關鍵因素包含四大面向：一是持續性教育訓練，確保放射師理解AI工具的能力邊界；二是成熟高品質的訓練數據，避免演算法偏差；三是完善的護欄機制，防止AI在臨床上過度自主；四是患者知情同意的倫理基礎。作者強調，沒有這四項前提，再先進的AI影像分析工具都難以在臨床場域安全落地。此觀點為醫院在規劃放射AI導入策略時，提供了超越技術層面的全方位評估框架。",
+      "tags": [
+        "放射科AI",
+        "AI倫理",
+        "資料治理",
+        "臨床教育"
+      ],
+      "author": "未標示（Croakey Health Media｜2026-12-27）",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd2xsR0tYeUswdm14czJQX0FVNnhsM0RxWGk3VHhxRjg5REk2d3gzY2g4RzV3eG05dUs4WGpnLTFaeEpEcW1yX2FEenZOa2tVWTZia2xBQjJKVGVrUWxVRklRdmZYTEdtMEZfOV84T01TWjNrYlpMb0hteWhuZ1ZiM3V4LU5wYmpWcWhoQ2twejNnYmc2aTA1aHZ2TUFhcnF4RGFZd1VKOTZ4eUE1ZURzWGUzOGlRclh2elhVVFh3"
+    },
+    {
+      "rank": 6,
+      "score": 6.5,
+      "title": "英矽智慧押注中國臨床資源，力拚AI新藥開發進程加速",
+      "summary": "AI驅動製藥公司英矽智慧（Insilico Medicine）宣布將深化對中國臨床試驗資源的戰略佈局，藉助中國龐大的患者基數與相對靈活的臨床試驗審批流程，加速其AI設計新藥的臨床驗證時程。英矽智慧已有多項AI生成候選藥物進入臨床階段，此次策略調整旨在縮短從分子設計到概念驗證的週期。報導指出，AI新藥開發雖在演算法端快速演進，但臨床試驗執行仍是最大瓶頸，大規模、多樣化的患者樣本是突破關鍵。此舉也引發國際藥界對AI製藥全球化競爭格局的關注，尤其是在中美科技博弈背景下，中國臨床資源的戰略價值正受到更多關注。",
+      "tags": [
+        "AI新藥開發",
+        "英矽智慧",
+        "臨床試驗",
+        "精準醫療"
+      ],
+      "author": "未標示（LIFE 生活網｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPaFFQT0hLbmo4TGVJa1BMUHBnXzQ1d1hpa2NYeUZ2QzhCR0NJd09tSzdUbGNMMTdZNTRCTFBpa1pULWR3SVhFclJEejJtZ0k3a0FCY0JPRnBmZ0RHbTcyODdlSUJuSDRqNkhFNGpqek9LbENiSzc4S3RxTFk2VVpnYmQ1S2dXMWxYeXFPUWxsNkdqVkFLSXB4Y3FMTmRUcldHWWtnUTJxVWM3SnpVb0E3STZQTTUxTVlGUzR5NEpCSXdVbHJCXzNDemZGbUozYVdtNENWZlBmRUJ3WHNZdVBLbjFyT09ocTJGNXM3OF9wN0FjV0g2ZU03azFTb0NyWldNM3kzTGVtdHdsdEdJZER4ZFp5LXpBY1R3OUhIdm1JbHc4NmJLbFRJbkphXy1ORUJDLW81SkNqb29kVmRLaklQdGhTNlI2WnFjamQyNFd4YmwtR00"
+    }
+  ]
+}
