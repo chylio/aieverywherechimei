@@ -1,0 +1,103 @@
+{
+  "date": "2026年12月29日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "FDA 2027年1月將審議乳癌篩檢 AI 自主判讀，無需醫師介入的里程碑決策即將到來",
+      "summary": "美國 FDA 預計於 2027 年 1 月召開審議會議，討論乳癌篩檢 AI 系統是否可在無需放射科醫師判讀的情況下直接出具報告。此舉若通過，將成為醫療 AI 監管史上重要轉折點，意味著 AI 可在特定臨床情境下取代傳統人工判讀流程。目前市場上已有多款乳房 X 光 AI 輔助工具獲 FDA 許可，但皆定位為「輔助」而非「取代」醫師判讀。此次審議將評估自主判讀 AI 的準確率、族群公平性與臨床安全標準。若獲批准，將對放射科工作模式、醫療責任歸屬、及 AI 給付政策產生深遠影響。台灣醫療機構及衛福部應密切關注 FDA 審議結果，以作為未來本土醫療 AI 監管框架的重要參考依據。",
+      "tags": [
+        "FDA審議",
+        "乳癌篩檢",
+        "放射科AI",
+        "自主判讀"
+      ],
+      "author": "未標示（iThome｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SRWN6VEZZU0ctNWJ0OTBicFJ5TWk2TEEteHJQZWwxVEdCenk0SFJiT2pPZmVabS01WVFqTVcteTdWb0NvNWdlUlQ4b3JGZw?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "FDA 已核准逾 1,700 款 AI 醫療設備，癌症追蹤與影像判讀成最大應用領域",
+      "summary": "根據最新統計，美國 FDA 迄今已核准超過 1,700 款 AI 輔助醫療設備，涵蓋癌症追蹤、醫學影像判讀、病理分析等多個臨床領域，顯示 AI 醫療工具在法規層面已進入規模化發展階段。其中癌症相關 AI 應用成長最為顯著，包括肺癌、大腸癌、乳癌的早期偵測與病程追蹤工具。FDA 的大規模核准反映出監管機構對 AI 輔助診斷安全性的信心逐步提升，同時也對廠商提出更嚴格的上市後監測要求。此一趨勢對台灣醫療機構具有重要參考價值，既代表可引進更多成熟 AI 工具，也意味著建立本土臨床評估與監管標準的迫切性日益提高。",
+      "tags": [
+        "FDA核准",
+        "AI醫療設備",
+        "癌症AI",
+        "醫療監管"
+      ],
+      "author": "未標示（LIFE 生活網｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPYTN1eXl6dXc1b0UyY1JOenp1V3ZoVmkza1NKRlF0aUZTcWROOERTeXl6OTloZmtFTlR6OWxiSmI4WmlySHZjUloxZUszcTR6Q2pNTE1mYTB4NUMxeU00XzZRTTdkd3o1bmlZWmNDQjU0TWZidEhwNWtibVJTaW9rYzhGclRkaGhKQ3B4M2pHVVVYNzlWMWZhbFh6b0hoRjRfclhwcDctQS1lSmV4U2h0SHFlaUVQU2xmRFp6OWhmZk52eTUxSlBYMTNYNVNWR05uMS1FRXpGX1pyVHVsckdaYlBxNUtGOW9BalIzbk8zTk91WnNTa2N6Z3gzOUIxVFgyclhYVzhvbTdpa2RldU93dlo2OHI0dmlscWZoNnZFYTVEZXBWX2xKSXBKZFA?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "2027 醫療 AI 與自動化預測：Health IT Today 彙整業界領袖最新展望",
+      "summary": "Healthcare IT Today 發布 2027 年醫療 AI 與自動化領域預測報告，彙整多位業界領袖與臨床資訊長的前瞻觀點。報告指出，AI 代理人（Agentic AI）將從試驗階段走向臨床工作流程整合，行政自動化（如排班、帳務、術前評估）將成為最先規模化的應用場景。與此同時，醫院對 AI 採購的評估標準將趨向標準化，要求廠商提供真實世界臨床效益數據而非僅憑模型準確率。資料治理與跨系統互通性仍是最大瓶頸。報告亦強調，2027 年將是醫療機構決定「哪些 AI 值得持續投資、哪些應汰除」的關鍵分水嶺年，建議醫療機構建立明確的 AI 績效評估機制以優化資源配置。",
+      "tags": [
+        "2027預測",
+        "醫療AI趨勢",
+        "AI代理人",
+        "數位轉型"
+      ],
+      "author": "未標示（Healthcare IT Today｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0Y1bVd0UmJJVzNEOFVJXzM5RDNEY3p5bHdmV3pvYVExYkhkR3JDaGhwZVMzclNEc0wzeEZsOWJXeVNHYnFZeXBiNXF4WjI4OXRLS19LSWs3aE1nREw5b3E0OWJpSGlJS2hfYkxTYzF6YmROcG5Ud3BLbU9lY2NtdlllR09scEw4aW44TXJwUEF3bWl1NWFhcU9wVjBXZzJJZnJj?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "醫療 AI 代理研究大多未追蹤患者實際結果，系統性回顧揭評估重大缺口",
+      "summary": "一項針對醫療 AI 代理人（Medical AI Agent）研究的系統性回顧發現，現有文獻中絕大多數研究僅評估模型本身的技術表現，極少追蹤患者的實際臨床結果，如再入院率、併發症或死亡率等指標。此一研究缺口意味著目前醫療機構在引進 AI 代理工具時，往往缺乏充分的真實世界效益證據作為決策依據。研究團隊呼籲學術界與產業界共同建立標準化的 AI 代理評估框架，要求所有醫療 AI 研究必須納入以患者為中心的結果指標。此發現對正在評估或已部署 AI 代理工具的醫院而言具有重要警示意義，提示應要求供應商提供長期追蹤數據，而非僅依賴短期模型準確率作為採購判斷依據。",
+      "tags": [
+        "AI代理",
+        "臨床結果追蹤",
+        "AI評估",
+        "實證醫學"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFFKWUt1U0RsZWdjNXZoaWpfeHpOblRVOTRocF9aN1VKeUhzVFpWcWJlUTlWWC10Z2lEc29kOVY4aVMzWFExTTdDUUFDNGs2b2RXUWxMVy1QTU1QTkVxMkE4QV8zdzR2bHo0ZVlGOEhNV1dKVHQwU3ROU2owRllTVW9nY19jYXpyeHp3bV83d2pNSGM3eUh3?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "醫療 AI 中人工監督最關鍵之處：MobiHealthNews 深度剖析（上集）",
+      "summary": "MobiHealthNews 發布深度分析文章，探討在醫療 AI 應用中，人工監督（human oversight）哪些環節最不可或缺。文章指出，高風險臨床決策場景（如緊急診斷、藥物劑量計算、手術規劃）中，AI 若缺乏即時人工覆核機制，將顯著提高醫療錯誤風險。研究者強調，AI 工具的「自信呈現」方式往往讓臨床人員誤以為輸出結果已經過充分驗證，進而降低質疑意願。文章建議醫院在部署 AI 系統時，須明確界定哪些決策點必須強制觸發人工審核，並將此納入臨床 AI 治理政策。此一議題對正在制定 AI 導入規範的醫療機構而言，具有直接的制度設計參考價值。",
+      "tags": [
+        "人工監督",
+        "AI治理",
+        "臨床安全",
+        "醫療AI政策"
+      ],
+      "author": "未標示（MobiHealthNews｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmZmYXZvYU50YUs1cHREYk9JRnhJbG5rWE9uTzBSUnE3WVNuN0RZOVYzZ3F2Q2c4akVJaEt2bWJMblBuQ0ZjUUNodmlvWnRHY1AzS2IzT085ZGZBUHZlRDg0NHZvY01wNVdMNmhsa014V2dqSndiaVVZRHUza0czR25LM014eE1SWjhHaS1JeU8yS3lScEE?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 6.5,
+      "title": "研究提出以單一問題量表評估醫療 AI 同理心，簡化臨床場景中的 AI 情感表現評量",
+      "summary": "一項新發表的研究論文提出以單一問題評量表（One-Question Rating）來衡量醫療 AI 系統的同理心表現，旨在解決現有多題量表在臨床場景中耗時繁複的問題。研究者認為，隨著 AI 聊天機器人越來越多地應用於患者諮詢、慢性病衛教及心理健康支持，AI 的情感回應品質日益受到重視，但缺乏簡易可行的評量工具。此一單題量表經初步驗證與多題量表結果具有高度相關性，有望成為臨床 AI 評估標準化工具的一部分。對醫院而言，此研究提示在採購或評估 AI 患者溝通工具時，同理心指標應納入標準評鑑項目，而非僅關注資訊準確率與回應速度等技術面指標。",
+      "tags": [
+        "AI同理心",
+        "患者溝通",
+        "AI評量工具",
+        "臨床AI評估"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-28）",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU1VEbU41VWNWYmFHMUlYTENfMEhicC1mNnJUNjVwQV9oM2ZqUjlsR2E0OHpTT0pfNzNWUlRMb1RZTkRJMk5nMG9TZDZTSWRvTmx3LS1mQXJja0xoVmJIZGFUY2oyWGFWN3BDSjFhVEFqd0J5QVNxQWNSQWsyM2RadjZuQzIxdXR6YW5CemFscw?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 6.0,
+      "title": "2027 年遠距醫療三大趨勢：保險給付政策、戒藥行銷轉型與 AI 角色深化",
+      "summary": "STAT News 分析 2027 年遠距醫療（Telehealth）領域三大值得關注的趨勢。首先，保險給付政策的不確定性仍是最大變數，尤其是新冠疫情後暫時延長的遠距給付規定能否永久化，影響數百萬患者就醫可近性。其次，以 GLP-1 減重藥物為核心的藥物行銷模式面臨監管壓力，遠距醫療平台需重新定位服務價值主張。第三，AI 在遠距醫療中的角色持續深化，包括症狀分診、問診輔助、用藥提醒及治療依從性追蹤等應用。報告指出，AI 與遠距醫療的結合有望降低基層醫療負擔，但須同步解決數位落差與資料隱私問題，以確保服務公平性與患者信任度。",
+      "tags": [
+        "遠距醫療",
+        "2027趨勢",
+        "醫療給付政策",
+        "AI輔助"
+      ],
+      "author": "未標示（STAT News｜2026-12-28）",
+      "source_url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss"
+    }
+  ]
+}
