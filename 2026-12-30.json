@@ -1,0 +1,117 @@
+{
+  "date": "2026年12月30日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.2,
+      "title": "2026年臨床AI研究年度回顧：STAT彙整專家票選最具影響力論文",
+      "summary": "STAT News邀集醫療AI領域專家，回顧2026年最重要的臨床AI研究成果，並請各專家說明入選理由。2026年被視為醫療AI研究爆發性成長的關鍵年份，大量研究成果從實驗室進入臨床驗證階段。受訪專家涵蓋放射科、病理科、急診醫學及醫療資訊等多個專科，所提名論文橫跨影像判讀、預測模型、自然語言處理與臨床決策支援等核心應用領域。這份年度整理不僅為臨床研究人員提供重要文獻索引，也讓醫院領導層得以一覽當前AI醫療研究的發展方向與證據強度，對於評估院內AI導入策略、規劃2027年研究重點具有高度參考價值。",
+      "tags": [
+        "臨床AI研究",
+        "年度回顧",
+        "實證醫學",
+        "醫療AI趨勢"
+      ],
+      "author": "未標示（STAT News｜2026-12-29）",
+      "source_url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss"
+    },
+    {
+      "rank": 2,
+      "score": 8.8,
+      "title": "台灣衛福部推FHIR OS跨院病歷互通，擴大適用至區域醫院",
+      "summary": "衛福部正式發布FHIR OS（Fast Healthcare Interoperability Resources作業系統）跨院病歷互通機制，並宣布將適用範圍從原先的醫學中心擴大至區域醫院。此舉被視為台灣醫療數位化基礎建設的重要里程碑，有助於打通不同醫院間的電子病歷交換瓶頸，為AI模型跨院訓練與驗證提供資料流通基礎。業界人士指出，過去台灣逾百個醫療AI因資料格式不相容而無法跨院應用，FHIR標準的強制推廣將大幅降低此類障礙。對奇美醫療體系等多院區機構而言，此政策攸關未來院際資料共享及聯合AI研發的可行性，值得資訊部門密切關注後續實施細則與時程。",
+      "tags": [
+        "FHIR",
+        "病歷互通",
+        "衛福部政策",
+        "醫療數位化"
+      ],
+      "author": "未標示（CIO Taiwan｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ONlFBcS1VdFM4dzlnNDhMVXk3Q3d2TlhUY29OUFNiNVo4UjJYRlF2VF9NWFlCT1R0Q2tFbFVFZ1pJeGVR?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.5,
+      "title": "台灣醫療AI互通關鍵揭密：李建璋指出須先補FHIR標準才能建AI工具",
+      "summary": "台灣急診醫學重量級學者李建璋在專訪中指出，三年前台灣已有逾百個醫療AI模型完成開發，卻因缺乏資料互通標準而無法跨院部署或商業化。他強調，FHIR（Fast Healthcare Interoperability Resources）標準是醫療AI走出院門的核心前提，唯有先建立統一的資料交換規範，才能有效構建可移植、可驗證的臨床AI工具。此番論述呼應衛福部近期擴大推動FHIR OS的政策方向，同時也對醫院資訊部門發出警示：在規劃AI平台時，資料標準化應優先於工具建置。對正推動數位轉型的醫療機構而言，此觀點具有直接的策略指導意義。",
+      "tags": [
+        "FHIR",
+        "醫療AI互通",
+        "資料標準化",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（環球生技月刊｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TZlZ0X3RYQTRvVmFjUUdKc0hFR29QRHU0OXVGYktNYTVZQmM4YmdzbllCZUtJWk9xekM4SFc2WlRUeVdTQnp0Yjd2a0FhQU5zQ25YY2Z0SjF5bDlNUENLRDFqSmhCV2J1Q29EMktvc081N2I1Z1E?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 8.2,
+      "title": "AI病理模型多管齊下展現潛力，系統回顧揭婦科癌症診斷新進展",
+      "summary": "一項發表於Bioengineer.org的系統性回顧研究指出，多款AI模型在婦科癌症病理判讀領域展現出顯著潛力，涵蓋子宮頸癌、子宮內膜癌與卵巢癌等多個癌種。研究彙整近年已發表的AI病理學應用成果，分析模型在腫瘤分類、分期預測與生物標記識別等任務上的表現。結果顯示，深度學習模型在部分任務中已達到接近病理科醫師的判讀準確率，且在處理大量切片影像時具有明顯效率優勢。研究團隊同時指出，現有模型多缺乏多族裔訓練資料，外部驗證數量不足，臨床落地仍需謹慎評估。此回顧對婦產科及病理科導入AI輔助診斷工具具有重要參考價值。",
+      "tags": [
+        "AI病理",
+        "婦科癌症",
+        "深度學習",
+        "臨床AI驗證"
+      ],
+      "author": "未標示（Bioengineer.org｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzBmZldnaF9BemlzNEk3RS05Mk16U1Z3cjhnT0wtMy1YN3FKWGs4U3lRcHIzR1lIaXM2YjVRQXpjendfcnAxcUUxOE5RMEZUNndZeFhSQ19sTDA2R01tYjVMMnlxUFNId2FjdU9lSnRVSFE1eDQyVktocndBZ0Vra1Q5QVQ3U2RIejJsbUNkNkQyVkZCeVotRXFVSmw?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 8.0,
+      "title": "醫療資安進入AI攻防時代，衛福部指引：診所遭駭第一時間應斷網不關機",
+      "summary": "隨著AI強化型網路攻擊日益頻繁，台灣衛福部針對醫療院所發布最新資安應變指引，明確要求診所等醫療機構在遭受駭客入侵時，第一步應立即斷開網路連線而非直接關機，以防止勒索軟體在關機過程中完成加密程序或覆蓋備份資料。此指引背景是近期國內外多起醫療機構遭AI輔助攻擊事件，攻擊者利用AI自動化工具大規模掃描醫療系統漏洞並發動精準滲透。衛福部同時呼籲各院所強化端點防護與離線備份機制。對醫院資訊安全主管而言，此官方指引具有即時的操作指導意義，建議結合內部資安演練與員工教育訓練同步推進。",
+      "tags": [
+        "醫療資安",
+        "AI網路攻擊",
+        "衛福部指引",
+        "資安應變"
+      ],
+      "author": "未標示（UDN｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEV1B5azBRaE5VSU9wc2xrelBuSHVCR0xmcWdfRUlyWXBUT3IzODZBbnc5VVFSM0k1UmRtdVpWOVU0eUxCcE1jY0k5dUFsSHBF0gFWQVVfeXFMTm1RdEpINjJfTUxGOVppWV9mamh0Z1VKd2VueWE0Y05XdWdtaDVEWVdhaXZjM2dQekYySlF6eTh1VWdDcVBaYWlHeGdMdzBGcUVaOEdlMFE?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.8,
+      "title": "AI乳癌篩檢病理模型可提升風險預測精準度，MedPage Today最新研究解析",
+      "summary": "MedPage Today報導一項新研究，探討以AI為基礎的病理影像分析是否能改善乳癌風險預測的準確性。研究團隊利用深度學習模型分析乳腺組織病理切片，從影像特徵中萃取傳統病理評估難以量化的細微風險訊號，結果顯示AI輔助預測模型在識別高風險患者方面較傳統臨床因子具有更高敏感度。研究指出，此類工具若能整合至常規乳癌篩檢流程，有望協助臨床醫師更精準地分層管理患者，減少不必要的過度診斷或漏診。目前模型尚處於驗證階段，研究者呼籲進行更大規模的前瞻性臨床試驗以確認其實際效益，並評估不同族裔及年齡層的適用性。",
+      "tags": [
+        "AI乳癌篩檢",
+        "病理影像分析",
+        "風險預測",
+        "癌症早期偵測"
+      ],
+      "author": "未標示（MedPage Today｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDlWTDRUVFhLRENWSUxwUlRFcXo5NC1yZTJUa1dDbHlqaGw0QTN5eWthUFdPWG00RE00Nk1IQTJ0Nm53azlVdXgzWGVud1BGdHNlUXpkeGRGaUVqd0JVcncwUzRpN0NHQ2ljYUhta0RUVWYtWEUzdjQxTmR1UXEwVFpHNDg?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.5,
+      "title": "亞馬遜醫療AI遭揭系統漏洞，近60項工具配置一度外洩",
+      "summary": "據台灣商傳媒報導，亞馬遜旗下醫療AI服務平台遭資安研究人員揭露存在系統漏洞，事件發生期間近60項內部工具的配置資訊一度暴露於外部可存取的環境中，所涉內容包含API端點設定、工具功能描述及部分系統架構資訊。此次漏洞雖未直接涉及患者個資，但所洩露的工具配置細節可能使惡意行為者更容易針對系統弱點發動精準攻擊。事件引發醫療AI供應商在雲端架構安全管理上的廣泛關注，也再次凸顯醫療機構採購AI服務時應嚴格要求供應商提供完整安全稽核報告與資料保護承諾。亞馬遜已確認問題並啟動修補程序。",
+      "tags": [
+        "醫療AI資安",
+        "系統漏洞",
+        "雲端安全",
+        "供應商風險"
+      ],
+      "author": "未標示（商傳媒 SUN MEDIA｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPeTk3YlZQM1VYT1JGWEFQRUhzQjhLclNkOUR2ZEFGSXd5WG9lb3A2LS1keUVpT3dFMk5naHlpMGJ2YmFUbUpUZ21peUMxelZocHo2WDBJSG1FUVFBT1hEenJmOFBoTXZybngtdGdWM2Fod09YRkt4bVhQczAxc3JPcnE1RlpvMllsY0hsVlVzZXR3OU1BWlJKQ2FpVDgzVldfQXhGaU5KRHdVQk5hdjNhQWVkOE1URWlfNW5uNjdwWFdBMGZWZkpndHlYdTJENzVSNXg1ZVVlY1dsQlV1NTZ0bl9qQTJ1S04ySEtkRmNiei03OThuaEJYZ1diMmdxbWFqai1ZMEozYWR0Q3dLaGRxYW1CazM3ZV9EVGpHM09xM1dNWmUxczBaRlNpcDRqdUJOd3lHelJ0cTdvYU9lcmVwZnlNbHIzTVM4amRLcFhBN0tGU18ycXBVTTU4b1ZvR1g4dUkxTUs2Z2N4dDc3?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 7.2,
+      "title": "台灣與斯洛伐克攜手推動AI醫療跨國臨床研究與模型驗證合作",
+      "summary": "東海大學、國家衛生研究院與斯洛伐克代表團就AI醫療合作達成共識，雙方將共同推動跨國臨床研究與AI模型驗證計畫。台方代表翁紹仁與司徒惠康強調，跨國模型驗證不僅有助於提升AI系統在不同族裔與醫療環境下的泛化能力，也能為台灣醫療AI產品進軍歐洲市場鋪路。斯洛伐克身為歐盟成員國，其臨床驗證資料具有進入歐盟醫療AI監管框架的戰略價值。此合作模式亦符合近年國際間對AI醫療設備跨境驗證的監管趨勢，對台灣醫療AI廠商與學研機構而言，提供了拓展國際合作網絡的具體範本。",
+      "tags": [
+        "跨國AI合作",
+        "模型驗證",
+        "台灣醫療AI",
+        "國際法規"
+      ],
+      "author": "未標示（PChome Online新聞｜2026-12-29）",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXJoS3NXZm9zTkl5VU95U1hVSG9xeEJUaEl3VGgwbmI0ZGpRV1k1RFh4WVp3bF9feFM2czlzOHZDU2F6el9sMzUyWHhMcXhxU3dJYUNHcEpnTUVSeGxLcWNESE9zNHJKNTZRZHZSOG5nSzdvNW1jT3NVM3hyQjZHcVBxVU0?oc=5"
+    }
+  ]
+}
