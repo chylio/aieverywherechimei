@@ -1,0 +1,117 @@
+{
+  "date": "2026年12月31日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 9.0,
+      "title": "防範AI代理失控暴走：醫療器材工程師導入垂直切片劃定安全邊界",
+      "summary": "隨著AI代理（AI Agent）技術快速滲透醫療器材開發領域，自主執行任務的AI系統一旦失控，可能對患者安全造成嚴重威脅。台灣醫療器材工程師社群正積極採用「垂直切片（Vertical Slice）」架構設計方法，透過將AI代理的執行範圍嚴格切割為獨立功能單元，明確劃定每個代理模組的操作邊界，防止跨域自主行為失控蔓延。此方法能在AI系統設計初期即嵌入安全護欄，確保每一切片僅在授權範圍內運作，異常時可快速隔離而不影響整體系統。此議題對醫院資訊部與負責導入AI決策輔助工具的臨床工程團隊尤具參考價值，尤其在自主排程、藥物劑量計算或影像判讀代理的部署上，安全邊界設計已成為法規合規與風險管控的核心要素。",
+      "tags": [
+        "AI代理安全",
+        "醫療器材",
+        "系統設計",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（商傳媒 - SUN MEDIA｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQTTJNYXpISGMzQVRRcXNhQ0ltMktnV0dnRUdsdC1teVloel9aWEZqX0M5U3pXS2RhTGNnR0V6SDJiXzZxUHk0bXVCQmhfVHNYMi14Q1NBY0ZuREl4M29lYkNWeEh5Rl8zVkZ1bWxkRG5ienhtbXlpcHM0d2E5MmMxcjZjYUExZFZSQ2d6R1dXMU9TVzdMT2dxc1d0d3ZNeklHZXgxMmRBNlo4SjdvYlVlTVBSUTdySnFHMWNRM1huY3JTeW1SUHpyRk9mdU4zM1c2UTY3VnpqcnBNTWFNXzVGTHVjWk41SDJJS29oQzdYSHc3T29PZjdJUmY5TXBsaHp2R0o4bHN1ODNULU5uekRtdzRDM3MzZEdmTVlkN2xnR0IxSjY0alpMSDVwb2lkT3l3UExiVms4RU5NTl9jR1U0SldKMVExLXV4RFdzZEN1NTd6M0FGbXpsNGJWT0lEZWl1Q0pnZURHbmFzT3RDR3NiOWxrOEREMXBkT0ktQ0t0allnNjRobGlpM2ZmVHJjSVdhT3pKZ241MTB0bXR3T0FVOFpWQy1taUhrSWFBeFRB?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.5,
+      "title": "智慧用藥管理導入AI預測模型，患者規律服藥率最高提升四成",
+      "summary": "台灣最新報導指出，智慧用藥管理系統整合AI預測模型後，患者規律服藥率最高可提升達40%。該系統透過分析患者用藥行為、疾病特性與生活型態等多維度資料，主動預測高風險不服藥患者並觸發介入機制，包含智慧提醒、藥師諮詢排程與家屬通知等。此技術對慢性病管理尤具價值，可顯著改善高血壓、糖尿病、精神科等長期用藥遵從性問題，並有助於降低因服藥中斷引發的再入院率與急診使用頻率。對醫院藥事部門與慢性病照護中心而言，AI預測模型的導入不僅強化照護品質，亦可作為價值導向醫療（Value-Based Care）的量化績效依據，具備擴大整合至電子病歷與智慧醫療平台的潛力。",
+      "tags": [
+        "智慧用藥",
+        "AI預測模型",
+        "慢性病管理",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（商傳媒 - SUN MEDIA｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSUZCN3lHTU01VFF6ZU54YmRQV2QtTHpja1NCUzdydUpSb3JlMmtxZmNtT1lkWi1ITVg1UEFNY0VCdm9fQkVSSk1ySHJQMWhPbXRlSExQQnMtLU5Jb0UwWVByVG5xQ281ZVpGNHZLN1lIc2c0MFd1R0FyTlhfV2tsb29UZndqV25DTUh0V3dIOGJtMC1kd1Y2U1UxQkk4VVRJWGJMc2V0dGN2WGpvWUs4eFNwZml0YkMyb0hpRXlTZ1FhRVFKM09ueXlIWXBUVlY4dU5HcXk1Wk41ZEl6OHlOYWNENFlaNmhBY0hFMExoU1lXSlhOa1V0TUVtUVdwQUdfcEF0dUdlT3ZySjJ0LTdmbzJ5cGZCUkhBR054NWZFbHpEeTlqZk4zMzBUR3NJc1BTaGJ0UGthSXgtTDFfZjhub0IzNHVTNHZFVXZlRTlTOW9IMUJ2N0l2aks1NEZQbWZ2ZEc1RVpVNWNSYnd1NGJpNG5YSHB1dnFIQ0dOakRDVnFPdlNEdlA5bEhHWnBfQVFR?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 8.0,
+      "title": "醫療AI給付制度應納入導入成本與臨床實證，專家呼籲健保定價改革",
+      "summary": "韓國《健康朝鮮》報導，多位醫療AI產業專家指出，現行醫療AI給付框架未能充分反映實際導入成本與臨床驗證所需投入，導致醫院在採購與部署AI解決方案時面臨財務壓力。專家強調，給付標準應同時考量AI系統的初始建置費用、持續維運與模型更新成本，並要求廠商提供具臨床意義的真實世界證據（Real-World Evidence）作為定價依據。此議題在台灣同樣高度相關，健保給付政策是否能跟上AI醫材快速迭代的腳步，直接影響醫院評估AI導入的投資報酬率。對醫院財務長、採購委員會及主導數位轉型的資訊長而言，建立AI成本效益評估架構已成迫切需求，亦是引導廠商提供充分臨床證據的政策槓桿。",
+      "tags": [
+        "醫療AI給付",
+        "健保政策",
+        "臨床實證",
+        "成本效益"
+      ],
+      "author": "未標示（헬스조선｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTmFyWnVfTlpGelFpbFZBUXVOb1hZbmtFTEVYVnV0MW1GNkxieXpIcnJHbVN3UjVqWUNQbnpvaHAxYzVCZGlkYUNNNW1IOXJPWVZSenJZd0VfY19yOW8wUURzaHFoSTBGN3BSRHk0dWRuM0k1ejRNY0F3Q1RBdUlnNnJGdlZ2dTZnbFE?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "醫療AI導入須在速度與安全之間取得平衡，Healthcare IT News深度分析",
+      "summary": "Healthcare IT News發表深度分析，探討醫療機構在加速AI落地部署時所面臨的速度與安全性兩難困境。文章指出，在競爭壓力與效率期待驅使下，部分醫院傾向縮短AI系統驗證流程，但倉促導入可能引發診斷錯誤、工作流程中斷或演算法偏差等風險。作者建議醫院採用分階段試點策略，建立持續監測機制以追蹤AI工具上線後的實際績效，並確保臨床人員在導入前後皆具備足夠的AI素養與操作培訓。此外，治理結構的完善——包含跨部門AI委員會與明確的問責制度——被視為平衡創新速度與患者安全的關鍵。此分析對正在規劃或推動AI試行計畫的醫院領導層及臨床資訊主任具有直接參考價值。",
+      "tags": [
+        "AI導入策略",
+        "患者安全",
+        "醫院治理",
+        "醫療資訊"
+      ],
+      "author": "未標示（Healthcare IT News｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPak5rcEJHWEJXdE9qVWJKb1hJZXVGcjdJeHF1WE5TbDVWVlVydFAwdXU3ZHFtRk9xYmlSX0tpNGZzSlItaHo2OFRaSGtiT1pDdlE3TGw0NTFUS2o3dlQwbTJnQWV6a3NGM2lzR0tVQVNUYVR3Ry14TTJERzZEdWQ3R2ZZa1ZLcVg3ck5wT1NZbHE0eEQt?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.5,
+      "title": "台灣電子大廠佈局醫療AI：緯創、英業達、仁寶、廣達2026年搶攻商機全盤點",
+      "summary": "《環球生技月刊》彙整2026年台灣四大電子代工廠商——緯創、英業達、仁寶、廣達——跨足醫療AI領域的具體動作。各大廠商分別從智慧醫療硬體、雲端醫療平台、AI影像分析與穿戴式裝置等不同切入點，積極搶進醫療AI市場。廣達持續深化與醫療機構的合作，英業達則著力於智慧病房解決方案，緯創與仁寶則分別投資醫療器材與遠距照護新創。報導指出，台灣電子業在製造優勢與AI算力整合上具備獨特競爭力，有望在全球醫療AI供應鏈中佔據關鍵位置。此趨勢對醫院採購策略與本土AI醫療生態系發展具有重要參考意義，也顯示台灣產學醫合作模式正加速成形。",
+      "tags": [
+        "台灣醫療AI",
+        "電子業跨界",
+        "智慧醫療",
+        "產業趨勢"
+      ],
+      "author": "未標示（環球生技月刊｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJaWxnODl3SEUxNWRBYU5NNkxBX3hGUUUyU1BjT3c2aDRDSzVOWFU1Z1h6OEp6bnV2M19UNTFjcm1keG92clhDX0xGSnJQT0FjX2xzUlBOTzFmMGIteUM4bE5GbDRBLWZ3?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "AI防院內感染、罕病癲癇找到用藥新方向，醫療研發獲台灣國家新創獎肯定",
+      "summary": "台灣《自由健康網》報導，多個醫療AI研發團隊在2026年國家新創獎中獲獎，其中包含運用AI模型預測與防範院內感染風險的系統，以及針對罕見疾病癲癇患者透過AI分析基因與臨床資料、提出個人化用藥建議的創新方案。院內感染防控系統透過即時監測患者生命徵象與環境資料，自動識別高感染風險事件並提醒醫護人員介入，有望降低加護病房與術後照護病區的感染率。罕病癲癇用藥AI則協助醫師在藥物選擇上突破傳統試誤框架，縮短患者找到有效療法的時間。這些本土創新案例顯示台灣在臨床應用型醫療AI的研發能量持續提升，對奇美醫療體系評估AI導入場景具有在地參考價值。",
+      "tags": [
+        "院內感染防控",
+        "罕見疾病",
+        "國家新創獎",
+        "台灣醫療AI"
+      ],
+      "author": "未標示（自由健康網｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UZW9mM3ZIWkJyQ3piZEEwanJsLXNSZ2ZkMDZTaXZhZ3VGa0lrdF9KMi1COTlIcXBFSHN2ZU9JYXdOTkRoX2R0c3ByRnBpeWJQd3Yyb0ZzWmt3cEtVZnM2eWxZa1I?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 7.0,
+      "title": "輝達（NVIDIA）聯手以色列建立醫療AI實驗室，引進超級運算系統",
+      "summary": "輝達（NVIDIA）宣布與以色列醫療機構合作，共同建立專注於醫療AI研發的實驗室，並導入超級運算系統以支援大規模醫學影像分析、基因組學運算與新藥開發等應用。此合作標誌著全球頂尖AI算力廠商持續深化醫療垂直領域佈局，以色列憑藉其強大的生醫研究基礎成為重要合作據點。實驗室預計將聚焦於開發具主權性質的本地醫療AI模型，減少對境外雲端服務的依賴，同時確保患者資料符合當地隱私法規。此案例對台灣醫療AI發展具有借鏡意義，呈現算力基礎建設與醫療機構深度合作的可行模式，亦反映全球主要AI廠商爭相在醫療領域建立示範場域的戰略趨勢。",
+      "tags": [
+        "NVIDIA",
+        "醫療AI實驗室",
+        "超級運算",
+        "國際合作"
+      ],
+      "author": "未標示（商傳媒 - SUN MEDIA｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPQVd4a0pSSjJ1YTRTMkV6THBtc19iNUcweWJqNWZjUGxMSlpTMHN3RDFNZTBadzZaRmNwTEpYTjlKeXJSNUJSeUxiWVBjLTZXQzAxQUxPLUJ5SHdjTURHS2FTSW9oZjFWM09lOWstZ2dzalpQNHA5TldkdUVzYkpIRTJPX0IzUlljNkRSS2xPVk1mZHRSTTNZSjJ3YjItZGl4NHhsSHlvbE5XYVV4eGR1RFVhSVk3NTJueHhjZEtiaGRPWmxPUUZ6VThBRW5rSmhtZUd2VHl4Nm0yengzN1JacEdtbFBqcGlnRXJRY1d0elpMRG5ralA3NVJNYWJjTGh4ZFNnbDZPNXhvQUczVDVWcXVBUGgtR1E4dncxZ25oZ3ZhclZyS3hla0Nha0tnNHJHT0dLVUhqaVBJd1l0SXFZNUFSbVllTlo1WUM1Ylpmb3o3UU1hTHlaUF85eUl5dTlLQ1ROX25udVJrakdGNkRrU2NR?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "醫院藥局主管：多數人預期AI與人力倦怠將在2031年前改變藥事照護，但醫療體系尚未準備好",
+      "summary": "《Medical Daily》引述最新調查報告指出，大多數醫院藥局主管預期人工智慧與人力倦怠問題將在2031年前對藥事照護產生重大變革，然而僅少數受訪者認為所在醫療體系已做好充分準備。調查顯示，藥師普遍面臨繁瑣的行政作業與手動核藥流程，對AI輔助工具的期待聚焦於自動化藥物交互作用審查、智慧補貨管理與臨床決策支援等面向。然而，資料整合困難、IT資源不足及法規合規挑戰，使得AI實際落地進展緩慢。此調查結果對醫院藥事部門規劃中長期人力與科技佈局具有直接參考價值，也凸顯醫院領導層在AI整備度評估與資源優先配置上須及早因應。",
+      "tags": [
+        "醫院藥局",
+        "AI整備度",
+        "藥事照護",
+        "人力倦怠"
+      ],
+      "author": "未標示（Medical Daily｜2026-12-30）",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGZ5b0d1TkNWY2tWLWdycm5EY3ItS1hsWXEwZER1ZUxGWUlmMnBSUnh4aUxTUlRsODBLdlVXVHJRS1NYakJ3WUU4ZGd6ZERZVzVYTG9FQVJxWlhxaFpCZWtLZGNONkpXRUxVeDlQY083Tkxqc0l5OHVmUm5ibW9Xb3F1aHc3N001Yll1MkNCSjVuQlk3?oc=5"
+    }
+  ]
+}
