@@ -1,0 +1,117 @@
+{
+  "date": "2027年01月01日",
+  "items": [
+    {
+      "rank": 1,
+      "score": 8.5,
+      "title": "台大醫療AI挑戰胰臟癌：找出連醫師都難以察覺的早期腫瘤",
+      "summary": "天下雜誌報導，台灣大學研究團隊開發醫療AI系統，專攻被稱為「癌王」的胰臟癌早期偵測。胰臟癌因位置深、症狀不明顯，確診時多已進入晚期，五年存活率極低。台大團隊透過訓練深度學習模型，分析電腦斷層影像中細微的結構變化，能辨識出人類放射科醫師肉眼難以察覺的早期腫瘤病灶。該研究同時探討醫療AI如何從純輔助工具轉型為具付費價值的臨床產品，說明AI若能實質改變診療決策、提升早期發現率，即具備獨立商業模式的基礎。此研究不僅展現台灣本土AI醫療研發能量，也為影像AI如何切入高難度癌症早期篩檢提供可行路徑，對腫瘤科、放射科及醫院數位轉型規劃具有重要參考意義。",
+      "tags": [
+        "胰臟癌篩檢",
+        "影像AI",
+        "台灣醫療AI",
+        "早期診斷"
+      ],
+      "author": "未標示（天下雜誌｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LOENNbDRGMFNFdnpwWG5zVUFZWXBYRkJNRU1VRmpQcFJLNXItRzB5NV9aNDFzYWZEU1RfZ0lMQjBiYTNROFVOdFlxYjZSaEJrYWxIU1pTTmM?oc=5"
+    },
+    {
+      "rank": 2,
+      "score": 8.0,
+      "title": "衛福部揭「數位健康臺灣2035」願景：以FHIR OS邁向軟體定義醫院，十年衝刺千支App與千條臨床規則",
+      "summary": "iThome報導，衛福部正式發布「數位健康臺灣2035」政策願景，以FHIR OS（Fast Healthcare Interoperability Resources Operating System）為核心架構，推動醫院從傳統資訊系統轉型為「軟體定義醫院」。計畫目標包括十年內建置超過一千支醫療應用程式及一千條臨床決策規則，涵蓋從門診、住院到慢性病管理的全流程數位化。FHIR OS將作為統一標準層，讓各醫院、廠商及研究機構能在開放平台上開發、部署臨床AI工具，並實現跨院資料互通。此政策框架若落地，將大幅降低醫療AI開發門檻，並為臨床決策支援系統提供標準化數據基礎，對醫院資訊部、各科臨床端及AI供應商均具有高度政策指引意義，是2027年台灣醫療數位轉型最重要的政策信號之一。",
+      "tags": [
+        "FHIR",
+        "數位健康政策",
+        "軟體定義醫院",
+        "衛福部"
+      ],
+      "author": "未標示（iThome｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04QlJ2Z1NGV3djWnd1QW91UVVsdmJmUzR0R1U1ODFwX2tvdW45VHVaN05EN1NvLVRPTVlvREVzMkpVdEotbDJkRW8zT05vZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "score": 7.5,
+      "title": "2026年醫療AI十大重要事件回顧：各領域快速推進，Healthcare IT News年終盤點",
+      "summary": "Healthcare IT News彙整2026年醫療AI領域十大重要事件，涵蓋臨床決策支援、自然語言處理應用、AI輔助影像判讀、FDA監管進展及醫院導入案例等多個面向。整體回顧顯示，2026年醫療AI從概念驗證加速進入臨床實際應用，多家大型醫療體系宣布規模化部署，同時監管機構持續更新AI醫療器材審查框架。文章亦指出AI醫療在資料隱私、演算法偏差、臨床責任歸屬等方面仍面臨挑戰，各醫院在採購與導入AI工具時需建立完整的驗證與治理機制。對醫院領導層而言，此年終盤點提供了2026年產業全貌的快速索引，有助於識別尚未涉及的應用領域，並作為2027年策略規劃的重要參考依據。",
+      "tags": [
+        "年度回顧",
+        "醫療AI趨勢",
+        "臨床導入",
+        "AI治理"
+      ],
+      "author": "未標示（Healthcare IT News｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYndZX0M5NTBmcTFhV1dqTmx2dVBDYWVNRFZGVnBuZ2JPNjJNaHhsektmY1NIQ2czOUdObjJ5d3c3ZmJjWHRWUUV3SndCX0VDRU9JczBEMzJZMEhSX3MyLTVIMms2eFlCdU9IOTVyNEVWb0ZVT1FiQ0pDWmJLYVIxTW1BUXNMc0JKQkI4Y2V5cUlSZFJpV05sZDR3?oc=5"
+    },
+    {
+      "rank": 4,
+      "score": 7.5,
+      "title": "互通性研究機構開源釋出MELD與PatientGen兩大醫療AI工具，助力健康資料應用創新",
+      "summary": "Interoperability Institute宣布於機構走向關閉之際，將其核心成果MELD（Medical Event Language Dataset）與PatientGen兩項醫療AI工具以開源方式公開釋出。MELD是一套涵蓋大量真實臨床事件的結構化資料集，PatientGen則是能依據臨床情境生成合成病患資料的模型，兩者均旨在降低醫療AI研究與開發的資料取得門檻。開源釋出後，醫院資訊部門、學術研究機構及AI新創公司均可免費取用，用於訓練或驗證臨床預測模型、自然語言處理工具及住院管理系統。此舉對於資源相對有限的醫療機構尤具意義，有望加速台灣及全球醫療AI生態系的多元化發展。醫院數位轉型團隊可評估是否將這些工具納入本地AI開發或驗證流程。",
+      "tags": [
+        "開源醫療AI",
+        "合成資料",
+        "臨床資料集",
+        "醫療互通性"
+      ],
+      "author": "未標示（The Tennessean｜2027-01-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNnBSTE9UQUdzakQ4QVdXRFRaZS1HNDZZOEM1QmI4T0dMWm9OYXgtY3hSZW5ReEtlZmdJUUhiMXNIeTBjSDR0WTljZjV3Ul9KXzJpbExFNkRKeXAwdW1pLTJGcDNSbW9hRVRBaFVHSWJVbzRFRUpFRkJyYndHUDBYbXRFOG0zN0o1SmM1Q3JDeUVqY2hSV3k1eXhndkxrbTl4Yi1NM1NhSVpDSEdVSkc2MEdfbVBYalJDRkx3Q0daSF9tNkRNU3BjOHE5RzNDU1NhMG1EV2VlQm96OWh0RW9DWjhZNVl5OGthQV9BYlk0UQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "score": 7.0,
+      "title": "Orlando Health遭AI驅動網路攻擊，醫院資安進入新對抗時代",
+      "summary": "Tampa Bay Times報導，美國奧蘭多地區大型醫療體系Orlando Health正積極應對一起由AI技術強化的網路攻擊事件，此案例引發醫療界對「AI驅動網路攻擊」的高度關注。與傳統駭客手法相比，AI強化攻擊能更快速地偵測系統漏洞、自動化生成釣魚內容並繞過傳統入侵偵測機制，對醫院資訊系統、電子病歷及醫療設備網路構成更大威脅。報導同時探討醫院應如何重新評估現有資安架構，包括強化端點防護、建立AI異常行為偵測機制，以及制定斷網應變流程。此事件提醒醫院資訊部門，隨著攻擊技術持續AI化，醫療資安投入與人員訓練已刻不容緩，且應將AI資安威脅納入年度風險評估與業務持續計畫。",
+      "tags": [
+        "醫療資安",
+        "AI網路攻擊",
+        "醫院資訊安全",
+        "風險管理"
+      ],
+      "author": "未標示（Tampa Bay Times｜2027-01-01）",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMk14cDlXM0JySnhITlBiT3ExWjFyMjRPdXRTME9HRllpWW84bFBKMzBiM2toelJPR0dPMkRILVUwcDZNZVhsSHRQVkpjZ05oRkpmX3lsbGF3QkFxeEgtbVZOb3ZjT2dkdnZVVzdNVFFhYUlzcU04aGdrRmJscEl5Y2hWSUMzekYzV0kwNTdlXzZxS0RuWDNjUzNmUVE?oc=5"
+    },
+    {
+      "rank": 6,
+      "score": 7.0,
+      "title": "IHE推動醫療AI可信度框架，從互通標準建立臨床信任基礎",
+      "summary": "MobiHealthNews報導，國際醫療資訊互通標準組織IHE（Integrating the Healthcare Enterprise）正積極推進一套針對醫療AI工具的可信度建構框架。該框架主張，醫療AI若要真正獲得臨床人員信任，不能僅依賴演算法準確率，更需確保AI系統能與現有電子病歷、影像系統及臨床工作流程無縫整合，並提供可稽核的決策依據。IHE計劃透過制定標準化的AI效能評估指標、資料格式規範及互通性測試程序，協助醫院在採購AI工具時有明確的驗證依據。此舉對於正在評估或導入AI輔助決策系統的醫療機構具有重要指引意義，亦有助於監管機構、醫院採購部門與AI廠商建立共同的品質語言，推動醫療AI從試驗走向常規臨床應用。",
+      "tags": [
+        "醫療AI信任",
+        "互通性標準",
+        "IHE",
+        "臨床AI治理"
+      ],
+      "author": "未標示（MobiHealthNews｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUxPeE5DYlpTS1FpOUFldm1lakxRMmdtTUVhY0RVQkRjVzBEbE9RVHNIT1FhQzRVNnZXNzJZUjNEOHFMWWZyakNKelNEcXVQY2h3SGpLaTBMMndJN1NyWm5PYTRQbmF1Qm5CU2ZHZnhpa2lkbHJtNVBpVldoaHNZUFJ3QWg?oc=5"
+    },
+    {
+      "rank": 7,
+      "score": 6.5,
+      "title": "Ant Group主導LYNIC模型：從5億零6百萬筆住院事件中學習，優化住院管理預測",
+      "summary": "MLQ.ai報導，由螞蟻集團（Ant Group）主導開發的LYNIC大型語言模型，以高達5億零6百萬筆真實住院事件為訓練基礎，目標是提升醫院住院流程管理的預測精準度。LYNIC能分析病患入院後的複雜事件序列，包括檢驗結果、用藥紀錄、病程變化等，進而預測住院時長、轉科需求及出院時機，協助醫院更有效地調配床位資源與人力。此模型在訓練規模上大幅超越同類醫療AI，展現大規模真實世界資料在臨床預測任務中的潛力。對醫院管理層而言，住院天數與資源利用效率的AI預測工具，可望轉化為實質的床位週轉率提升與成本控制效益，值得持續關注此類大規模醫療AI的後續臨床驗證進展。",
+      "tags": [
+        "住院管理AI",
+        "大型語言模型",
+        "醫療資源優化",
+        "Ant Group"
+      ],
+      "author": "未標示（MLQ.ai｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUJZeTlMVkJFNkRRN1d4b1ByOE0tc0ZwWEk2Ykk3YVRBeEpvNThyakV4U2JJT1V5WnFPMWZUa3Zqcnc1RFR4VFYzclppRjN0ZGhOeXJ2aF9LbVoxWHJucGdfS2hWcEhiekFaZS15WmVsN0xyQzB5TVMtamdfUGFtRzF5X3ViTko2RGo2Y05qX0REcmN0b0c0?oc=5"
+    },
+    {
+      "rank": 8,
+      "score": 6.5,
+      "title": "微軟AI主管示警AI失控風險，同時預測2027年將迎來重大醫療突破",
+      "summary": "PChome新聞報導，微軟高層AI主管近期公開示警，指出隨著AI系統能力快速提升，若缺乏完善的安全機制與監管框架，AI失控風險將成為2027年不可忽視的系統性威脅，醫療領域因涉及高風險決策更需特別警惕。然而同一位主管也樂觀預測，在藥物開發、基因體學分析、臨床診斷輔助及個人化治療等領域，AI將在2027年帶來具里程碑意義的醫療突破。此雙面表態反映出醫療AI產業當前「機遇與風險並存」的核心張力，也呼應國際社會對AI監理框架的迫切討論。對醫院領導層而言，此訊息提示在積極擁抱AI創新的同時，建立AI風險評估委員會與倫理審查機制已是當務之急。",
+      "tags": [
+        "AI風險管理",
+        "微軟",
+        "醫療AI突破",
+        "AI倫理"
+      ],
+      "author": "未標示（PChome Online新聞｜2026-12-31）",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3RUNlNaV2hWUnFhNGFMa0JWY0w0aFZHVnpuTE4wbXplWnJEckh4R0NVX041cVB6OFl2X01FSzVobVBrd2gtQjgtTDg1MlZzcUJpT2FPSm5lSVdXN1dHcFhXbHpoVE1wSDZQTzNBMnJPX0hOOGJTbTdvZjIwcWVCeVBqdjR2X1ZUU0xEWA?oc=5"
+    }
+  ]
+}
